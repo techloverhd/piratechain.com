@@ -25,7 +25,10 @@ const CANONICAL_PAGES = [
 ];
 
 const OFFICIAL_DONATION_ADDRESS =
-  'pirate1qdr6uuykaza6lmuzv4apv4epc2w2w24t4907w7jv7k2rv9m3kc65chjza9j3pwu99d22qum029c';
+  'pirate1gnakevaf7kv2rpcjssahj9uql2juf7kacqra0ynf6j47wsk67evme0f6y0t2r2fl55dqxpktjch';
+
+const OFFICIAL_VIEW_KEY =
+  'pirate-extended-viewing-key1qvxcu58qqyqqpqqrmdd78m3vc43m6yn7w5ufaq7tuuev3dsazkzd62y68x0n0qe60z3pp2dv9efqmnncnh5x86yx7xt4j78xyw5vp2f3qq4c64swm6zpxg564hzny6g5swdrf6t9nh5h6ny3szf6g4n2r4yh4cy0xcxcpzq3hp4g9lzkl54dk7ww9g0jvpargv4l9u4e46g9jz7e38md69pxwgaq78hs4e';
 
 const BANNED_CLICHES = [
   'delve',
@@ -158,7 +161,6 @@ const KEYWORD_BANDS = {
     'PiratePay',
     'ARRRmada',
     'merchants accepting ARRR',
-    'PirateOS',
     'bARRRter',
     'is Pirate Chain traceable',
     'is Pirate Chain safe',
@@ -333,13 +335,27 @@ for (const rel of CANONICAL_PAGES) {
       fail(`[BROKEN LINK/ASSET] ${rel} references missing path: ${p}`);
     }
   }
+  // Verify every external <a> link opens in a new tab with noopener noreferrer
+  const extLinks = [...html.matchAll(/<a\b[^>]*href="https?:\/\/[^"]+"[^>]*>/gi)];
+  for (const m of extLinks) {
+    const tag = m[0];
+    if (!/\btarget="_blank"/.test(tag)) fail(`[EXTERNAL LINK] Missing target="_blank" in ${rel}: ${tag}`);
+    if (!/\brel="[^"]*noopener[^"]*"/.test(tag)) fail(`[EXTERNAL LINK] Missing rel="noopener" in ${rel}: ${tag}`);
+  }
+
+  // Verify removed items do not reappear
+  if (/pirateos/i.test(html)) fail(`[REMOVED TERM] Found "PirateOS" in ${rel}`);
+  if (/komodostats\.com\/ecomap\/smartchain\/PIRATE/i.test(html)) fail(`[DEAD LINK] Found removed komodostats link in ${rel}`);
 }
 
-// Verify official donation address on homepage & donate page
+// Verify official donation address and viewing key on homepage & donate page
 for (const target of ['index.html', 'donate/index.html']) {
   const html = readFileSync(join(ROOT, target), 'utf8');
   if (!html.includes(OFFICIAL_DONATION_ADDRESS)) {
     fail(`[DONATION] Official verified ARRR donation address missing in ${target}`);
+  }
+  if (!html.includes(OFFICIAL_VIEW_KEY)) {
+    fail(`[DONATION] Official verified ARRR viewing key missing in ${target}`);
   }
 }
 

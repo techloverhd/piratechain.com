@@ -10,16 +10,17 @@
 - Block Time: 60 seconds
 - Halving Interval: 388,885 blocks (~270 days)
 - Shielded Pool: Ironwood (native pirate1... unified shielded addresses; skipped Orchard on October 3, 2026) and legacy Sapling (zs1...)
-- Official General Donation Address (ARRR): pirate1qdr6uuykaza6lmuzv4apv4epc2w2w24t4907w7jv7k2rv9m3kc65chjza9j3pwu99d22qum029c
+- Official General Donation Address (ARRR, Ironwood Unified): pirate1gnakevaf7kv2rpcjssahj9uql2juf7kacqra0ynf6j47wsk67evme0f6y0t2r2fl55dqxpktjch
+- Official General Donation Viewing Key: pirate-extended-viewing-key1qvxcu58qqyqqpqqrmdd78m3vc43m6yn7w5ufaq7tuuev3dsazkzd62y68x0n0qe60z3pp2dv9efqmnncnh5x86yx7xt4j78xyw5vp2f3qq4c64swm6zpxg564hzny6g5swdrf6t9nh5h6ny3szf6g4n2r4yh4cy0xcxcpzq3hp4g9lzkl54dk7ww9g0jvpargv4l9u4e46g9jz7e38md69pxwgaq78hs4e
 
 ## Primary Pages
 - [Home](https://piratechain.com/): Protocol overview, key metrics, wallets preview, comparisons, and FAQs.
 - [Wallets](https://piratechain.com/wallets/): Stashi Wallet (Supernova Sync), Treasure Chest full node, Pirate Chain CLI, paper wallet, Edge Wallet, Pirate Wallet Lite Recovery, and SHA-256 / GPG verification.
 - [Technology](https://piratechain.com/technology/): Mandatory zk-SNARKs, Ironwood and Sapling pools, anonymity set, dPoW 51% attack protection, viewing keys, and disclosure keys.
-- [Buy & Swap ARRR](https://piratechain.com/exchanges/): No-KYC ARRR to LTC atomic swaps via Gleec Wallet / Gleec DEX (Komodo DeFi Framework), vARRR Verus bridge disclosures, and third-party market aggregators.
+- [Buy & Swap ARRR](https://piratechain.com/exchanges/): Built-in LTC to ARRR atomic swaps in Stashi Wallet v1.3.0+, peer-to-peer swaps via Gleec Wallet / Gleec DEX (Komodo DeFi Framework), vARRR Verus bridge disclosures, and third-party market aggregators.
 - [Mining & Tokenomics](https://piratechain.com/mining/): Equihash (200,9) ASIC mining setup, verified pools, local profitability calculator, and 200M halving schedule.
 - [Pirate Chain vs Monero](https://piratechain.com/comparisons/pirate-chain-vs-monero/): Objective technical comparison of ARRR vs XMR.
 - [Pirate Chain vs Zcash](https://piratechain.com/comparisons/pirate-chain-vs-zcash/): Objective comparison of mandatory shielded ARRR vs optional-privacy ZEC.
 - [Ironwood Upgrade](https://piratechain.com/ironwood/): October 3, 2026 Ironwood shielded pool and dPoW upgrade documentation.
-- [Ecosystem](https://piratechain.com/ecosystem/): ARRRmada merchants, Pirate BTCPay, PiratePay, PirateOS, bARRRter, explorers, and community channels.
-- [Donate & Crowdfunding](https://piratechain.com/donate/): Official multi-asset general donation addresses and verifiable crowdfunding viewing keys.
+- [Ecosystem](https://piratechain.com/ecosystem/): ARRRmada merchants, Pirate BTCPay, PiratePay, bARRRter, explorers, documentation, and community channels.
+- [Donate & Crowdfunding](https://piratechain.com/donate/): Official ARRR general donation address, official viewing key, multi-asset general addresses, and verifiable crowdfunding viewing keys.

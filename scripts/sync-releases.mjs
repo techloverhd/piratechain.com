@@ -265,22 +265,21 @@ function renderAssetMatrix(release, walletId, extraNote = '') {
     ios: '/assets/img/os/ios.svg',
   };
 
-  const tabsHtml = [
-    `<button type="button" class="os-tab is-active" data-os-tab="all" aria-selected="true">All Platforms (${release.assets.length})</button>`,
-    ...osPresent.map(
+  const tabsHtml = osPresent
+    .map(
       (os) =>
         `<button type="button" class="os-tab" data-os-tab="${os}" aria-selected="false">` +
         `<img src="${osIcons[os]}" alt="" width="15" height="15" loading="lazy">` +
         `${osLabels[os]}</button>`
-    ),
-  ].join('\n        ');
+    )
+    .join('\n        ');
 
   const rowsHtml = release.assets
     .map((asset) => {
       const shaDisplay = asset.sha256 || 'Verify against release checksum manifest';
       const verifyCmd = asset.sha256 ? verifyCmdFor(asset) : '';
       const sigLink = asset.signatureUrl
-        ? `<a class="copy-mini" href="${escapeHtml(asset.signatureUrl)}" rel="noopener noreferrer">GPG Sig</a>`
+        ? `<a class="copy-mini" href="${escapeHtml(asset.signatureUrl)}" target="_blank" rel="noopener noreferrer">GPG Sig</a>`
         : '';
 
       return `      <div class="release-asset" data-os-item="${asset.os}">
@@ -295,7 +294,7 @@ function renderAssetMatrix(release, walletId, extraNote = '') {
           </div>
           <div class="button-row">
             ${sigLink}
-            <a class="button button-gold button-sm" href="${escapeHtml(asset.downloadUrl)}" rel="noopener noreferrer">Download ${escapeHtml(asset.format)}</a>
+            <a class="button button-gold button-sm" href="${escapeHtml(asset.downloadUrl)}" target="_blank" rel="noopener noreferrer">Download ${escapeHtml(asset.format)}</a>
           </div>
         </div>
         <div class="checksum-box">
@@ -312,15 +311,15 @@ function renderAssetMatrix(release, walletId, extraNote = '') {
     .join('\n');
 
   const verifyLinks = [
-    `<a class="text-link" href="${escapeHtml(release.releaseUrl)}" rel="noopener noreferrer">Release Notes (${escapeHtml(release.tag)})</a>`,
+    `<a class="text-link" href="${escapeHtml(release.releaseUrl)}" target="_blank" rel="noopener noreferrer">Release Notes (${escapeHtml(release.tag)})</a>`,
     release.checksumFileUrl
-      ? `<a class="text-link" href="${escapeHtml(release.checksumFileUrl)}" rel="noopener noreferrer">SHA-256 Manifest</a>`
+      ? `<a class="text-link" href="${escapeHtml(release.checksumFileUrl)}" target="_blank" rel="noopener noreferrer">SHA-256 Manifest</a>`
       : '',
     release.publicKeyUrl
-      ? `<a class="text-link" href="${escapeHtml(release.publicKeyUrl)}" rel="noopener noreferrer">GPG public_key.asc</a>`
+      ? `<a class="text-link" href="${escapeHtml(release.publicKeyUrl)}" target="_blank" rel="noopener noreferrer">GPG public_key.asc</a>`
       : '',
     release.signaturesBundleUrl
-      ? `<a class="text-link" href="${escapeHtml(release.signaturesBundleUrl)}" rel="noopener noreferrer">Signatures Bundle</a>`
+      ? `<a class="text-link" href="${escapeHtml(release.signaturesBundleUrl)}" target="_blank" rel="noopener noreferrer">Signatures Bundle</a>`
       : '',
   ]
     .filter(Boolean)
@@ -335,6 +334,7 @@ function renderAssetMatrix(release, walletId, extraNote = '') {
       <div class="os-tabs" role="tablist" aria-label="${escapeHtml(release.product)} operating systems">
         ${tabsHtml}
       </div>
+      <p class="release-empty-prompt" data-os-prompt hidden>Select an operating system above to view verified downloads and SHA-256 checksums.</p>
       <div class="release-asset-list">
 ${rowsHtml}
       </div>
@@ -357,7 +357,7 @@ function renderHomeWalletStrip(data) {
         <p>Modern non-custodial privacy wallet powered by Supernova Sync with native Ironwood shielded pool support and built-in Tor wallet routing across Windows, macOS, Linux, and Android APK.</p>
         <div class="card-actions">
           <a class="button button-gold button-sm" href="/wallets/#stashi">Download Stashi</a>
-          <a class="text-link" href="https://play.google.com/store/apps/details?id=com.pirate.wallet" rel="noopener noreferrer">Google Play</a>
+          <a class="text-link" href="https://play.google.com/store/apps/details?id=com.pirate.wallet" target="_blank" rel="noopener noreferrer">Google Play</a>
         </div>
       </article>
       <article class="card">

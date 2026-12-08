@@ -1,7 +1,8 @@
 /**
  * Pirate Chain Wallets Enhancement (assets/js/wallets.js)
- * Local-only OS detection (zero network telemetry), platform tab filtering,
- * and SHA-256 / GPG verification command helpers backed by /data/releases.json.
+ * Local-only OS detection (zero network telemetry), on-demand OS filtering
+ * (shows only the detected or user-selected OS downloads), and SHA-256 / GPG
+ * verification command helpers backed by /data/releases.json.
  */
 (() => {
   'use strict';
@@ -16,7 +17,7 @@
     if (/mac|darwin/.test(combined)) return 'macos';
     if (/win/.test(combined)) return 'windows';
     if (/linux|x11/.test(combined)) return 'linux';
-    return 'all';
+    return null;
   }
 
   function buildVerifyCommand(os, filename, sha256) {
@@ -30,55 +31,66 @@
   }
 
   const detectedOS = detectOS();
+  const labelMap = {
+    windows: 'Windows',
+    macos: 'macOS',
+    linux: 'Linux',
+    android: 'Android',
+    ios: 'iOS',
+  };
 
   /* Enhance OS badge banner if present */
   const osNote = document.querySelector('[data-os-detected]');
-  if (osNote && detectedOS !== 'all') {
-    const labelMap = {
-      windows: 'Windows',
-      macos: 'macOS',
-      linux: 'Linux',
-      android: 'Android',
-      ios: 'iOS',
-    };
-    osNote.textContent = `Detected locally: ${labelMap[detectedOS] || detectedOS}. Highlighting matching downloads below (all platforms remain one click away).`;
+  if (osNote && detectedOS && labelMap[detectedOS]) {
+    osNote.textContent = `${labelMap[detectedOS]} detected!`;
     osNote.hidden = false;
   }
 
-  /* Bind each wallet release matrix container */
+  /* Bind each wallet release matrix container:
+     Only show downloads for the detected OS or the OS clicked by the user. */
   document.querySelectorAll('[data-wallet-matrix]').forEach((container) => {
     const tabs = Array.from(container.querySelectorAll('[data-os-tab]'));
     const rows = Array.from(container.querySelectorAll('[data-os-item]'));
+    const promptEl = container.querySelector('[data-os-prompt]');
     if (tabs.length === 0 || rows.length === 0) return;
 
     function applyFilter(selectedOs) {
+      let visibleCount = 0;
+
       tabs.forEach((tab) => {
-        const isActive = tab.getAttribute('data-os-tab') === selectedOs;
+        const isActive = Boolean(selectedOs) && tab.getAttribute('data-os-tab') === selectedOs;
         tab.setAttribute('aria-selected', String(isActive));
         tab.classList.toggle('is-active', isActive);
       });
 
       rows.forEach((row) => {
         const rowOs = row.getAttribute('data-os-item');
-        const matches = selectedOs === 'all' || rowOs === selectedOs;
+        const matches = Boolean(selectedOs) && rowOs === selectedOs;
         row.hidden = !matches;
-        row.classList.toggle('is-detected', detectedOS !== 'all' && rowOs === detectedOS);
+        row.classList.toggle('is-detected', Boolean(detectedOS) && matches && rowOs === detectedOS);
+        if (matches) visibleCount++;
       });
+
+      if (promptEl) {
+        promptEl.hidden = visibleCount > 0;
+      }
     }
 
     tabs.forEach((tab) => {
       tab.addEventListener('click', () => {
-        applyFilter(tab.getAttribute('data-os-tab') || 'all');
+        const chosen = tab.getAttribute('data-os-tab');
+        applyFilter(chosen || null);
       });
     });
 
-    /* Auto-select detected OS only if this wallet actually has downloads for it */
+    /* Auto-select ONLY if the user's detected OS has matching builds in this wallet.
+       Otherwise keep all rows hidden until the user clicks an OS button. */
     const hasMatch =
-      detectedOS !== 'all' &&
+      Boolean(detectedOS) &&
       tabs.some((t) => t.getAttribute('data-os-tab') === detectedOS) &&
       rows.some((r) => r.getAttribute('data-os-item') === detectedOS);
 
-    applyFilter(hasMatch ? detectedOS : 'all');
+    applyFilter(hasMatch ? detectedOS : null);
   });
 
   /* Upgrade verify command buttons using live releases.json if accessible */

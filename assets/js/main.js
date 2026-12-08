@@ -137,7 +137,34 @@
   });
 
   /* -----------------------------------------------------------------------
-     3. Subtle Scroll Reveal (Respects prefers-reduced-motion)
+     3. Accessible Motion Controls (Hero & Shielded Transfer Animations)
+     ----------------------------------------------------------------------- */
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('[data-motion-control]').forEach((btn) => {
+    const targetId = btn.getAttribute('aria-controls');
+    const container = targetId ? document.getElementById(targetId) : null;
+    if (!container) return;
+
+    if (!reducedMotion) {
+      container.classList.add('motion-ready');
+      btn.hidden = false;
+    }
+
+    const kind = btn.getAttribute('data-motion-control') || 'page';
+    btn.addEventListener('click', () => {
+      const paused = container.hasAttribute('data-motion-paused');
+      if (paused) {
+        container.removeAttribute('data-motion-paused');
+        btn.setAttribute('aria-label', `Pause ${kind} animation`);
+      } else {
+        container.setAttribute('data-motion-paused', '');
+        btn.setAttribute('aria-label', `Resume ${kind} animation`);
+      }
+    });
+  });
+
+  /* -----------------------------------------------------------------------
+     4. Subtle Scroll Reveal (Respects prefers-reduced-motion)
      ----------------------------------------------------------------------- */
   const revealNodes = document.querySelectorAll('[data-reveal]');
   if (revealNodes.length > 0) {

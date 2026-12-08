@@ -208,23 +208,31 @@ summary::-webkit-details-marker {
   display: none;
 }
 
-/* Inline prose links */
+/* Inline prose & content hyperlinks (golden brand color at rest and hover) */
 .prose-link,
-.card p a,
-.faq-body a,
-.callout a,
-.prose a {
-  color: var(--gold);
+main p a:not(.button),
+main li a:not(.button):not(.directory-item):not(.copy-mini),
+.data-table a:not(.button),
+.card p a:not(.button),
+.card li a:not(.button):not(.directory-item):not(.copy-mini),
+.faq-body a:not(.button),
+.callout a:not(.button),
+.prose a:not(.button) {
+  color: var(--gold-hover);
   text-decoration: underline;
-  text-decoration-color: rgb(196 178 122 / 0.45);
+  text-decoration-color: rgb(216 198 140 / 0.55);
   text-underline-offset: 0.24em;
 }
 
 .prose-link:hover,
-.card p a:hover,
-.faq-body a:hover,
-.callout a:hover,
-.prose a:hover {
+main p a:not(.button):hover,
+main li a:not(.button):not(.directory-item):not(.copy-mini):hover,
+.data-table a:not(.button):hover,
+.card p a:not(.button):hover,
+.card li a:not(.button):not(.directory-item):not(.copy-mini):hover,
+.faq-body a:not(.button):hover,
+.callout a:not(.button):hover,
+.prose a:not(.button):hover {
   color: var(--gold-bright);
   text-decoration-color: currentColor;
 }

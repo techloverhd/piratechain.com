@@ -143,13 +143,17 @@
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  color: var(--gold);
+  color: var(--gold-hover);
   font-weight: 600;
   font-size: 0.93rem;
+  text-decoration: underline;
+  text-decoration-color: rgb(216 198 140 / 0.5);
+  text-underline-offset: 0.24em;
 }
 
 .text-link:hover {
   color: var(--gold-bright);
+  text-decoration-color: currentColor;
 }
 
 /* Callouts & Disclosures */
@@ -260,6 +264,18 @@
   border-color: var(--gold);
   background: var(--accent-soft);
   color: var(--gold-bright);
+}
+
+.release-asset[hidden] {
+  display: none !important;
+}
+
+.release-empty-prompt {
+  padding: 1rem 1.15rem;
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--radius-sm);
+  color: var(--muted);
+  font-size: 0.9rem;
 }
 
 .release-asset-list {

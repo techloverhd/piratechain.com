@@ -127,7 +127,14 @@
       </div>
 
       <details class="mobile-nav">
-        <summary aria-label="Open navigation menu">Menu</summary>
+        <summary aria-label="Toggle navigation menu">
+          <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </summary>
         <nav class="mobile-nav-panel" aria-label="Mobile navigation">
           <a href="/wallets/" aria-current="page">Wallets</a>
           <a href="/technology/">Technology</a>
@@ -136,6 +143,7 @@
           <a href="/ironwood/">Ironwood</a>
           <a href="/ecosystem/">Ecosystem</a>
           <a href="/donate/">Donate</a>
+          <div class="mobile-nav-divider" aria-hidden="true"></div>
           <a href="/comparisons/pirate-chain-vs-monero/">ARRR vs Monero</a>
           <a href="/comparisons/pirate-chain-vs-zcash/">ARRR vs Zcash</a>
           <a class="button button-gold button-sm" href="/wallets/">Download Wallet</a>
@@ -184,12 +192,12 @@
         <span class="badge badge-ok">Verified GitHub Release</span>
       </div>
       <div class="os-tabs" role="tablist" aria-label="Stashi Wallet operating systems">
-        <button type="button" class="os-tab is-active" data-os-tab="all" aria-selected="true">All Platforms (7)</button>
         <button type="button" class="os-tab" data-os-tab="windows" aria-selected="false"><img src="/assets/img/os/windows.svg" alt="" width="15" height="15" loading="lazy">Windows</button>
         <button type="button" class="os-tab" data-os-tab="macos" aria-selected="false"><img src="/assets/img/os/apple.svg" alt="" width="15" height="15" loading="lazy">macOS</button>
         <button type="button" class="os-tab" data-os-tab="linux" aria-selected="false"><img src="/assets/img/os/linux.svg" alt="" width="15" height="15" loading="lazy">Linux</button>
         <button type="button" class="os-tab" data-os-tab="android" aria-selected="false"><img src="/assets/img/os/android.svg" alt="" width="15" height="15" loading="lazy">Android</button>
       </div>
+      <p class="release-empty-prompt" data-os-prompt hidden>Select an operating system above to view verified downloads and SHA-256 checksums.</p>
       <div class="release-asset-list">
       <div class="release-asset" data-os-item="windows">
         <div class="release-asset-head">
@@ -202,8 +210,8 @@
             </div>
           </div>
           <div class="button-row">
-            <a class="copy-mini" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-windows-installer.exe.sig" rel="noopener noreferrer">GPG Sig</a>
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-windows-installer.exe" rel="noopener noreferrer">Download EXE</a>
+            <a class="copy-mini" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-windows-installer.exe.sig" target="_blank" rel="noopener noreferrer">GPG Sig</a>
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-windows-installer.exe" target="_blank" rel="noopener noreferrer">Download EXE</a>
           </div>
         </div>
         <div class="checksum-box">
@@ -223,8 +231,8 @@
             </div>
           </div>
           <div class="button-row">
-            <a class="copy-mini" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-macos-unsigned.dmg.sig" rel="noopener noreferrer">GPG Sig</a>
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-macos-unsigned.dmg" rel="noopener noreferrer">Download DMG</a>
+            <a class="copy-mini" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-macos-unsigned.dmg.sig" target="_blank" rel="noopener noreferrer">GPG Sig</a>
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-macos-unsigned.dmg" target="_blank" rel="noopener noreferrer">Download DMG</a>
           </div>
         </div>
         <div class="checksum-box">
@@ -244,8 +252,8 @@
             </div>
           </div>
           <div class="button-row">
-            <a class="copy-mini" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-linux-x86_64.AppImage.sig" rel="noopener noreferrer">GPG Sig</a>
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-linux-x86_64.AppImage" rel="noopener noreferrer">Download AppImage</a>
+            <a class="copy-mini" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-linux-x86_64.AppImage.sig" target="_blank" rel="noopener noreferrer">GPG Sig</a>
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-linux-x86_64.AppImage" target="_blank" rel="noopener noreferrer">Download AppImage</a>
           </div>
         </div>
         <div class="checksum-box">
@@ -265,8 +273,8 @@
             </div>
           </div>
           <div class="button-row">
-            <a class="copy-mini" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-amd64.deb.sig" rel="noopener noreferrer">GPG Sig</a>
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-amd64.deb" rel="noopener noreferrer">Download DEB</a>
+            <a class="copy-mini" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-amd64.deb.sig" target="_blank" rel="noopener noreferrer">GPG Sig</a>
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-amd64.deb" target="_blank" rel="noopener noreferrer">Download DEB</a>
           </div>
         </div>
         <div class="checksum-box">
@@ -286,8 +294,8 @@
             </div>
           </div>
           <div class="button-row">
-            <a class="copy-mini" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-arm64.deb.sig" rel="noopener noreferrer">GPG Sig</a>
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-arm64.deb" rel="noopener noreferrer">Download DEB</a>
+            <a class="copy-mini" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-arm64.deb.sig" target="_blank" rel="noopener noreferrer">GPG Sig</a>
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-arm64.deb" target="_blank" rel="noopener noreferrer">Download DEB</a>
           </div>
         </div>
         <div class="checksum-box">
@@ -307,8 +315,8 @@
             </div>
           </div>
           <div class="button-row">
-            <a class="copy-mini" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet.flatpak.sig" rel="noopener noreferrer">GPG Sig</a>
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet.flatpak" rel="noopener noreferrer">Download Flatpak</a>
+            <a class="copy-mini" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet.flatpak.sig" target="_blank" rel="noopener noreferrer">GPG Sig</a>
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet.flatpak" target="_blank" rel="noopener noreferrer">Download Flatpak</a>
           </div>
         </div>
         <div class="checksum-box">
@@ -328,8 +336,8 @@
             </div>
           </div>
           <div class="button-row">
-            <a class="copy-mini" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-android-V8.apk.sig" rel="noopener noreferrer">GPG Sig</a>
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-android-V8.apk" rel="noopener noreferrer">Download APK</a>
+            <a class="copy-mini" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-android-V8.apk.sig" target="_blank" rel="noopener noreferrer">GPG Sig</a>
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-android-V8.apk" target="_blank" rel="noopener noreferrer">Download APK</a>
           </div>
         </div>
         <div class="checksum-box">
@@ -341,10 +349,10 @@
       </div>
       <p class="meta-updated" style="margin-top: 0.95rem;">Android builds are also distributed on Google Play; iOS users can use Edge Wallet ARRR while Stashi iOS store review completes.</p>
       <div class="card-actions" style="margin-top: 1rem;">
-      <a class="text-link" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/tag/v1.3.0" rel="noopener noreferrer">Release Notes (v1.3.0)</a>
-      <a class="text-link" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/sha256sum-v1.3.0.txt" rel="noopener noreferrer">SHA-256 Manifest</a>
-      <a class="text-link" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/public_key.asc" rel="noopener noreferrer">GPG public_key.asc</a>
-      <a class="text-link" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/signatures-v1.3.0.zip" rel="noopener noreferrer">Signatures Bundle</a>
+      <a class="text-link" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/tag/v1.3.0" target="_blank" rel="noopener noreferrer">Release Notes (v1.3.0)</a>
+      <a class="text-link" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/sha256sum-v1.3.0.txt" target="_blank" rel="noopener noreferrer">SHA-256 Manifest</a>
+      <a class="text-link" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/public_key.asc" target="_blank" rel="noopener noreferrer">GPG public_key.asc</a>
+      <a class="text-link" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/signatures-v1.3.0.zip" target="_blank" rel="noopener noreferrer">Signatures Bundle</a>
       </div>
     </div>
     <!-- AUTO-RELEASE:STASHI:END -->
@@ -356,12 +364,13 @@
             <h3>Built for Mobile &amp; Desktop Privacy</h3>
             <ul>
               <li><strong>Supernova Sync:</strong> Rapid compact-block synchronization designed for large shielded anonymity sets.</li>
+              <li><strong>Built-in Atomic Swaps (v1.3.0+):</strong> Swap <a href="/exchanges/#stashi-swap">LTC to ARRR directly inside Stashi Wallet</a> without custodial exchanges.</li>
               <li><strong>Tor wallet routing:</strong> Built-in Tor and I2P transport options mask your IP address from lightwallet servers.</li>
-              <li><strong>Mobile privacy coin wallet:</strong> Direct Android APK crypto wallet download plus <a href="https://play.google.com/store/apps/details?id=com.pirate.wallet" rel="noopener noreferrer">Google Play listing</a>.</li>
+              <li><strong>Mobile privacy coin wallet:</strong> Direct Android APK crypto wallet download plus <a href="https://play.google.com/store/apps/details?id=com.pirate.wallet" target="_blank" rel="noopener noreferrer">Google Play listing</a>.</li>
               <li><strong>iOS privacy wallet status:</strong> Stashi iOS builds are progressing through store review; iOS users can also use <a href="#third-party">Edge Wallet ARRR</a> today.</li>
             </ul>
             <div class="card-actions">
-              <a class="text-link" href="https://piratenetwork.github.io/Stashi-Wallet/" rel="noopener noreferrer">Stashi User Guide</a>
+              <a class="text-link" href="https://piratenetwork.github.io/Stashi-Wallet/" target="_blank" rel="noopener noreferrer">Stashi User Guide</a>
             </div>
           </article>
 
@@ -394,11 +403,11 @@
         <span class="badge badge-ok">Verified GitHub Release</span>
       </div>
       <div class="os-tabs" role="tablist" aria-label="Treasure Chest Full Node Wallet operating systems">
-        <button type="button" class="os-tab is-active" data-os-tab="all" aria-selected="true">All Platforms (7)</button>
         <button type="button" class="os-tab" data-os-tab="windows" aria-selected="false"><img src="/assets/img/os/windows.svg" alt="" width="15" height="15" loading="lazy">Windows</button>
         <button type="button" class="os-tab" data-os-tab="macos" aria-selected="false"><img src="/assets/img/os/apple.svg" alt="" width="15" height="15" loading="lazy">macOS</button>
         <button type="button" class="os-tab" data-os-tab="linux" aria-selected="false"><img src="/assets/img/os/linux.svg" alt="" width="15" height="15" loading="lazy">Linux</button>
       </div>
+      <p class="release-empty-prompt" data-os-prompt hidden>Select an operating system above to view verified downloads and SHA-256 checksums.</p>
       <div class="release-asset-list">
       <div class="release-asset" data-os-item="windows">
         <div class="release-asset-head">
@@ -412,7 +421,7 @@
           </div>
           <div class="button-row">
             
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-qt-x86_64-windows-v6.0.14-b14db80.zip" rel="noopener noreferrer">Download ZIP</a>
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-qt-x86_64-windows-v6.0.14-b14db80.zip" target="_blank" rel="noopener noreferrer">Download ZIP</a>
           </div>
         </div>
         <div class="checksum-box">
@@ -433,7 +442,7 @@
           </div>
           <div class="button-row">
             
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-qt-arm-macos-v6.0.14-b14db80.dmg" rel="noopener noreferrer">Download DMG</a>
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-qt-arm-macos-v6.0.14-b14db80.dmg" target="_blank" rel="noopener noreferrer">Download DMG</a>
           </div>
         </div>
         <div class="checksum-box">
@@ -454,7 +463,7 @@
           </div>
           <div class="button-row">
             
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-qt-x86_64-macos-v6.0.14-b14db80.dmg" rel="noopener noreferrer">Download DMG</a>
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-qt-x86_64-macos-v6.0.14-b14db80.dmg" target="_blank" rel="noopener noreferrer">Download DMG</a>
           </div>
         </div>
         <div class="checksum-box">
@@ -475,7 +484,7 @@
           </div>
           <div class="button-row">
             
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-qt-aarch64-linux-v6.0.14-b14db80.deb" rel="noopener noreferrer">Download DEB</a>
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-qt-aarch64-linux-v6.0.14-b14db80.deb" target="_blank" rel="noopener noreferrer">Download DEB</a>
           </div>
         </div>
         <div class="checksum-box">
@@ -496,7 +505,7 @@
           </div>
           <div class="button-row">
             
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-qt-aarch64-linux-v6.0.14-b14db80.zip" rel="noopener noreferrer">Download ZIP</a>
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-qt-aarch64-linux-v6.0.14-b14db80.zip" target="_blank" rel="noopener noreferrer">Download ZIP</a>
           </div>
         </div>
         <div class="checksum-box">
@@ -517,7 +526,7 @@
           </div>
           <div class="button-row">
             
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-qt-x86_64-linux-v6.0.14-b14db80.deb" rel="noopener noreferrer">Download DEB</a>
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-qt-x86_64-linux-v6.0.14-b14db80.deb" target="_blank" rel="noopener noreferrer">Download DEB</a>
           </div>
         </div>
         <div class="checksum-box">
@@ -538,7 +547,7 @@
           </div>
           <div class="button-row">
             
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-qt-x86_64-linux-v6.0.14-b14db80.zip" rel="noopener noreferrer">Download ZIP</a>
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-qt-x86_64-linux-v6.0.14-b14db80.zip" target="_blank" rel="noopener noreferrer">Download ZIP</a>
           </div>
         </div>
         <div class="checksum-box">
@@ -550,9 +559,9 @@
       </div>
       
       <div class="card-actions" style="margin-top: 1rem;">
-      <a class="text-link" href="https://github.com/PirateNetwork/pirate/releases/tag/v6.0.14-b14db80" rel="noopener noreferrer">Release Notes (v6.0.14-b14db80)</a>
-      <a class="text-link" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/public_key.asc" rel="noopener noreferrer">GPG public_key.asc</a>
-      <a class="text-link" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/signatures-v6.0.14-b14db80.zip" rel="noopener noreferrer">Signatures Bundle</a>
+      <a class="text-link" href="https://github.com/PirateNetwork/pirate/releases/tag/v6.0.14-b14db80" target="_blank" rel="noopener noreferrer">Release Notes (v6.0.14-b14db80)</a>
+      <a class="text-link" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/public_key.asc" target="_blank" rel="noopener noreferrer">GPG public_key.asc</a>
+      <a class="text-link" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/signatures-v6.0.14-b14db80.zip" target="_blank" rel="noopener noreferrer">Signatures Bundle</a>
       </div>
     </div>
     <!-- AUTO-RELEASE:TREASURE-CHEST:END -->
@@ -594,11 +603,11 @@
         <span class="badge badge-ok">Verified GitHub Release</span>
       </div>
       <div class="os-tabs" role="tablist" aria-label="Pirate Chain CLI Node operating systems">
-        <button type="button" class="os-tab is-active" data-os-tab="all" aria-selected="true">All Platforms (5)</button>
         <button type="button" class="os-tab" data-os-tab="windows" aria-selected="false"><img src="/assets/img/os/windows.svg" alt="" width="15" height="15" loading="lazy">Windows</button>
         <button type="button" class="os-tab" data-os-tab="macos" aria-selected="false"><img src="/assets/img/os/apple.svg" alt="" width="15" height="15" loading="lazy">macOS</button>
         <button type="button" class="os-tab" data-os-tab="linux" aria-selected="false"><img src="/assets/img/os/linux.svg" alt="" width="15" height="15" loading="lazy">Linux</button>
       </div>
+      <p class="release-empty-prompt" data-os-prompt hidden>Select an operating system above to view verified downloads and SHA-256 checksums.</p>
       <div class="release-asset-list">
       <div class="release-asset" data-os-item="windows">
         <div class="release-asset-head">
@@ -612,7 +621,7 @@
           </div>
           <div class="button-row">
             
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-cli-x86_64-windows-v6.0.14-b14db80.zip" rel="noopener noreferrer">Download ZIP</a>
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-cli-x86_64-windows-v6.0.14-b14db80.zip" target="_blank" rel="noopener noreferrer">Download ZIP</a>
           </div>
         </div>
         <div class="checksum-box">
@@ -633,7 +642,7 @@
           </div>
           <div class="button-row">
             
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-cli-arm-macos-v6.0.14-b14db80.zip" rel="noopener noreferrer">Download ZIP</a>
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-cli-arm-macos-v6.0.14-b14db80.zip" target="_blank" rel="noopener noreferrer">Download ZIP</a>
           </div>
         </div>
         <div class="checksum-box">
@@ -654,7 +663,7 @@
           </div>
           <div class="button-row">
             
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-cli-x86_64-macos-v6.0.14-b14db80.zip" rel="noopener noreferrer">Download ZIP</a>
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-cli-x86_64-macos-v6.0.14-b14db80.zip" target="_blank" rel="noopener noreferrer">Download ZIP</a>
           </div>
         </div>
         <div class="checksum-box">
@@ -675,7 +684,7 @@
           </div>
           <div class="button-row">
             
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-cli-aarch64-linux-v6.0.14-b14db80.zip" rel="noopener noreferrer">Download ZIP</a>
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-cli-aarch64-linux-v6.0.14-b14db80.zip" target="_blank" rel="noopener noreferrer">Download ZIP</a>
           </div>
         </div>
         <div class="checksum-box">
@@ -696,7 +705,7 @@
           </div>
           <div class="button-row">
             
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-cli-x86_64-linux-v6.0.14-b14db80.zip" rel="noopener noreferrer">Download ZIP</a>
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-cli-x86_64-linux-v6.0.14-b14db80.zip" target="_blank" rel="noopener noreferrer">Download ZIP</a>
           </div>
         </div>
         <div class="checksum-box">
@@ -708,9 +717,9 @@
       </div>
       
       <div class="card-actions" style="margin-top: 1rem;">
-      <a class="text-link" href="https://github.com/PirateNetwork/pirate/releases/tag/v6.0.14-b14db80" rel="noopener noreferrer">Release Notes (v6.0.14-b14db80)</a>
-      <a class="text-link" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/public_key.asc" rel="noopener noreferrer">GPG public_key.asc</a>
-      <a class="text-link" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/signatures-v6.0.14-b14db80.zip" rel="noopener noreferrer">Signatures Bundle</a>
+      <a class="text-link" href="https://github.com/PirateNetwork/pirate/releases/tag/v6.0.14-b14db80" target="_blank" rel="noopener noreferrer">Release Notes (v6.0.14-b14db80)</a>
+      <a class="text-link" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/public_key.asc" target="_blank" rel="noopener noreferrer">GPG public_key.asc</a>
+      <a class="text-link" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/signatures-v6.0.14-b14db80.zip" target="_blank" rel="noopener noreferrer">Signatures Bundle</a>
       </div>
     </div>
     <!-- AUTO-RELEASE:PIRATE-CLI:END -->
@@ -734,7 +743,7 @@
           <h3>Pirate Chain Paper Wallet</h3>
           <p>Generate air-gapped shielded addresses and spending keys on an offline machine for long-term cold storage with zero internet exposure.</p>
           <div class="card-actions">
-            <a class="button button-outline button-sm" href="https://github.com/PirateNetwork/piratepaperwallet" rel="noopener noreferrer">Paper Wallet GitHub</a>
+            <a class="button button-outline button-sm" href="https://github.com/PirateNetwork/piratepaperwallet" target="_blank" rel="noopener noreferrer">Paper Wallet GitHub</a>
           </div>
         </article>
 
@@ -743,17 +752,17 @@
           <h3>Edge Wallet ARRR</h3>
           <p>Edge Wallet provides an established iOS privacy wallet and Android multi-asset experience supporting shielded ARRR with client-side encrypted backups.</p>
           <div class="card-actions">
-            <a class="text-link" href="https://apps.apple.com/app/id1344400091" rel="noopener noreferrer">Apple App Store</a>
-            <a class="text-link" href="https://edge.app/get-started/" rel="noopener noreferrer">Edge Website</a>
+            <a class="text-link" href="https://apps.apple.com/app/id1344400091" target="_blank" rel="noopener noreferrer">Apple App Store</a>
+            <a class="text-link" href="https://edge.app/get-started/" target="_blank" rel="noopener noreferrer">Edge Website</a>
           </div>
         </article>
 
         <article class="card">
           <div class="badge-row"><span class="badge badge-warn">Community &amp; Roadmap</span></div>
           <h3>Hardware Wallet Privacy Coin Status</h3>
-          <p>Because zk-SNARK proof generation requires substantial RAM, standard low-memory secure elements cannot sign shielded transactions natively. Dedicated community hardware wallet projects and offline signing workflows are tracked on <a href="https://barrrter.com/" rel="noopener noreferrer">bARRRter</a> and GitHub.</p>
+          <p>Because zk-SNARK proof generation requires substantial RAM, standard low-memory secure elements cannot sign shielded transactions natively. Dedicated community hardware wallet projects and offline signing workflows are tracked on <a href="https://barrrter.com/" target="_blank" rel="noopener noreferrer">bARRRter</a> and GitHub.</p>
           <div class="card-actions">
-            <a class="text-link" href="https://github.com/PirateNetwork" rel="noopener noreferrer">Track Hardware Progress</a>
+            <a class="text-link" href="https://github.com/PirateNetwork" target="_blank" rel="noopener noreferrer">Track Hardware Progress</a>
           </div>
         </article>
       </div>
@@ -779,11 +788,11 @@
         <span class="badge badge-ok">Verified GitHub Release</span>
       </div>
       <div class="os-tabs" role="tablist" aria-label="Pirate Wallet Lite Recovery operating systems">
-        <button type="button" class="os-tab is-active" data-os-tab="all" aria-selected="true">All Platforms (5)</button>
         <button type="button" class="os-tab" data-os-tab="windows" aria-selected="false"><img src="/assets/img/os/windows.svg" alt="" width="15" height="15" loading="lazy">Windows</button>
         <button type="button" class="os-tab" data-os-tab="macos" aria-selected="false"><img src="/assets/img/os/apple.svg" alt="" width="15" height="15" loading="lazy">macOS</button>
         <button type="button" class="os-tab" data-os-tab="linux" aria-selected="false"><img src="/assets/img/os/linux.svg" alt="" width="15" height="15" loading="lazy">Linux</button>
       </div>
+      <p class="release-empty-prompt" data-os-prompt hidden>Select an operating system above to view verified downloads and SHA-256 checksums.</p>
       <div class="release-asset-list">
       <div class="release-asset" data-os-item="windows">
         <div class="release-asset-head">
@@ -796,8 +805,8 @@
             </div>
           </div>
           <div class="button-row">
-            <a class="copy-mini" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-windows-x64.zip.asc" rel="noopener noreferrer">GPG Sig</a>
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-windows-x64.zip" rel="noopener noreferrer">Download ZIP</a>
+            <a class="copy-mini" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-windows-x64.zip.asc" target="_blank" rel="noopener noreferrer">GPG Sig</a>
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-windows-x64.zip" target="_blank" rel="noopener noreferrer">Download ZIP</a>
           </div>
         </div>
         <div class="checksum-box">
@@ -817,8 +826,8 @@
             </div>
           </div>
           <div class="button-row">
-            <a class="copy-mini" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-macos-arm64.tar.gz.asc" rel="noopener noreferrer">GPG Sig</a>
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-macos-arm64.tar.gz" rel="noopener noreferrer">Download TAR.GZ</a>
+            <a class="copy-mini" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-macos-arm64.tar.gz.asc" target="_blank" rel="noopener noreferrer">GPG Sig</a>
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-macos-arm64.tar.gz" target="_blank" rel="noopener noreferrer">Download TAR.GZ</a>
           </div>
         </div>
         <div class="checksum-box">
@@ -838,8 +847,8 @@
             </div>
           </div>
           <div class="button-row">
-            <a class="copy-mini" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-macos-x64.tar.gz.asc" rel="noopener noreferrer">GPG Sig</a>
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-macos-x64.tar.gz" rel="noopener noreferrer">Download TAR.GZ</a>
+            <a class="copy-mini" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-macos-x64.tar.gz.asc" target="_blank" rel="noopener noreferrer">GPG Sig</a>
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-macos-x64.tar.gz" target="_blank" rel="noopener noreferrer">Download TAR.GZ</a>
           </div>
         </div>
         <div class="checksum-box">
@@ -859,8 +868,8 @@
             </div>
           </div>
           <div class="button-row">
-            <a class="copy-mini" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-linux-arm64.tar.gz.asc" rel="noopener noreferrer">GPG Sig</a>
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-linux-arm64.tar.gz" rel="noopener noreferrer">Download TAR.GZ</a>
+            <a class="copy-mini" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-linux-arm64.tar.gz.asc" target="_blank" rel="noopener noreferrer">GPG Sig</a>
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-linux-arm64.tar.gz" target="_blank" rel="noopener noreferrer">Download TAR.GZ</a>
           </div>
         </div>
         <div class="checksum-box">
@@ -880,8 +889,8 @@
             </div>
           </div>
           <div class="button-row">
-            <a class="copy-mini" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-linux-x64.tar.gz.asc" rel="noopener noreferrer">GPG Sig</a>
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-linux-x64.tar.gz" rel="noopener noreferrer">Download TAR.GZ</a>
+            <a class="copy-mini" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-linux-x64.tar.gz.asc" target="_blank" rel="noopener noreferrer">GPG Sig</a>
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-linux-x64.tar.gz" target="_blank" rel="noopener noreferrer">Download TAR.GZ</a>
           </div>
         </div>
         <div class="checksum-box">
@@ -893,9 +902,9 @@
       </div>
       
       <div class="card-actions" style="margin-top: 1rem;">
-      <a class="text-link" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/tag/v1.0.0-090087728508" rel="noopener noreferrer">Release Notes (v1.0.0-090087728508)</a>
-      <a class="text-link" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/SHA256SUMS" rel="noopener noreferrer">SHA-256 Manifest</a>
-      <a class="text-link" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/public_key.asc" rel="noopener noreferrer">GPG public_key.asc</a>
+      <a class="text-link" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/tag/v1.0.0-090087728508" target="_blank" rel="noopener noreferrer">Release Notes (v1.0.0-090087728508)</a>
+      <a class="text-link" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/SHA256SUMS" target="_blank" rel="noopener noreferrer">SHA-256 Manifest</a>
+      <a class="text-link" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/public_key.asc" target="_blank" rel="noopener noreferrer">GPG public_key.asc</a>
       </div>
     </div>
     <!-- AUTO-RELEASE:LITE-RECOVERY:END -->
@@ -960,8 +969,8 @@ gpg --verify Stashi-Wallet-linux-x86_64.AppImage.sig Stashi-Wallet-linux-x86_64.
             <li><a href="/technology/">Privacy Architecture</a></li>
             <li><a href="/ironwood/">Ironwood Upgrade</a></li>
             <li><a href="/mining/">Mining &amp; Tokenomics</a></li>
-            <li><a href="https://explorer.piratechain.com/" rel="noopener noreferrer">Block Explorer</a></li>
-            <li><a href="https://anonset.dexstats.info/" rel="noopener noreferrer">Anonset Tracker</a></li>
+            <li><a href="https://explorer.piratechain.com/" target="_blank" rel="noopener noreferrer">Block Explorer</a></li>
+            <li><a href="https://anonset.dexstats.info/" target="_blank" rel="noopener noreferrer">Anonset Tracker</a></li>
           </ul>
         </div>
 
@@ -989,10 +998,10 @@ gpg --verify Stashi-Wallet-linux-x86_64.AppImage.sig Stashi-Wallet-linux-x86_64.
         <div class="footer-col">
           <h3>Resources</h3>
           <ul>
-            <li><a href="https://github.com/PirateNetwork" rel="noopener noreferrer">GitHub Organization</a></li>
-            <li><a href="https://github.com/PirateNetwork/pirate-docs/blob/master/assets/whitepaper/Pirate_Chain_White_Paper.pdf" rel="noopener noreferrer">Whitepaper (PDF)</a></li>
-            <li><a href="https://piratenetwork.github.io/Stashi-Wallet/" rel="noopener noreferrer">Stashi Documentation</a></li>
-            <li><a href="https://github.com/PirateNetwork/mediakit" rel="noopener noreferrer">Brand Media Kit</a></li>
+            <li><a href="https://github.com/PirateNetwork" target="_blank" rel="noopener noreferrer">GitHub Organization</a></li>
+            <li><a href="https://github.com/PirateNetwork/pirate-docs/blob/master/assets/whitepaper/Pirate_Chain_White_Paper.pdf" target="_blank" rel="noopener noreferrer">Whitepaper (PDF)</a></li>
+            <li><a href="https://piratenetwork.github.io/Stashi-Wallet/" target="_blank" rel="noopener noreferrer">Stashi Documentation</a></li>
+            <li><a href="https://github.com/PirateNetwork/mediakit" target="_blank" rel="noopener noreferrer">Brand Media Kit</a></li>
           </ul>
         </div>
       </div>
@@ -1004,19 +1013,19 @@ gpg --verify Stashi-Wallet-linux-x86_64.AppImage.sig Stashi-Wallet-linux-x86_64.
         </div>
 
         <div class="footer-socials" aria-label="Official community channels">
-          <a href="https://github.com/PirateNetwork" rel="noopener noreferrer" aria-label="Pirate Chain on GitHub">
+          <a href="https://github.com/PirateNetwork" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on GitHub">
             <img src="/assets/img/os/github.svg" alt="" width="16" height="16" loading="lazy">
           </a>
-          <a href="https://discord.com/invite/sqrCJce" rel="noopener noreferrer" aria-label="Pirate Chain on Discord">
+          <a href="https://discord.com/invite/sqrCJce" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on Discord">
             <img src="/assets/img/icons/discord.svg" alt="" width="16" height="16" loading="lazy">
           </a>
-          <a href="https://t.me/piratechain" rel="noopener noreferrer" aria-label="Pirate Chain on Telegram">
+          <a href="https://t.me/piratechain" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on Telegram">
             <img src="/assets/img/icons/telegram.svg" alt="" width="16" height="16" loading="lazy">
           </a>
-          <a href="https://x.com/PirateChain" rel="noopener noreferrer" aria-label="Pirate Chain on X">
+          <a href="https://x.com/PirateChain" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on X">
             <img src="/assets/img/icons/x-twitter.svg" alt="" width="16" height="16" loading="lazy">
           </a>
-          <a href="https://www.youtube.com/@PirateChain" rel="noopener noreferrer" aria-label="Pirate Chain on YouTube">
+          <a href="https://www.youtube.com/@PirateChain" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on YouTube">
             <img src="/assets/img/icons/youtube-play.svg" alt="" width="16" height="16" loading="lazy">
           </a>
         </div>
