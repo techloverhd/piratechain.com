@@ -1,0 +1,25 @@
+# Pirate Chain (ARRR)
+
+> Pirate Chain (ARRR) is an open-source, proof-of-work privacy cryptocurrency launched on August 29, 2018 with no premine, no ICO, no dev tax, and no founders fee. Every peer-to-peer transaction uses mandatory zk-SNARKs inside the Ironwood shielded pool (activated October 3, 2026) and is hardened against 51% attacks by Delayed Proof of Work (dPoW) notarized onto Litecoin.
+
+## Core Specifications
+- Ticker: ARRR
+- Genesis: August 29, 2018
+- Max Supply: 200,000,000 ARRR
+- Consensus: Equihash (200,9) Proof of Work + Komodo dPoW Litecoin notarization
+- Block Time: 60 seconds
+- Halving Interval: 388,885 blocks (~270 days)
+- Shielded Pool: Ironwood (native pirate1... unified shielded addresses; skipped Orchard on October 3, 2026) and legacy Sapling (zs1...)
+- Official General Donation Address (ARRR): pirate1qdr6uuykaza6lmuzv4apv4epc2w2w24t4907w7jv7k2rv9m3kc65chjza9j3pwu99d22qum029c
+
+## Primary Pages
+- [Home](https://piratechain.com/): Protocol overview, key metrics, wallets preview, comparisons, and FAQs.
+- [Wallets](https://piratechain.com/wallets/): Stashi Wallet (Supernova Sync), Treasure Chest full node, Pirate Chain CLI, paper wallet, Edge Wallet, Pirate Wallet Lite Recovery, and SHA-256 / GPG verification.
+- [Technology](https://piratechain.com/technology/): Mandatory zk-SNARKs, Ironwood and Sapling pools, anonymity set, dPoW 51% attack protection, viewing keys, and disclosure keys.
+- [Buy & Swap ARRR](https://piratechain.com/exchanges/): No-KYC ARRR to LTC atomic swaps via Gleec Wallet / Gleec DEX (Komodo DeFi Framework), vARRR Verus bridge disclosures, and third-party market aggregators.
+- [Mining & Tokenomics](https://piratechain.com/mining/): Equihash (200,9) ASIC mining setup, verified pools, local profitability calculator, and 200M halving schedule.
+- [Pirate Chain vs Monero](https://piratechain.com/comparisons/pirate-chain-vs-monero/): Objective technical comparison of ARRR vs XMR.
+- [Pirate Chain vs Zcash](https://piratechain.com/comparisons/pirate-chain-vs-zcash/): Objective comparison of mandatory shielded ARRR vs optional-privacy ZEC.
+- [Ironwood Upgrade](https://piratechain.com/ironwood/): October 3, 2026 Ironwood shielded pool and dPoW upgrade documentation.
+- [Ecosystem](https://piratechain.com/ecosystem/): ARRRmada merchants, Pirate BTCPay, PiratePay, PirateOS, bARRRter, explorers, and community channels.
+- [Donate & Crowdfunding](https://piratechain.com/donate/): Official multi-asset general donation addresses and verifiable crowdfunding viewing keys.

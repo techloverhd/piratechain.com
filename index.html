@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pirate Chain (ARRR) | Default Privacy Coin with zk-SNARKs</title>
+  <meta name="description" content="Pirate Chain (ARRR) is a mandatory privacy cryptocurrency with default zk-SNARKs, Ironwood shielded pool, and dPoW 51% attack protection. Fair launch 2018.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://piratechain.com/">
+  <meta name="theme-color" content="#101111">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pirate Chain">
+  <meta property="og:title" content="Pirate Chain (ARRR) | Default Privacy Coin with zk-SNARKs">
+  <meta property="og:description" content="Pirate Chain (ARRR) is a mandatory privacy cryptocurrency with default zk-SNARKs, Ironwood shielded pool, and dPoW 51% attack protection. Fair launch 2018.">
+  <meta property="og:url" content="https://piratechain.com/">
+  <meta property="og:image" content="https://piratechain.com/assets/img/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@PirateChain">
+  <meta name="twitter:title" content="Pirate Chain (ARRR) | Default Privacy Coin with zk-SNARKs">
+  <meta name="twitter:description" content="Pirate Chain (ARRR) is a mandatory privacy cryptocurrency with default zk-SNARKs, Ironwood shielded pool, and dPoW 51% attack protection. Fair launch 2018.">
+  <meta name="twitter:image" content="https://piratechain.com/assets/img/og-default.png">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/pirate-favicon.svg">
+  <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/ibm-plex-mono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://piratechain.com/#organization",
+      "name": "Pirate Chain",
+      "alternateName": [
+        "PirateChain",
+        "ARRR"
+      ],
+      "url": "https://piratechain.com/",
+      "logo": "https://piratechain.com/assets/img/pirate-favicon.svg",
+      "sameAs": [
+        "https://github.com/PirateNetwork",
+        "https://x.com/PirateChain",
+        "https://t.me/piratechain",
+        "https://discord.com/invite/sqrCJce",
+        "https://www.youtube.com/@PirateChain"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://piratechain.com/#website",
+      "url": "https://piratechain.com/",
+      "name": "Pirate Chain (ARRR)",
+      "description": "Official website of Pirate Chain (ARRR), a mandatory privacy cryptocurrency with zk-SNARKs, Ironwood shielded pool, and dPoW 51% attack protection.",
+      "publisher": {
+        "@id": "https://piratechain.com/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Pirate Chain and what is ARRR?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pirate Chain (ARRR) is an open-source, proof-of-work privacy coin and peer-to-peer digital cash network launched on August 29, 2018. Every peer-to-peer transaction uses mandatory zero-knowledge proofs (zk-SNARKs) inside the Ironwood shielded pool so sender, recipient, and amount remain encrypted on the shielded ledger."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Pirate Chain traceable?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Unlike blockchains with optional privacy where transparent addresses leak transaction graphs, Pirate Chain enforces default shielded transactions across all peer-to-peer transfers. Without a holder voluntarily sharing a viewing key or disclosure key, on-chain observers cannot link senders, recipients, or balances."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Pirate Chain safe from 51% attacks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pirate Chain combines Equihash (200,9) mining with Delayed Proof of Work (dPoW). Through Komodo dPoW notarization, Pirate Chain block hashes are periodically notarized onto Litecoin, providing 51% attack protection that requires an attacker to reorganize both Pirate Chain and Litecoin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What changed in the Pirate Chain October 2026 Ironwood upgrade?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On October 3, 2026, Pirate Chain upgraded directly to the Ironwood shielded pool alongside a coordinated dPoW consensus update, skipping Orchard entirely. Ironwood introduces modern native shielded addresses (pirate1...), faster proving, and clean migration paths from legacy Sapling pool funds."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Pirate Chain wallet should I use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For most users on desktop or mobile, Stashi Wallet with Supernova Sync offers rapid syncing, native Ironwood support, and built-in Tor wallet routing. For independent full-chain validation without lightwallet servers, run the Treasure Chest full node wallet or Pirate Chain CLI node."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I buy ARRR with no KYC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can acquire ARRR without custodial account verification using peer-to-peer atomic swaps (such as an ARRR to LTC atomic swap via Gleec Wallet or Gleec DEX on the Komodo DeFi Framework) or via the Verus vARRR bridge before shielding back to native ARRR."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/" aria-label="Pirate Chain home">
+        <img src="/assets/img/pirate-p.svg" alt="" width="28" height="28">
+        <span>Pirate Chain</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="/wallets/">Wallets</a>
+        <a href="/technology/">Technology</a>
+        <a href="/exchanges/">Buy & Swap</a>
+        <a href="/mining/">Mining</a>
+        <a href="/ironwood/">Ironwood</a>
+        <a href="/ecosystem/">Ecosystem</a>
+        <a href="/donate/">Donate</a>
+      </nav>
+
+      <div class="header-cta">
+        <a class="button button-gold button-sm" href="/wallets/">Get Wallet</a>
+      </div>
+
+      <details class="mobile-nav">
+        <summary aria-label="Open navigation menu">Menu</summary>
+        <nav class="mobile-nav-panel" aria-label="Mobile navigation">
+          <a href="/wallets/">Wallets</a>
+          <a href="/technology/">Technology</a>
+          <a href="/exchanges/">Buy & Swap</a>
+          <a href="/mining/">Mining</a>
+          <a href="/ironwood/">Ironwood</a>
+          <a href="/ecosystem/">Ecosystem</a>
+          <a href="/donate/">Donate</a>
+          <a href="/comparisons/pirate-chain-vs-monero/">ARRR vs Monero</a>
+          <a href="/comparisons/pirate-chain-vs-zcash/">ARRR vs Zcash</a>
+          <a class="button button-gold button-sm" href="/wallets/">Download Wallet</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+  <section class="hero">
+    <div class="shell">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="kicker">Mandatory Privacy Cryptocurrency (ARRR)</span>
+          <h1>Money made <em>private.</em></h1>
+          <p class="lead">Pirate Chain (ARRR) is a peer-to-peer, open-source privacy coin and shielded cryptocurrency that hides the sender, recipient, and amount of every transaction by default using zk-SNARKs, the Ironwood shielded pool, and Delayed Proof of Work (dPoW).</p>
+          <div class="button-row">
+            <a class="button button-gold" href="/wallets/">Download Wallet</a>
+            <a class="button button-outline" href="/exchanges/">Buy / Swap ARRR</a>
+            <a class="text-link" href="/ironwood/">October 2026 Ironwood Upgrade</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="orbit"></div>
+          <div class="orbit orbit-mid"></div>
+          <div class="orbit orbit-inner"></div>
+          <div class="hero-mark-frame">
+            <img src="/assets/img/pirate-p-gold-scene.svg" alt="" width="240" height="240" fetchpriority="high">
+          </div>
+        </div>
+      </div>
+
+      <dl class="metrics-strip" aria-label="Pirate Chain protocol specifications">
+        <div>
+          <dt>Launch Model</dt>
+          <dd>Fair Launch (2018)</dd>
+        </div>
+        <div>
+          <dt>Max Supply</dt>
+          <dd>200 Million ARRR</dd>
+        </div>
+        <div>
+          <dt>Tax &amp; Premine</dt>
+          <dd>0% Premine / ICO / Tax</dd>
+        </div>
+        <div>
+          <dt>Privacy Standard</dt>
+          <dd>100% Shielded Default</dd>
+        </div>
+        <div>
+          <dt>Finality</dt>
+          <dd>dPoW Notarized (LTC)</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="what-is-pirate-title">
+    <div class="shell">
+      <div class="section-head">
+        <div class="section-head-copy">
+          <span class="kicker">Privacy By Default</span>
+          <h2 id="what-is-pirate-title">What is Pirate Chain (ARRR)?</h2>
+        </div>
+        <p>PirateChain was engineered as a private cryptocurrency, private digital cash, and a truly fungible cryptocurrency: zero transparent peer-to-peer addresses, zero opt-in privacy leaks.</p>
+      </div>
+
+      <div class="grid-3" data-reveal>
+        <article class="card">
+          <img class="card-icon" src="/assets/img/pools/ironwood.svg" alt="Ironwood shielded pool icon" width="44" height="44" loading="lazy">
+          <h3>Mandatory zk-SNARKs &amp; Ironwood</h3>
+          <p>Every peer-to-peer transfer on this anonymous cryptocurrency and untraceable cryptocurrency network executes as a shielded z-transaction. Following the October 3, 2026 upgrade, the <a href="/ironwood/">Ironwood shielded pool</a> builds on the historic Sapling pool with a single unified anonymity set (anonset).</p>
+        </article>
+
+        <article class="card">
+          <img class="card-icon" src="/assets/img/pools/sapling.svg" alt="Delayed Proof of Work security icon" width="44" height="44" loading="lazy">
+          <h3>dPoW 51% Attack Protection</h3>
+          <p>As a proof of work privacy coin secured by Equihash (200,9) mining, ARRR coin adds Komodo dPoW notarization checkpoints anchored onto Litecoin. Litecoin notarization hardens finality against chain reorganizations and double-spend attacks.</p>
+        </article>
+
+        <article class="card">
+          <img class="card-icon" src="/assets/img/wallets/paper-wallet-gold.svg" alt="Viewing key selective disclosure icon" width="44" height="44" loading="lazy">
+          <h3>Viewing &amp; Disclosure Keys</h3>
+          <p>Financial privacy never prevents voluntary compliance. Holders of ARRR crypto can export a cryptographic viewing key or disclosure key to prove specific incoming payments to an auditor, merchant, or tax authority without exposing spending keys.</p>
+        </article>
+      </div>
+
+      <div class="card-actions" style="margin-top: 1.5rem;">
+        <a class="button button-outline button-sm" href="/technology/">Explore Full Cryptography &amp; Architecture</a>
+        <a class="text-link" href="/ironwood/">Read the Ironwood Upgrade Guide</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-alt" aria-labelledby="wallets-preview-title">
+    <div class="shell">
+      <div class="section-head">
+        <div class="section-head-copy">
+          <span class="kicker">Self-Custody Wallets</span>
+          <h2 id="wallets-preview-title">Choose your Pirate Chain wallet.</h2>
+        </div>
+        <p>Every release below syncs directly from official GitHub builds with verifiable SHA-256 checksums and GPG signatures.</p>
+      </div>
+
+      <!-- AUTO-RELEASE:HOME-WALLETS:START -->
+<div class="grid-3">
+      <article class="card card-featured">
+        <img class="card-icon" src="/assets/img/stashi/stashi-gold-mark.svg" alt="Stashi Wallet emblem" width="44" height="44" loading="lazy">
+        <div class="badge-row">
+          <span class="badge badge-gold">Recommended</span>
+          <span class="badge">v1.3.0</span>
+        </div>
+        <h3>Stashi Wallet</h3>
+        <p>Modern non-custodial privacy wallet powered by Supernova Sync with native Ironwood shielded pool support and built-in Tor wallet routing across Windows, macOS, Linux, and Android APK.</p>
+        <div class="card-actions">
+          <a class="button button-gold button-sm" href="/wallets/#stashi">Download Stashi</a>
+          <a class="text-link" href="https://play.google.com/store/apps/details?id=com.pirate.wallet" rel="noopener noreferrer">Google Play</a>
+        </div>
+      </article>
+      <article class="card">
+        <img class="card-icon" src="/assets/img/wallets/treasure-chest-gold.svg" alt="Treasure Chest full node wallet emblem" width="44" height="44" loading="lazy">
+        <div class="badge-row">
+          <span class="badge">Full Node</span>
+          <span class="badge">v6.0.14-b14db80</span>
+        </div>
+        <h3>Treasure Chest</h3>
+        <p>Sovereign Treasure Chest full node wallet validating the complete Pirate Chain blockchain locally with zero reliance on third-party lightwallet servers.</p>
+        <div class="card-actions">
+          <a class="button button-outline button-sm" href="/wallets/#treasure-chest">Download Full Node</a>
+          <a class="text-link" href="/wallets/#sync-guide">Sync guide</a>
+        </div>
+      </article>
+      <article class="card">
+        <img class="card-icon" src="/assets/img/wallets/cli-gold.svg" alt="Pirate Chain CLI and Paper Wallet emblem" width="44" height="44" loading="lazy">
+        <div class="badge-row">
+          <span class="badge">CLI &amp; Cold Storage</span>
+          <span class="badge">v6.0.14-b14db80</span>
+        </div>
+        <h3>CLI, Paper &amp; Mobile</h3>
+        <p>Run a headless Pirate Chain CLI node, generate offline keys with Pirate Chain paper wallet, use Edge Wallet ARRR on iOS, or restore legacy seeds via Pirate Wallet Lite Recovery.</p>
+        <div class="card-actions">
+          <a class="button button-outline button-sm" href="/wallets/#cli">All Wallets &amp; Checksums</a>
+        </div>
+      </article>
+    </div>
+    <!-- AUTO-RELEASE:HOME-WALLETS:END -->
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="compare-preview-title">
+    <div class="shell">
+      <div class="section-head">
+        <div class="section-head-copy">
+          <span class="kicker">Objective Benchmarks</span>
+          <h2 id="compare-preview-title">Default privacy vs optional privacy.</h2>
+        </div>
+        <p>Evaluating the best privacy coins 2026 requires comparing real protocol guarantees rather than slogans. Review our technical breakdowns side by side.</p>
+      </div>
+
+      <div class="table-wrap" data-reveal>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th scope="col">Protocol Dimension</th>
+              <th scope="col" class="col-highlight">Pirate Chain (ARRR)</th>
+              <th scope="col">Monero (XMR)</th>
+              <th scope="col">Zcash (ZEC)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Privacy Model</th>
+              <td class="col-highlight">Mandatory shielded zk-SNARKs (Ironwood pool)</td>
+              <td>Mandatory RingCT / stealth addresses</td>
+              <td>Optional (transparent t-addresses + shielded pools)</td>
+            </tr>
+            <tr>
+              <th scope="row">51% Attack Security</th>
+              <td class="col-highlight">Equihash (200,9) + dPoW notarized to Litecoin</td>
+              <td>RandomX CPU proof of work</td>
+              <td>Equihash (200,9) proof of work</td>
+            </tr>
+            <tr>
+              <th scope="row">Supply &amp; Launch</th>
+              <td class="col-highlight">200M cap, fair launch, 0% dev tax</td>
+              <td>Tail emission (0.6 XMR/block forever)</td>
+              <td>21M cap, protocol dev fund allocations</td>
+            </tr>
+            <tr>
+              <th scope="row">Auditability</th>
+              <td class="col-highlight">Per-address viewing &amp; disclosure keys</td>
+              <td>Private view key (incoming outputs)</td>
+              <td>Unified viewing keys</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="button-row" style="margin-top: 1.5rem;">
+        <a class="button button-outline" href="/comparisons/pirate-chain-vs-monero/">Pirate Chain vs Monero (ARRR vs XMR)</a>
+        <a class="button button-outline" href="/comparisons/pirate-chain-vs-zcash/">Pirate Chain vs Zcash (ARRR vs ZEC)</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-alt" aria-labelledby="ecosystem-preview-title">
+    <div class="shell">
+      <div class="section-head">
+        <div class="section-head-copy">
+          <span class="kicker">Use &amp; Trade ARRR</span>
+          <h2 id="ecosystem-preview-title">Non-custodial swaps, bridges &amp; merchants.</h2>
+        </div>
+        <p>Spend, accept, and exchange private digital cash without surrendering custody or personal identity documents.</p>
+      </div>
+
+      <div class="grid-3" data-reveal>
+        <article class="card">
+          <img class="card-icon" src="/assets/img/swaps/exchanges-gold.svg" alt="Atomic swaps icon" width="44" height="44" loading="lazy">
+          <h3>Komodo DeFi Framework (KDF) &amp; Gleec DEX</h3>
+          <p>Trade peer-to-peer via trustless atomic swaps, including ARRR to LTC atomic swap pairs on Gleec Wallet and Gleec DEX with zero KYC custody risk.</p>
+          <div class="card-actions">
+            <a class="text-link" href="/exchanges/">Buy &amp; Swap Guide</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card-icon" src="/assets/img/explore/varrr-gold.svg" alt="vARRR bridge icon" width="44" height="44" loading="lazy">
+          <h3>vARRR &amp; Verus Bridge</h3>
+          <p>Bridge native ARRR into vARRR on the Verus protocol for decentralized liquidity pools, with clear documentation of the public-to-shielded privacy boundary.</p>
+          <div class="card-actions">
+            <a class="text-link" href="/exchanges/#varrr">Explore vARRR Bridge</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card-icon" src="/assets/img/explore/arrrmada-gold.svg" alt="ARRRmada merchant directory icon" width="44" height="44" loading="lazy">
+          <h3>ARRRmada, Pirate BTCPay &amp; bARRRter</h3>
+          <p>Discover merchants accepting ARRR on ARRRmada, deploy Pirate BTCPay or PiratePay as a private crypto payment gateway, or trade goods peer-to-peer on bARRRter.</p>
+          <div class="card-actions">
+            <a class="text-link" href="/ecosystem/">Browse Ecosystem</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="support" aria-labelledby="donate-home-title">
+    <div class="shell">
+      <h2 id="donate-home-title" class="sr-only">Donate to Pirate Chain</h2>
+      <div class="donation-card" data-reveal>
+      <div>
+        <span class="kicker">Community Funded</span>
+        <h3>Support Independent Privacy Engineering</h3>
+        <p style="margin-top: 0.6rem;">Pirate Chain launched in August 2018 with no premine, no ICO, no dev tax, and no founders fee. Protocol upgrades, wallet security audits, and infrastructure are funded directly by community contributions.</p>
+        <div class="donation-address-box">
+          <label for="home-arrr-address" class="meta-updated">Official Pirate Chain (ARRR) General Donation Address (Ironwood Unified)</label>
+          <div class="donation-input-row">
+            <input
+              id="home-arrr-address"
+              class="donation-address-field"
+              type="text"
+              readonly
+              spellcheck="false"
+              aria-label="Official Pirate Chain ARRR general donation address"
+              value="pirate1qdr6uuykaza6lmuzv4apv4epc2w2w24t4907w7jv7k2rv9m3kc65chjza9j3pwu99d22qum029c"
+            >
+            <button
+              type="button"
+              class="button button-gold donation-copy-btn"
+              data-copy-donation="home-arrr-address"
+              data-copy-status="home-copy-status"
+              data-label-default="Copy Address"
+              data-label-copied="Address Copied"
+            >
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <rect x="5" y="5" width="8.5" height="8.5" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2H3.5A1.5 1.5 0 0 0 2 3.5V9.5A1.5 1.5 0 0 0 3.5 11H5" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+              <span>Copy Address</span>
+            </button>
+          </div>
+          <p id="home-copy-status" class="meta-updated" aria-live="polite" style="min-height: 1.2em;"></p>
+        </div>
+        <div class="card-actions" style="margin-top: 0.35rem;">
+          <a class="text-link" href="/donate/">View multi-asset addresses &amp; viewing key audits</a>
+        </div>
+      </div>
+      <div class="donation-qr-panel">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" width="180" height="180" role="img" aria-label="QR code for official Pirate Chain ARRR general donation address" shape-rendering="crispEdges"><rect width="41" height="41" fill="#f5f3ed"/><path fill="#101111" d="M2,2h7v1h-7zM11,2h3v1h-3zM15,2h3v1h-3zM21,2h5v1h-5zM28,2h1v1h-1zM32,2h7v1h-7zM2,3h1v1h-1zM8,3h1v1h-1zM11,3h1v1h-1zM15,3h5v1h-5zM22,3h3v1h-3zM29,3h1v1h-1zM32,3h1v1h-1zM38,3h1v1h-1zM2,4h1v1h-1zM4,4h3v1h-3zM8,4h1v1h-1zM10,4h1v1h-1zM12,4h2v1h-2zM17,4h1v1h-1zM23,4h1v1h-1zM25,4h2v1h-2zM28,4h1v1h-1zM30,4h1v1h-1zM32,4h1v1h-1zM34,4h3v1h-3zM38,4h1v1h-1zM2,5h1v1h-1zM4,5h3v1h-3zM8,5h1v1h-1zM10,5h1v1h-1zM12,5h2v1h-2zM16,5h2v1h-2zM19,5h2v1h-2zM22,5h1v1h-1zM24,5h1v1h-1zM27,5h3v1h-3zM32,5h1v1h-1zM34,5h3v1h-3zM38,5h1v1h-1zM2,6h1v1h-1zM4,6h3v1h-3zM8,6h1v1h-1zM10,6h1v1h-1zM18,6h1v1h-1zM21,6h3v1h-3zM25,6h2v1h-2zM28,6h1v1h-1zM30,6h1v1h-1zM32,6h1v1h-1zM34,6h3v1h-3zM38,6h1v1h-1zM2,7h1v1h-1zM8,7h1v1h-1zM10,7h2v1h-2zM13,7h1v1h-1zM15,7h1v1h-1zM17,7h2v1h-2zM23,7h1v1h-1zM26,7h1v1h-1zM28,7h3v1h-3zM32,7h1v1h-1zM38,7h1v1h-1zM2,8h7v1h-7zM10,8h1v1h-1zM12,8h1v1h-1zM14,8h1v1h-1zM16,8h1v1h-1zM18,8h1v1h-1zM20,8h1v1h-1zM22,8h1v1h-1zM24,8h1v1h-1zM26,8h1v1h-1zM28,8h1v1h-1zM30,8h1v1h-1zM32,8h7v1h-7zM10,9h2v1h-2zM13,9h3v1h-3zM21,9h1v1h-1zM23,9h1v1h-1zM25,9h1v1h-1zM28,9h1v1h-1zM2,10h1v1h-1zM4,10h5v1h-5zM11,10h1v1h-1zM13,10h2v1h-2zM17,10h3v1h-3zM22,10h1v1h-1zM24,10h1v1h-1zM27,10h2v1h-2zM30,10h1v1h-1zM33,10h4v1h-4zM38,10h1v1h-1zM3,11h1v1h-1zM5,11h2v1h-2zM9,11h1v1h-1zM11,11h2v1h-2zM15,11h1v1h-1zM17,11h1v1h-1zM20,11h8v1h-8zM31,11h1v1h-1zM33,11h1v1h-1zM37,11h1v1h-1zM7,12h2v1h-2zM10,12h3v1h-3zM15,12h1v1h-1zM17,12h4v1h-4zM23,12h1v1h-1zM26,12h2v1h-2zM29,12h4v1h-4zM34,12h1v1h-1zM36,12h3v1h-3zM2,13h1v1h-1zM7,13h1v1h-1zM9,13h1v1h-1zM11,13h3v1h-3zM17,13h1v1h-1zM20,13h2v1h-2zM23,13h4v1h-4zM32,13h1v1h-1zM37,13h2v1h-2zM2,14h4v1h-4zM8,14h1v1h-1zM10,14h1v1h-1zM13,14h3v1h-3zM17,14h3v1h-3zM22,14h1v1h-1zM24,14h2v1h-2zM27,14h3v1h-3zM31,14h2v1h-2zM34,14h3v1h-3zM6,15h2v1h-2zM9,15h1v1h-1zM11,15h2v1h-2zM15,15h2v1h-2zM19,15h1v1h-1zM21,15h1v1h-1zM23,15h3v1h-3zM30,15h2v1h-2zM33,15h1v1h-1zM35,15h1v1h-1zM37,15h1v1h-1zM2,16h2v1h-2zM6,16h1v1h-1zM8,16h4v1h-4zM16,16h3v1h-3zM22,16h1v1h-1zM24,16h1v1h-1zM26,16h2v1h-2zM29,16h5v1h-5zM35,16h2v1h-2zM38,16h1v1h-1zM2,17h2v1h-2zM7,17h1v1h-1zM10,17h1v1h-1zM12,17h2v1h-2zM17,17h1v1h-1zM21,17h1v1h-1zM23,17h4v1h-4zM28,17h2v1h-2zM37,17h1v1h-1zM3,18h1v1h-1zM5,18h11v1h-11zM19,18h2v1h-2zM22,18h1v1h-1zM24,18h5v1h-5zM32,18h7v1h-7zM9,19h2v1h-2zM12,19h2v1h-2zM15,19h1v1h-1zM17,19h2v1h-2zM21,19h1v1h-1zM23,19h3v1h-3zM30,19h2v1h-2zM33,19h1v1h-1zM35,19h2v1h-2zM2,20h1v1h-1zM4,20h1v1h-1zM6,20h3v1h-3zM14,20h2v1h-2zM19,20h1v1h-1zM23,20h1v1h-1zM29,20h2v1h-2zM32,20h1v1h-1zM34,20h5v1h-5zM3,21h2v1h-2zM6,21h1v1h-1zM9,21h1v1h-1zM11,21h3v1h-3zM15,21h1v1h-1zM18,21h1v1h-1zM21,21h1v1h-1zM23,21h1v1h-1zM26,21h1v1h-1zM28,21h1v1h-1zM38,21h1v1h-1zM2,22h1v1h-1zM4,22h3v1h-3zM8,22h1v1h-1zM10,22h1v1h-1zM15,22h1v1h-1zM18,22h3v1h-3zM24,22h2v1h-2zM27,22h1v1h-1zM30,22h1v1h-1zM32,22h3v1h-3zM36,22h1v1h-1zM38,22h1v1h-1zM3,23h1v1h-1zM5,23h1v1h-1zM12,23h2v1h-2zM21,23h5v1h-5zM27,23h2v1h-2zM30,23h2v1h-2zM33,23h1v1h-1zM35,23h1v1h-1zM37,23h1v1h-1zM2,24h2v1h-2zM6,24h1v1h-1zM8,24h1v1h-1zM11,24h3v1h-3zM16,24h2v1h-2zM20,24h1v1h-1zM23,24h2v1h-2zM29,24h2v1h-2zM33,24h1v1h-1zM37,24h2v1h-2zM5,25h1v1h-1zM7,25h1v1h-1zM9,25h1v1h-1zM12,25h2v1h-2zM15,25h1v1h-1zM17,25h2v1h-2zM20,25h1v1h-1zM23,25h2v1h-2zM29,25h4v1h-4zM37,25h1v1h-1zM2,26h1v1h-1zM7,26h2v1h-2zM11,26h4v1h-4zM17,26h1v1h-1zM19,26h2v1h-2zM22,26h1v1h-1zM27,26h3v1h-3zM31,26h4v1h-4zM36,26h3v1h-3zM2,27h2v1h-2zM7,27h1v1h-1zM9,27h1v1h-1zM11,27h3v1h-3zM17,27h1v1h-1zM21,27h1v1h-1zM23,27h4v1h-4zM30,27h1v1h-1zM37,27h1v1h-1zM2,28h1v1h-1zM4,28h1v1h-1zM6,28h3v1h-3zM10,28h2v1h-2zM16,28h5v1h-5zM24,28h1v1h-1zM27,28h12v1h-12zM2,29h1v1h-1zM4,29h1v1h-1zM7,29h1v1h-1zM9,29h1v1h-1zM13,29h1v1h-1zM15,29h1v1h-1zM20,29h1v1h-1zM22,29h2v1h-2zM26,29h1v1h-1zM34,29h2v1h-2zM2,30h1v1h-1zM6,30h3v1h-3zM11,30h2v1h-2zM14,30h1v1h-1zM16,30h5v1h-5zM22,30h1v1h-1zM27,30h8v1h-8zM36,30h1v1h-1zM38,30h1v1h-1zM11,31h5v1h-5zM21,31h2v1h-2zM24,31h2v1h-2zM27,31h1v1h-1zM30,31h1v1h-1zM34,31h1v1h-1zM37,31h1v1h-1zM2,32h7v1h-7zM10,32h3v1h-3zM14,32h1v1h-1zM17,32h1v1h-1zM19,32h2v1h-2zM22,32h2v1h-2zM27,32h1v1h-1zM30,32h1v1h-1zM32,32h1v1h-1zM34,32h2v1h-2zM38,32h1v1h-1zM2,33h1v1h-1zM8,33h1v1h-1zM10,33h1v1h-1zM13,33h2v1h-2zM17,33h2v1h-2zM20,33h1v1h-1zM22,33h3v1h-3zM30,33h1v1h-1zM34,33h1v1h-1zM38,33h1v1h-1zM2,34h1v1h-1zM4,34h3v1h-3zM8,34h1v1h-1zM10,34h2v1h-2zM13,34h1v1h-1zM15,34h1v1h-1zM17,34h1v1h-1zM19,34h2v1h-2zM25,34h12v1h-12zM38,34h1v1h-1zM2,35h1v1h-1zM4,35h3v1h-3zM8,35h1v1h-1zM10,35h2v1h-2zM14,35h1v1h-1zM16,35h1v1h-1zM18,35h1v1h-1zM21,35h5v1h-5zM27,35h2v1h-2zM31,35h4v1h-4zM37,35h2v1h-2zM2,36h1v1h-1zM4,36h3v1h-3zM8,36h1v1h-1zM10,36h1v1h-1zM12,36h2v1h-2zM17,36h2v1h-2zM22,36h3v1h-3zM26,36h1v1h-1zM28,36h1v1h-1zM31,36h1v1h-1zM36,36h3v1h-3zM2,37h1v1h-1zM8,37h1v1h-1zM11,37h1v1h-1zM13,37h3v1h-3zM17,37h1v1h-1zM20,37h1v1h-1zM23,37h1v1h-1zM25,37h2v1h-2zM30,37h2v1h-2zM33,37h1v1h-1zM38,37h1v1h-1zM2,38h7v1h-7zM14,38h1v1h-1zM18,38h2v1h-2zM21,38h1v1h-1zM24,38h6v1h-6zM31,38h3v1h-3zM35,38h4v1h-4z"/></svg>
+        <span class="donation-qr-caption">Scan with Stashi Wallet</span>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <section class="band band-alt" id="faq" aria-labelledby="faq-title">
+    <div class="shell">
+      <div class="section-head">
+        <div class="section-head-copy">
+          <span class="kicker">Frequently Asked Questions</span>
+          <h2 id="faq-title">Straight answers on ARRR.</h2>
+        </div>
+        <p>Core protocol facts covering traceability, 51% attack protection, the Ironwood upgrade, and wallet self-custody.</p>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>What is Pirate Chain and what is ARRR?</summary>
+          <div class="faq-body"><p>Pirate Chain (ARRR) is an open-source, proof-of-work privacy coin and peer-to-peer digital cash network launched on August 29, 2018. Every peer-to-peer transaction uses mandatory zero-knowledge proofs (zk-SNARKs) inside the Ironwood shielded pool so sender, recipient, and amount remain encrypted on the shielded ledger.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Is Pirate Chain traceable?</summary>
+          <div class="faq-body"><p>No. Unlike blockchains with optional privacy where transparent addresses leak transaction graphs, Pirate Chain enforces default shielded transactions across all peer-to-peer transfers. Without a holder voluntarily sharing a viewing key or disclosure key, on-chain observers cannot link senders, recipients, or balances.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Is Pirate Chain safe from 51% attacks?</summary>
+          <div class="faq-body"><p>Pirate Chain combines Equihash (200,9) mining with Delayed Proof of Work (dPoW). Through Komodo dPoW notarization, Pirate Chain block hashes are periodically notarized onto Litecoin, providing 51% attack protection that requires an attacker to reorganize both Pirate Chain and Litecoin.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>What changed in the Pirate Chain October 2026 Ironwood upgrade?</summary>
+          <div class="faq-body"><p>On October 3, 2026, Pirate Chain upgraded directly to the Ironwood shielded pool alongside a coordinated dPoW consensus update, skipping Orchard entirely. Ironwood introduces modern native shielded addresses (pirate1...), faster proving, and clean migration paths from legacy Sapling pool funds.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Which Pirate Chain wallet should I use?</summary>
+          <div class="faq-body"><p>For most users on desktop or mobile, Stashi Wallet with Supernova Sync offers rapid syncing, native Ironwood support, and built-in Tor wallet routing. For independent full-chain validation without lightwallet servers, run the Treasure Chest full node wallet or Pirate Chain CLI node.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>How do I buy ARRR with no KYC?</summary>
+          <div class="faq-body"><p>You can acquire ARRR without custodial account verification using peer-to-peer atomic swaps (such as an ARRR to LTC atomic swap via Gleec Wallet or Gleec DEX on the Komodo DeFi Framework) or via the Verus vARRR bridge before shielding back to native ARRR.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <img src="/assets/img/pirate-p.svg" alt="" width="28" height="28" loading="lazy">
+            <span>Pirate Chain</span>
+          </a>
+          <p>Open-source, proof-of-work privacy cryptocurrency enforcing mandatory shielded transactions with zk-SNARKs, the Ironwood shielded pool, and dPoW 51% attack protection.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Network</h3>
+          <ul>
+            <li><a href="/technology/">Privacy Architecture</a></li>
+            <li><a href="/ironwood/">Ironwood Upgrade</a></li>
+            <li><a href="/mining/">Mining &amp; Tokenomics</a></li>
+            <li><a href="https://explorer.piratechain.com/" rel="noopener noreferrer">Block Explorer</a></li>
+            <li><a href="https://anonset.dexstats.info/" rel="noopener noreferrer">Anonset Tracker</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Wallets &amp; Swaps</h3>
+          <ul>
+            <li><a href="/wallets/#stashi">Stashi Wallet</a></li>
+            <li><a href="/wallets/#treasure-chest">Treasure Chest</a></li>
+            <li><a href="/wallets/#cli">Pirate CLI &amp; Paper</a></li>
+            <li><a href="/exchanges/">Buy &amp; Swap ARRR</a></li>
+            <li><a href="/exchanges/#varrr">vARRR Bridge</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Comparisons</h3>
+          <ul>
+            <li><a href="/comparisons/pirate-chain-vs-monero/">Pirate Chain vs Monero</a></li>
+            <li><a href="/comparisons/pirate-chain-vs-zcash/">Pirate Chain vs Zcash</a></li>
+            <li><a href="/ecosystem/">Merchants &amp; Ecosystem</a></li>
+            <li><a href="/donate/">Donate &amp; Crowdfunding</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Resources</h3>
+          <ul>
+            <li><a href="https://github.com/PirateNetwork" rel="noopener noreferrer">GitHub Organization</a></li>
+            <li><a href="https://github.com/PirateNetwork/pirate-docs/blob/master/assets/whitepaper/Pirate_Chain_White_Paper.pdf" rel="noopener noreferrer">Whitepaper (PDF)</a></li>
+            <li><a href="https://piratenetwork.github.io/Stashi-Wallet/" rel="noopener noreferrer">Stashi Documentation</a></li>
+            <li><a href="https://github.com/PirateNetwork/mediakit" rel="noopener noreferrer">Brand Media Kit</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-motto">
+          <img src="/assets/img/pirate.svg" alt="" width="24" height="24" loading="lazy">
+          <span>Privacy is a human right. Fair launch since August 29, 2018.</span>
+        </div>
+
+        <div class="footer-socials" aria-label="Official community channels">
+          <a href="https://github.com/PirateNetwork" rel="noopener noreferrer" aria-label="Pirate Chain on GitHub">
+            <img src="/assets/img/os/github.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="https://discord.com/invite/sqrCJce" rel="noopener noreferrer" aria-label="Pirate Chain on Discord">
+            <img src="/assets/img/icons/discord.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="https://t.me/piratechain" rel="noopener noreferrer" aria-label="Pirate Chain on Telegram">
+            <img src="/assets/img/icons/telegram.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="https://x.com/PirateChain" rel="noopener noreferrer" aria-label="Pirate Chain on X">
+            <img src="/assets/img/icons/x-twitter.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="https://www.youtube.com/@PirateChain" rel="noopener noreferrer" aria-label="Pirate Chain on YouTube">
+            <img src="/assets/img/icons/youtube-play.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="/assets/js/main.js"></script>
+</body>
+</html>

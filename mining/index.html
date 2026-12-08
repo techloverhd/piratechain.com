@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mine Pirate Chain (ARRR) | Equihash Calculator & Pools</title>
+  <meta name="description" content="Mine Pirate Chain with Equihash (200,9) ASIC hardware. Compare ARRR mining pools, estimate rewards with our calculator, and view the halving schedule.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://piratechain.com/mining/">
+  <meta name="theme-color" content="#101111">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pirate Chain">
+  <meta property="og:title" content="Mine Pirate Chain (ARRR) | Equihash Calculator & Pools">
+  <meta property="og:description" content="Mine Pirate Chain with Equihash (200,9) ASIC hardware. Compare ARRR mining pools, estimate rewards with our calculator, and view the halving schedule.">
+  <meta property="og:url" content="https://piratechain.com/mining/">
+  <meta property="og:image" content="https://piratechain.com/assets/img/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@PirateChain">
+  <meta name="twitter:title" content="Mine Pirate Chain (ARRR) | Equihash Calculator & Pools">
+  <meta name="twitter:description" content="Mine Pirate Chain with Equihash (200,9) ASIC hardware. Compare ARRR mining pools, estimate rewards with our calculator, and view the halving schedule.">
+  <meta name="twitter:image" content="https://piratechain.com/assets/img/og-default.png">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/pirate-favicon.svg">
+  <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/ibm-plex-mono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://piratechain.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Mining & Tokenomics",
+          "item": "https://piratechain.com/mining/"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "name": "How to mine Pirate Chain (ARRR) with Equihash (200,9) ASIC hardware",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "Prepare an Equihash (200,9) ASIC miner",
+          "text": "Use dedicated Equihash (200,9) ASIC hardware such as Antminer Z15 series miners, as CPU and GPU mining are no longer competitive."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Create a Pirate Chain receiving address",
+          "text": "Generate an address in Stashi Wallet or Treasure Chest to receive your mining pool payouts."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Connect to a verified Pirate Chain mining pool",
+          "text": "Enter the stratum URL of a decentralized pool such as Mining Dutch, Coolmine, zpool, or Himpool and monitor hashrate and payout thresholds."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What algorithm does Pirate Chain mining use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pirate Chain uses Equihash (200,9) proof of work with a 60-second target block time, combined with Delayed Proof of Work (dPoW) notarization onto Litecoin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often does Pirate Chain halve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ARRR block rewards halve every 388,885 blocks (approximately every 270 days), progressing from 256 ARRR at genesis toward a hard 200 million max supply."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/" aria-label="Pirate Chain home">
+        <img src="/assets/img/pirate-p.svg" alt="" width="28" height="28">
+        <span>Pirate Chain</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="/wallets/">Wallets</a>
+        <a href="/technology/">Technology</a>
+        <a href="/exchanges/">Buy & Swap</a>
+        <a href="/mining/" aria-current="page">Mining</a>
+        <a href="/ironwood/">Ironwood</a>
+        <a href="/ecosystem/">Ecosystem</a>
+        <a href="/donate/">Donate</a>
+      </nav>
+
+      <div class="header-cta">
+        <a class="button button-gold button-sm" href="/wallets/">Get Wallet</a>
+      </div>
+
+      <details class="mobile-nav">
+        <summary aria-label="Open navigation menu">Menu</summary>
+        <nav class="mobile-nav-panel" aria-label="Mobile navigation">
+          <a href="/wallets/">Wallets</a>
+          <a href="/technology/">Technology</a>
+          <a href="/exchanges/">Buy & Swap</a>
+          <a href="/mining/" aria-current="page">Mining</a>
+          <a href="/ironwood/">Ironwood</a>
+          <a href="/ecosystem/">Ecosystem</a>
+          <a href="/donate/">Donate</a>
+          <a href="/comparisons/pirate-chain-vs-monero/">ARRR vs Monero</a>
+          <a href="/comparisons/pirate-chain-vs-zcash/">ARRR vs Zcash</a>
+          <a class="button button-gold button-sm" href="/wallets/">Download Wallet</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+  <section class="page-hero">
+    <div class="shell">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Mining &amp; Tokenomics</span>
+      </nav>
+      <span class="kicker">Equihash (200,9) Proof of Work</span>
+      <h1>Mine Pirate Chain (ARRR) &amp; Tokenomics</h1>
+      <p class="lead">Secure the Pirate Chain network with Equihash ASIC mining, compare active Pirate Chain mining pools, estimate daily rewards locally, and audit the complete 200 million max supply halving curve.</p>
+      <div class="page-hero-meta">
+        <span class="badge badge-gold">Equihash (200,9)</span>
+        <span class="badge">60-Second Blocks</span>
+        <span class="badge">Era 11: 0.25 ARRR / Block</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="calculator" aria-labelledby="calc-title">
+    <div class="shell stack-lg">
+      <div class="section-head">
+        <div class="section-head-copy">
+          <span class="kicker">Zero-Tracker Local Estimator</span>
+          <h2 id="calc-title">Pirate Chain Mining Calculator</h2>
+        </div>
+        <p>Estimate gross and net mining rewards strictly inside your browser with zero external API calls. Check live ARRR hashrate on the <a class="prose-link" href="https://explorer.piratechain.com/stats/" rel="noopener noreferrer">block explorer</a> or <a class="prose-link" href="https://dexstats.info/piratehash.php" rel="noopener noreferrer">Dexstats</a> and enter it below.</p>
+      </div>
+
+      <div class="grid-asymmetric">
+        <div class="card card-featured">
+          <form id="mining-calculator-form" novalidate>
+            <div class="calc-grid">
+              <div class="field">
+                <label for="calc-miner-hash">Your Hashrate (kSol/s)</label>
+                <input id="calc-miner-hash" type="number" min="0.1" step="any" value="420">
+              </div>
+              <div class="field">
+                <label for="calc-network-hash">Network Hashrate (kSol/s)</label>
+                <input id="calc-network-hash" type="number" min="1" step="any" value="150000">
+              </div>
+              <div class="field">
+                <label for="calc-block-reward">Block Reward (ARRR)</label>
+                <input id="calc-block-reward" type="number" min="0.0001" step="any" value="0.25">
+              </div>
+              <div class="field">
+                <label for="calc-pool-fee">Pool Fee (%)</label>
+                <input id="calc-pool-fee" type="number" min="0" max="50" step="0.1" value="1">
+              </div>
+              <div class="field">
+                <label for="calc-power-watts">Miner Power Draw (Watts)</label>
+                <input id="calc-power-watts" type="number" min="0" step="10" value="1510">
+              </div>
+              <div class="field">
+                <label for="calc-kwh-cost">Electricity Cost (USD / kWh)</label>
+                <input id="calc-kwh-cost" type="number" min="0" step="0.01" value="0.08">
+              </div>
+              <div class="field">
+                <label for="calc-arrr-price">Optional ARRR Reference Price (USD)</label>
+                <input id="calc-arrr-price" type="number" min="0" step="0.01" value="0">
+              </div>
+              <div class="field">
+                <label>Halving Era Presets</label>
+                <div class="button-row">
+                  <button type="button" class="button button-subtle button-sm" data-reward-preset="0.25">Era 11 (0.25)</button>
+                  <button type="button" class="button button-subtle button-sm" data-reward-preset="0.125">Era 12 (0.125)</button>
+                </div>
+              </div>
+            </div>
+
+            <dl class="calc-results" aria-label="Estimated mining output">
+              <div class="calc-stat">
+                <dt>Daily Output</dt>
+                <dd id="out-daily-arrr">0.9979 ARRR</dd>
+              </div>
+              <div class="calc-stat">
+                <dt>Monthly Output</dt>
+                <dd id="out-monthly-arrr">30.37 ARRR</dd>
+              </div>
+              <div class="calc-stat">
+                <dt>Yearly Output</dt>
+                <dd id="out-yearly-arrr">364.5 ARRR</dd>
+              </div>
+              <div class="calc-stat">
+                <dt>Network Share</dt>
+                <dd id="out-network-share">0.2800%</dd>
+              </div>
+              <div class="calc-stat">
+                <dt>Daily Electricity</dt>
+                <dd id="out-daily-power">$2.90 (36.2 kWh)</dd>
+              </div>
+              <div class="calc-stat">
+                <dt>Est. Daily Net (USD)</dt>
+                <dd id="out-daily-net-usd">Enter ARRR price</dd>
+              </div>
+            </dl>
+            <p id="calc-status" class="meta-updated" aria-live="polite" style="margin-top: 0.9rem;">Formula: (Your Hashrate / Network Hashrate) x 1,440 blocks/day x Block Reward x (1 - Pool Fee).</p>
+          </form>
+        </div>
+
+        <aside class="stack-md">
+          <article class="card">
+            <h3>Verified Pirate Chain Mining Pools</h3>
+            <p>Spread hashrate across independent pools rather than concentrating on the largest operator.</p>
+            <ul class="directory-list">
+              <li><a class="directory-item" href="https://www.mining-dutch.nl/pools/pirate.php" rel="noopener noreferrer"><strong>Mining Dutch</strong><span>mining-dutch.nl</span></a></li>
+              <li><a class="directory-item" href="https://coolmine.top/?coin=1" rel="noopener noreferrer"><strong>Coolmine</strong><span>coolmine.top</span></a></li>
+              <li><a class="directory-item" href="https://zpool.ca/" rel="noopener noreferrer"><strong>zpool</strong><span>zpool.ca</span></a></li>
+              <li><a class="directory-item" href="https://himpool.com/pools/arrr" rel="noopener noreferrer"><strong>Himpool</strong><span>himpool.com</span></a></li>
+            </ul>
+            <div class="card-actions">
+              <a class="button button-outline button-sm" href="https://equihash.com/pools?coin=piratechain" rel="noopener noreferrer">Compare All Equihash Pools</a>
+              <a class="text-link" href="https://dexstats.info/piratehash.php" rel="noopener noreferrer">Live ARRR Hashrate</a>
+            </div>
+          </article>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-alt" id="how-to-mine" aria-labelledby="guide-title">
+    <div class="shell stack-lg">
+      <div class="section-head">
+        <div class="section-head-copy">
+          <span class="kicker">Step-by-Step Setup</span>
+          <h2 id="guide-title">How to Mine Pirate Chain (Equihash 200,9)</h2>
+        </div>
+        <p>Practical hardware requirements and pool setup for anyone ready to mine ARRR.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <h3>1. Equihash ASIC Mining Hardware</h3>
+          <p>Pirate Chain runs <strong>Equihash (200,9) mining</strong>, the same memory-hard algorithm mined by dedicated ASIC hardware (such as Antminer Z15 and Z15 Pro units). Consumer CPUs and GPUs cannot mine ARRR profitably against ASIC difficulty.</p>
+        </article>
+
+        <article class="card">
+          <h3>2. Self-Custody Payout Address</h3>
+          <p>Avoid mining directly to centralized exchange deposit addresses. Generate your own receiving address inside <a href="/wallets/#stashi">Stashi Wallet</a> or <a href="/wallets/#treasure-chest">Treasure Chest</a> so coinbase payouts land under your own keys.</p>
+        </article>
+
+        <article class="card">
+          <h3>3. Configure Stratum &amp; Monitor</h3>
+          <p>Point your ASIC controller at your chosen pool's nearest stratum server using your ARRR address as the username, set a worker suffix (<code>address.rig1</code>), and verify accepted shares and payout thresholds.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="tokenomics" aria-labelledby="tokenomics-title">
+    <div class="shell stack-lg">
+      <div class="section-head">
+        <div class="section-head-copy">
+          <span class="kicker">Supply &amp; Issuance</span>
+          <h2 id="tokenomics-title">ARRR Tokenomics &amp; Halving Schedule</h2>
+        </div>
+        <p>The ARRR halving schedule below tracks every 388,885-block reward reduction from our fair launch crypto genesis toward the fixed 200 million max supply.</p>
+      </div>
+
+      <div class="grid-4">
+        <article class="card">
+          <span class="meta-updated">Hard Cap</span>
+          <h3>200 Million Max Supply</h3>
+          <p>Fixed upper limit of 200,000,000 ARRR enforced by consensus rules.</p>
+        </article>
+        <article class="card">
+          <span class="meta-updated">Genesis Integrity</span>
+          <h3>No Premine &amp; No ICO</h3>
+          <p>Zero tokens minted before public mining began on August 29, 2018.</p>
+        </article>
+        <article class="card">
+          <span class="meta-updated">Zero Extraction</span>
+          <h3>No Dev Tax or Founders Fee</h3>
+          <p>100% of every block subsidy goes to proof-of-work miners securing the chain.</p>
+        </article>
+        <article class="card">
+          <span class="meta-updated">Emission Cadence</span>
+          <h3>388,885-Block Halvings</h3>
+          <p>Block subsidy halves every 388,885 blocks (~270 days), distributing over 99.9% of supply in the first decade.</p>
+        </article>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th scope="col">Halving Era</th>
+              <th scope="col">Block Range</th>
+              <th scope="col">Timeframe</th>
+              <th scope="col">Block Reward</th>
+              <th scope="col">Era Issuance (ARRR)</th>
+              <th scope="col">Cumulative Mined</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Era 1</th>
+              <td class="mono">1 - 388,885</td>
+              <td>Aug 2018 - May 2019</td>
+              <td class="mono">256 ARRR</td>
+              <td class="mono">99,554,560</td>
+              <td>
+                <div class="halving-bar-track" aria-hidden="true"><div class="halving-bar-fill" style="width: 50%;"></div></div>
+                <span class="meta-updated">50%</span>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Era 2</th>
+              <td class="mono">388,886 - 777,770</td>
+              <td>May 2019 - Feb 2020</td>
+              <td class="mono">128 ARRR</td>
+              <td class="mono">49,777,280</td>
+              <td>
+                <div class="halving-bar-track" aria-hidden="true"><div class="halving-bar-fill" style="width: 75%;"></div></div>
+                <span class="meta-updated">75%</span>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Era 3</th>
+              <td class="mono">777,771 - 1,166,655</td>
+              <td>Feb 2020 - Nov 2020</td>
+              <td class="mono">64 ARRR</td>
+              <td class="mono">24,888,640</td>
+              <td>
+                <div class="halving-bar-track" aria-hidden="true"><div class="halving-bar-fill" style="width: 87.5%;"></div></div>
+                <span class="meta-updated">87.5%</span>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Era 4</th>
+              <td class="mono">1,166,656 - 1,555,540</td>
+              <td>Nov 2020 - Aug 2021</td>
+              <td class="mono">32 ARRR</td>
+              <td class="mono">12,444,320</td>
+              <td>
+                <div class="halving-bar-track" aria-hidden="true"><div class="halving-bar-fill" style="width: 93.75%;"></div></div>
+                <span class="meta-updated">93.75%</span>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Era 5 - 8</th>
+              <td class="mono">1,555,541 - 3,111,080</td>
+              <td>Aug 2021 - Jul 2024</td>
+              <td class="mono">16 to 2 ARRR</td>
+              <td class="mono">11,666,550</td>
+              <td>
+                <div class="halving-bar-track" aria-hidden="true"><div class="halving-bar-fill" style="width: 99.6%;"></div></div>
+                <span class="meta-updated">99.6%</span>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Era 9</th>
+              <td class="mono">3,111,081 - 3,499,965</td>
+              <td>Jul 2024 - Apr 2025</td>
+              <td class="mono">1.0 ARRR</td>
+              <td class="mono">388,885</td>
+              <td>
+                <div class="halving-bar-track" aria-hidden="true"><div class="halving-bar-fill" style="width: 99.8%;"></div></div>
+                <span class="meta-updated">99.8%</span>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Era 10</th>
+              <td class="mono">3,499,966 - 3,888,850</td>
+              <td>Apr 2025 - Mar 2026</td>
+              <td class="mono">0.5 ARRR</td>
+              <td class="mono">194,442</td>
+              <td>
+                <div class="halving-bar-track" aria-hidden="true"><div class="halving-bar-fill" style="width: 99.9%;"></div></div>
+                <span class="meta-updated">99.9%</span>
+              </td>
+            </tr>
+            <tr class="col-highlight">
+              <th scope="row">Era 11 (Current)</th>
+              <td class="mono">3,888,851 - 4,277,735</td>
+              <td>Mar 2026 - Dec 2026</td>
+              <td class="mono">0.25 ARRR</td>
+              <td class="mono">97,221</td>
+              <td>
+                <div class="halving-bar-track" aria-hidden="true"><div class="halving-bar-fill" style="width: 99.95%;"></div></div>
+                <span class="meta-updated">99.95%</span>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Era 12 (Next)</th>
+              <td class="mono">4,277,736 - 4,666,620</td>
+              <td>Est. Late Dec 2026</td>
+              <td class="mono">0.125 ARRR</td>
+              <td class="mono">48,611</td>
+              <td>
+                <div class="halving-bar-track" aria-hidden="true"><div class="halving-bar-fill" style="width: 99.97%;"></div></div>
+                <span class="meta-updated">99.97%</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <img src="/assets/img/pirate-p.svg" alt="" width="28" height="28" loading="lazy">
+            <span>Pirate Chain</span>
+          </a>
+          <p>Open-source, proof-of-work privacy cryptocurrency enforcing mandatory shielded transactions with zk-SNARKs, the Ironwood shielded pool, and dPoW 51% attack protection.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Network</h3>
+          <ul>
+            <li><a href="/technology/">Privacy Architecture</a></li>
+            <li><a href="/ironwood/">Ironwood Upgrade</a></li>
+            <li><a href="/mining/">Mining &amp; Tokenomics</a></li>
+            <li><a href="https://explorer.piratechain.com/" rel="noopener noreferrer">Block Explorer</a></li>
+            <li><a href="https://anonset.dexstats.info/" rel="noopener noreferrer">Anonset Tracker</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Wallets &amp; Swaps</h3>
+          <ul>
+            <li><a href="/wallets/#stashi">Stashi Wallet</a></li>
+            <li><a href="/wallets/#treasure-chest">Treasure Chest</a></li>
+            <li><a href="/wallets/#cli">Pirate CLI &amp; Paper</a></li>
+            <li><a href="/exchanges/">Buy &amp; Swap ARRR</a></li>
+            <li><a href="/exchanges/#varrr">vARRR Bridge</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Comparisons</h3>
+          <ul>
+            <li><a href="/comparisons/pirate-chain-vs-monero/">Pirate Chain vs Monero</a></li>
+            <li><a href="/comparisons/pirate-chain-vs-zcash/">Pirate Chain vs Zcash</a></li>
+            <li><a href="/ecosystem/">Merchants &amp; Ecosystem</a></li>
+            <li><a href="/donate/">Donate &amp; Crowdfunding</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Resources</h3>
+          <ul>
+            <li><a href="https://github.com/PirateNetwork" rel="noopener noreferrer">GitHub Organization</a></li>
+            <li><a href="https://github.com/PirateNetwork/pirate-docs/blob/master/assets/whitepaper/Pirate_Chain_White_Paper.pdf" rel="noopener noreferrer">Whitepaper (PDF)</a></li>
+            <li><a href="https://piratenetwork.github.io/Stashi-Wallet/" rel="noopener noreferrer">Stashi Documentation</a></li>
+            <li><a href="https://github.com/PirateNetwork/mediakit" rel="noopener noreferrer">Brand Media Kit</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-motto">
+          <img src="/assets/img/pirate.svg" alt="" width="24" height="24" loading="lazy">
+          <span>Privacy is a human right. Fair launch since August 29, 2018.</span>
+        </div>
+
+        <div class="footer-socials" aria-label="Official community channels">
+          <a href="https://github.com/PirateNetwork" rel="noopener noreferrer" aria-label="Pirate Chain on GitHub">
+            <img src="/assets/img/os/github.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="https://discord.com/invite/sqrCJce" rel="noopener noreferrer" aria-label="Pirate Chain on Discord">
+            <img src="/assets/img/icons/discord.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="https://t.me/piratechain" rel="noopener noreferrer" aria-label="Pirate Chain on Telegram">
+            <img src="/assets/img/icons/telegram.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="https://x.com/PirateChain" rel="noopener noreferrer" aria-label="Pirate Chain on X">
+            <img src="/assets/img/icons/x-twitter.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="https://www.youtube.com/@PirateChain" rel="noopener noreferrer" aria-label="Pirate Chain on YouTube">
+            <img src="/assets/img/icons/youtube-play.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="/assets/js/main.js"></script>
+  <script defer src="/assets/js/calculator.js"></script>
+</body>
+</html>
