@@ -1,11 +1,14 @@
 #!/usr/bin/env node
 /**
  * Stages clean public static files into _site/ for GitHub Pages deployment.
+ * Adds content-hash cache busting (?v=<hash>) to local CSS/JS references inside
+ * _site/ so browser caches never serve stale stylesheets after a deploy.
  * When deployed to a GitHub Pages project subpath without a custom CNAME,
  * rewrites root-relative URLs inside _site/ only so source HTML remains clean
  * for root domain production.
  */
 
+import { createHash } from 'node:crypto';
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, extname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -63,26 +66,48 @@ if (hasCname) {
 const rawBase = hasCname ? '' : (process.env.PAGES_BASE_PATH || '').trim();
 const basePath = rawBase && rawBase !== '/' ? `/${rawBase.replace(/^\/+|\/+$/g, '')}` : '';
 
-function walkHtml(dir, out = []) {
+function walkFiles(dir, exts, out = []) {
   for (const name of readdirSync(dir)) {
     const full = join(dir, name);
     const st = statSync(full);
-    if (st.isDirectory()) walkHtml(full, out);
-    else if (extname(name) === '.html') out.push(full);
+    if (st.isDirectory()) walkFiles(full, exts, out);
+    else if (exts.includes(extname(name))) out.push(full);
   }
   return out;
 }
 
-if (basePath) {
-  const htmlFiles = walkHtml(OUT);
-  for (const file of htmlFiles) {
-    let html = readFileSync(file, 'utf8');
-    // Rewrite root-relative href, src, data-releases-url, and meta refresh urls
+// Compute 8-char content hashes for local CSS and JS assets
+const assetHashes = new Map();
+for (const sub of ['assets/css', 'assets/js']) {
+  const dir = join(OUT, sub);
+  if (!existsSync(dir)) continue;
+  for (const file of walkFiles(dir, ['.css', '.js'])) {
+    const rel = `/${file.slice(OUT.length + 1).replace(/\\/g, '/')}`;
+    const hash = createHash('sha256').update(readFileSync(file)).digest('hex').slice(0, 8);
+    assetHashes.set(rel, hash);
+  }
+}
+
+const htmlFiles = walkFiles(OUT, ['.html']);
+for (const file of htmlFiles) {
+  let html = readFileSync(file, 'utf8');
+
+  // Append ?v=<hash> cache-buster to local CSS/JS references
+  for (const [assetPath, hash] of assetHashes.entries()) {
+    html = html.replaceAll(`"${assetPath}"`, `"${assetPath}?v=${hash}"`);
+  }
+
+  // Rewrite root-relative URLs when deploying to a GitHub Pages subpath
+  if (basePath) {
     html = html.replace(/\b(href|src|data-releases-url)="\/(?!\/)/g, `$1="${basePath}/`);
     html = html.replace(/(content="0;\s*url=)\/(?!\/)/gi, `$1${basePath}/`);
-    writeFileSync(file, html, 'utf8');
   }
-  console.log(`Staged _site/ with subpath prefix "${basePath}" (${htmlFiles.length} HTML files updated).`);
-} else {
-  console.log('Staged _site/ for root domain deployment (no subpath rewriting).');
+
+  writeFileSync(file, html, 'utf8');
 }
+
+console.log(
+  basePath
+    ? `Staged _site/ with subpath "${basePath}" and ${assetHashes.size} cache-busted assets (${htmlFiles.length} HTML files).`
+    : `Staged _site/ for root domain with ${assetHashes.size} cache-busted assets (${htmlFiles.length} HTML files).`
+);
