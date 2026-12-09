@@ -183,7 +183,14 @@
         },
         { rootMargin: '0px 0px -6% 0px', threshold: 0.05 }
       );
-      revealNodes.forEach((el) => observer.observe(el));
+      revealNodes.forEach((el) => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight * 0.96) {
+          el.classList.add('is-visible');
+        } else {
+          observer.observe(el);
+        }
+      });
     }
   }
 })();

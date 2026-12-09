@@ -161,7 +161,6 @@ const KEYWORD_BANDS = {
     'PiratePay',
     'ARRRmada',
     'merchants accepting ARRR',
-    'bARRRter',
     'is Pirate Chain traceable',
     'is Pirate Chain safe',
     'Pirate Chain October 2026 Ironwood upgrade',
@@ -345,6 +344,8 @@ for (const rel of CANONICAL_PAGES) {
 
   // Verify removed items do not reappear
   if (/pirateos/i.test(html)) fail(`[REMOVED TERM] Found "PirateOS" in ${rel}`);
+  if (/barrrter/i.test(html)) fail(`[REMOVED TERM] Found "bARRRter" in ${rel}`);
+  if (/data-os-detected/i.test(html)) fail(`[REMOVED UI] Found OS detected banner in ${rel}`);
   if (/komodostats\.com\/ecomap\/smartchain\/PIRATE/i.test(html)) fail(`[DEAD LINK] Found removed komodostats link in ${rel}`);
 }
 

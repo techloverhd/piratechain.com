@@ -31,20 +31,6 @@
   }
 
   const detectedOS = detectOS();
-  const labelMap = {
-    windows: 'Windows',
-    macos: 'macOS',
-    linux: 'Linux',
-    android: 'Android',
-    ios: 'iOS',
-  };
-
-  /* Enhance OS badge banner if present */
-  const osNote = document.querySelector('[data-os-detected]');
-  if (osNote && detectedOS && labelMap[detectedOS]) {
-    osNote.textContent = `${labelMap[detectedOS]} detected!`;
-    osNote.hidden = false;
-  }
 
   /* Bind each wallet release matrix container:
      Only show downloads for the detected OS or the OS clicked by the user. */

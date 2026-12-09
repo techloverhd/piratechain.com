@@ -556,6 +556,15 @@
   align-items: start;
 }
 
+.grid-2 > *,
+.grid-3 > *,
+.grid-4 > *,
+.grid-asymmetric > *,
+.hero-grid > *,
+.network-panel > * {
+  min-width: 0;
+}
+
 .stack-sm > * + * {
   margin-top: 0.75rem;
 }
@@ -768,6 +777,10 @@
 
   .metrics-strip > div:nth-child(even) {
     border-left: 1px solid var(--line) !important;
+  }
+
+  .metrics-strip > div:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
   }
 
   .grid-4,

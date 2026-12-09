@@ -22,5 +22,5 @@
 - [Pirate Chain vs Monero](https://piratechain.com/comparisons/pirate-chain-vs-monero/): Objective technical comparison of ARRR vs XMR.
 - [Pirate Chain vs Zcash](https://piratechain.com/comparisons/pirate-chain-vs-zcash/): Objective comparison of mandatory shielded ARRR vs optional-privacy ZEC.
 - [Ironwood Upgrade](https://piratechain.com/ironwood/): October 3, 2026 Ironwood shielded pool and dPoW upgrade documentation.
-- [Ecosystem](https://piratechain.com/ecosystem/): ARRRmada merchants, Pirate BTCPay, PiratePay, bARRRter, explorers, documentation, and community channels.
+- [Ecosystem](https://piratechain.com/ecosystem/): ARRRmada merchants, Pirate BTCPay, PiratePay, vARRR liquidity, explorers, documentation, and community channels.
 - [Donate & Crowdfunding](https://piratechain.com/donate/): Official ARRR general donation address, official viewing key, multi-asset general addresses, and verifiable crowdfunding viewing keys.

@@ -58,7 +58,7 @@
         "name": "Pirate Chain"
       },
       "datePublished": "2026-10-03",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-09",
       "mainEntityOfPage": "https://piratechain.com/ironwood/"
     },
     {
@@ -147,7 +147,7 @@
       </nav>
       <span class="kicker">Protocol Milestone: October 3, 2026</span>
       <h1>Pirate Chain October 2026 Ironwood Upgrade</h1>
-      <p class="lead">On October 3, 2026, Pirate Chain activated the Ironwood shielded pool and a coordinated Delayed Proof of Work (dPoW) upgrade in a single clean hardfork, skipping Orchard completely.</p>
+      <p class="lead">On October 3, 2026, Pirate Chain activated the Ironwood shielded pool and a coordinated Delayed Proof of Work (dPoW) upgrade in one clean hardfork, skipping Orchard completely.</p>
       <div class="page-hero-meta">
         <span class="badge badge-ok">Activated October 3, 2026</span>
         <span class="badge badge-gold">Native pirate1... Shielded Addresses</span>
@@ -162,24 +162,26 @@
           <span class="kicker">Architecture Decision</span>
           <h2 id="why-ironwood-title">Why Pirate Chain Skipped Orchard for Ironwood</h2>
         </div>
-        <p>Every extra shielded pool fragments the anonymity set and adds long-term consensus complexity. Going straight to Ironwood kept Pirate Chain lean and cohesive.</p>
+        <p>Every extra shielded pool splits the anonymity set and multiplies consensus maintenance. Jumping directly to Ironwood kept the protocol clean and unified.</p>
       </div>
 
       <div class="grid-3">
         <article class="card">
-          <img class="card-icon" src="/assets/img/pools/ironwood.svg" alt="Ironwood pool icon" width="44" height="44" loading="lazy">
+          <img class="card-icon" src="/assets/img/pools/ironwood.svg" alt="Ironwood shielded pool icon" width="44" height="44" loading="lazy">
           <h3>Single Modern Upgrade Path</h3>
-          <p>Instead of forcing wallets, exchanges, and mining pools through two consecutive pool transitions (Sapling to Orchard, then Orchard to Ironwood), Pirate Chain consolidated directly onto the Ironwood shielded pool in one coordinated release.</p>
+          <p>Instead of pushing wallets, exchanges, and mining pools through two separate transitions (Sapling to Orchard, then Orchard to Ironwood), Pirate Chain standardized directly on the Ironwood shielded pool in one coordinated release.</p>
         </article>
 
         <article class="card">
+          <img class="card-icon" src="/assets/img/icons/dpow-gold.svg" alt="Delayed Proof of Work consensus icon" width="44" height="44" loading="lazy">
           <h3>Unified dPoW Consensus Update</h3>
-          <p>Bundling the planned Komodo dPoW notarization improvements into the same October 3, 2026 hardfork reduced coordination overhead for node operators and strengthened 51% attack protection across the entire network.</p>
+          <p>Shipping the planned Komodo dPoW notarization upgrades in the same October 3, 2026 hardfork cut coordination friction for node operators and hardened 51% attack protection across the entire chain.</p>
         </article>
 
         <article class="card">
+          <img class="card-icon" src="/assets/img/stashi/stashi-gold-mark.svg" alt="Stashi Wallet Supernova Sync icon" width="44" height="44" loading="lazy">
           <h3>Built for Supernova Sync</h3>
-          <p>Ironwood pairs directly with Stashi Wallet's Supernova Sync engine and hardened lightwallet server privacy, delivering faster mobile and desktop synchronization without exposing transaction metadata.</p>
+          <p>Ironwood pairs directly with Stashi Wallet's Supernova Sync engine and hardened lightwallet server privacy, delivering fast mobile and desktop syncing without leaking transaction metadata.</p>
         </article>
       </div>
     </div>
@@ -192,26 +194,26 @@
           <span class="kicker">Holder Checklist</span>
           <h2 id="holders-title">What Sapling Holders Need to Know</h2>
         </div>
-        <p>Your legacy <code>zs1...</code> funds are not lost or frozen. Follow four straightforward steps to upgrade safely.</p>
+        <p>Your legacy <code>zs1...</code> funds are safe and spendable. Follow four clear steps to migrate on your own schedule.</p>
       </div>
 
       <div class="grid-2">
         <article class="card">
           <h3>Safe Upgrade Steps</h3>
           <ol>
-            <li><strong>Back up before upgrading:</strong> Secure your 24-word seed phrase or encrypted <code>wallet.dat</code> offline before installing any new release.</li>
+            <li><strong>Back up before upgrading:</strong> Verify your 24-word seed phrase or encrypted <code>wallet.dat</code> offline before installing any update.</li>
             <li><strong>Install verified Ironwood software:</strong> Download the latest <a href="/wallets/#stashi">Stashi Wallet</a> or <a href="/wallets/#treasure-chest">Treasure Chest v6+</a> and verify SHA-256 checksums and GPG signatures.</li>
-            <li><strong>Legacy Pirate Wallet Lite users:</strong> If migrating an older light wallet seed, use <a href="/wallets/#recovery">Pirate Wallet Lite Recovery</a> offline to extract keys cleanly.</li>
-            <li><strong>Migrate to a <code>pirate1...</code> address:</strong> Send your Sapling balance to your new Ironwood shielded address inside your upgraded wallet to join the active Ironwood anonymity set.</li>
+            <li><strong>Legacy Pirate Wallet Lite users:</strong> If restoring an older light wallet seed, run <a href="/wallets/#recovery">Pirate Wallet Lite Recovery</a> offline to extract keys cleanly.</li>
+            <li><strong>Move to a <code>pirate1...</code> address:</strong> Send your Sapling balance to your new Ironwood address inside your upgraded wallet to join the active Ironwood anonymity set.</li>
           </ol>
         </article>
 
         <article class="card">
           <h3>Key Operational Notes</h3>
           <ul>
-            <li><strong>No forced deadline to panic over:</strong> Existing Sapling outputs remain valid under consensus while the ecosystem standardizes on Ironwood.</li>
-            <li><strong>Beware fake migration sites:</strong> Pirate Chain never asks you to type a seed phrase into a website or connect a browser wallet to "claim" Ironwood coins.</li>
-            <li><strong>Pools &amp; merchants:</strong> Mining pools and Pirate BTCPay nodes running <code>pirate</code> v6+ support Ironwood payouts natively.</li>
+            <li><strong>No forced panic deadline:</strong> Existing Sapling outputs remain valid under consensus while the ecosystem transitions to Ironwood.</li>
+            <li><strong>Watch for fake migration portals:</strong> Pirate Chain never asks you to enter a seed phrase on a website or connect a browser extension to "claim" Ironwood coins.</li>
+            <li><strong>Pools &amp; merchants:</strong> Mining pools and Pirate BTCPay servers running <code>pirate</code> v6+ support Ironwood payouts natively.</li>
           </ul>
           <div class="card-actions">
             <a class="button button-gold button-sm" href="/wallets/">Download Ironwood-Ready Wallets</a>

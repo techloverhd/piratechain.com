@@ -109,6 +109,7 @@
 
 /* Cards */
 .card {
+  min-width: 0;
   padding: clamp(1.25rem, 2.4vw, 1.85rem);
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
@@ -121,6 +122,26 @@
 .card-featured {
   border-color: var(--accent-border);
   background: linear-gradient(180deg, rgb(196 178 122 / 0.06), transparent 45%), var(--surface);
+}
+
+.card-warn {
+  border-color: rgb(227 179 92 / 0.42);
+  border-left: 3px solid var(--warn);
+  background: linear-gradient(180deg, rgb(227 179 92 / 0.06), transparent 45%), var(--surface);
+}
+
+.card-head-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: 2.75rem;
+  margin-bottom: 0.2rem;
+}
+
+.card-head-row .card-icon {
+  margin-bottom: 0;
+  flex: none;
 }
 
 .card-icon {
@@ -331,8 +352,10 @@
   font-family: var(--font-mono);
   font-size: 0.76rem;
   color: var(--muted);
-  word-break: break-all;
-  flex: 1 1 18rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  flex: 1 1 12rem;
 }
 
 .copy-mini {
@@ -388,8 +411,13 @@
   align-items: stretch;
 }
 
+.donation-card > * {
+  min-width: 0;
+}
+
 .donation-address-field {
-  flex: 1 1 20rem;
+  flex: 1 1 14rem;
+  width: 100%;
   min-width: 0;
   padding: 0.85rem 1rem;
   border: 1px solid var(--accent-border);

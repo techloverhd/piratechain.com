@@ -68,7 +68,7 @@
           "name": "What is Pirate Chain and what is ARRR?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Pirate Chain (ARRR) is an open-source, proof-of-work privacy coin and peer-to-peer digital cash network launched on August 29, 2018. Every peer-to-peer transaction uses mandatory zero-knowledge proofs (zk-SNARKs) inside the Ironwood shielded pool so sender, recipient, and amount remain encrypted on the shielded ledger."
+            "text": "Pirate Chain (ARRR) is an open-source, proof-of-work privacy coin built to act as peer-to-peer digital cash. Launched fairly on August 29, 2018, every peer-to-peer transfer uses mandatory zero-knowledge proofs (zk-SNARKs) inside the Ironwood shielded pool so sender, recipient, and amount stay encrypted on the shielded ledger."
           }
         },
         {
@@ -76,7 +76,7 @@
           "name": "Is Pirate Chain traceable?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Unlike blockchains with optional privacy where transparent addresses leak transaction graphs, Pirate Chain enforces default shielded transactions across all peer-to-peer transfers. Without a holder voluntarily sharing a viewing key or disclosure key, on-chain observers cannot link senders, recipients, or balances."
+            "text": "No. Blockchains with optional privacy let transparent addresses expose transaction graphs and link user balances. Pirate Chain enforces default shielded transactions on every peer-to-peer transfer, so on-chain observers cannot trace senders, recipients, or amounts unless a holder voluntarily shares a viewing key or disclosure key."
           }
         },
         {
@@ -84,7 +84,7 @@
           "name": "Is Pirate Chain safe from 51% attacks?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Pirate Chain combines Equihash (200,9) mining with Delayed Proof of Work (dPoW). Through Komodo dPoW notarization, Pirate Chain block hashes are periodically notarized onto Litecoin, providing 51% attack protection that requires an attacker to reorganize both Pirate Chain and Litecoin."
+            "text": "Pirate Chain pairs Equihash (200,9) mining with Delayed Proof of Work (dPoW). Through Komodo dPoW notarization, Pirate Chain block checkpoints are anchored onto Litecoin, giving the network 51% attack protection that requires an attacker to reorganize both Pirate Chain and Litecoin."
           }
         },
         {
@@ -92,7 +92,7 @@
           "name": "What changed in the Pirate Chain October 2026 Ironwood upgrade?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "On October 3, 2026, Pirate Chain upgraded directly to the Ironwood shielded pool alongside a coordinated dPoW consensus update, skipping Orchard entirely. Ironwood introduces modern native shielded addresses (pirate1...), faster proving, and clean migration paths from legacy Sapling pool funds."
+            "text": "On October 3, 2026, Pirate Chain moved straight to the Ironwood shielded pool alongside a coordinated dPoW consensus update, skipping Orchard entirely. Ironwood introduces native pirate1 shielded addresses, faster proving, and a clean migration path for existing Sapling pool balances."
           }
         },
         {
@@ -100,7 +100,7 @@
           "name": "Which Pirate Chain wallet should I use?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "For most users on desktop or mobile, Stashi Wallet with Supernova Sync offers rapid syncing, native Ironwood support, built-in LTC to ARRR atomic swaps (v1.3.0+), and built-in Tor wallet routing. For independent full-chain validation without lightwallet servers, run the Treasure Chest full node wallet or Pirate Chain CLI node."
+            "text": "Most desktop and mobile users start with Stashi Wallet for Supernova Sync, native Ironwood support, built-in LTC to ARRR atomic swaps (v1.3.0+), and Tor wallet routing. If you want independent local verification with zero reliance on lightwallet servers, run Treasure Chest full node wallet or Pirate Chain CLI node."
           }
         },
         {
@@ -108,7 +108,7 @@
           "name": "How do I buy ARRR with no KYC?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can acquire ARRR without custodial account verification using built-in LTC to ARRR atomic swaps inside Stashi Wallet (v1.3.0+), peer-to-peer swaps via Gleec Wallet or Gleec DEX on the Komodo DeFi Framework, or via the Verus vARRR bridge before shielding back to native ARRR."
+            "text": "You can swap directly into ARRR without custodial identity verification using built-in LTC to ARRR atomic swaps inside Stashi Wallet (v1.3.0+), peer-to-peer swaps on Gleec Wallet or Gleec DEX via the Komodo DeFi Framework, or Verus vARRR liquidity baskets before shielding back to native ARRR."
           }
         }
       ]
@@ -175,7 +175,7 @@
         <div class="hero-copy">
           <span class="kicker">Mandatory Privacy Cryptocurrency (ARRR)</span>
           <h1>Money made <em>private.</em></h1>
-          <p class="lead">Pirate Chain (ARRR) is a peer-to-peer, open-source privacy coin and shielded cryptocurrency that hides the sender, recipient, and amount of every transaction by default using zk-SNARKs, the Ironwood shielded pool, and Delayed Proof of Work (dPoW).</p>
+          <p class="lead">Pirate Chain (ARRR) is an open-source privacy coin and shielded cryptocurrency built for peer-to-peer digital cash. Every transfer hides the sender, recipient, and amount by default using zk-SNARKs, the Ironwood shielded pool, and Delayed Proof of Work (dPoW).</p>
           <div class="button-row">
             <a class="button button-gold" href="/wallets/">Download Wallet</a>
             <a class="button button-outline" href="/exchanges/">Buy / Swap ARRR</a>
@@ -229,26 +229,26 @@
           <span class="kicker">Privacy By Default</span>
           <h2 id="what-is-pirate-title">What is Pirate Chain (ARRR)?</h2>
         </div>
-        <p>PirateChain was engineered as a private cryptocurrency, private digital cash, and a truly fungible cryptocurrency: zero transparent peer-to-peer addresses, zero opt-in privacy leaks.</p>
+        <p>PirateChain works like private digital cash: a private cryptocurrency where every coin carries no public history, making it a truly fungible cryptocurrency with zero opt-in privacy leaks.</p>
       </div>
 
       <div class="grid-3" data-reveal>
         <article class="card">
           <img class="card-icon" src="/assets/img/pools/ironwood.svg" alt="Ironwood shielded pool icon" width="44" height="44" loading="lazy">
           <h3>Mandatory zk-SNARKs &amp; Ironwood</h3>
-          <p>Every peer-to-peer transfer on this anonymous cryptocurrency and untraceable cryptocurrency network executes as a shielded z-transaction. Following the October 3, 2026 upgrade, the <a href="/ironwood/">Ironwood shielded pool</a> builds on the historic Sapling pool with a single unified anonymity set (anonset).</p>
+          <p>Every peer-to-peer payment executes as a shielded z-transaction, making ARRR an anonymous cryptocurrency and untraceable cryptocurrency at the protocol layer. Activated on October 3, 2026, the <a href="/ironwood/">Ironwood shielded pool</a> succeeds the historic Sapling pool with one unified anonymity set (anonset).</p>
         </article>
 
         <article class="card">
-          <img class="card-icon" src="/assets/img/pools/sapling.svg" alt="Delayed Proof of Work security icon" width="44" height="44" loading="lazy">
+          <img class="card-icon" src="/assets/img/icons/dpow-gold.svg" alt="Delayed Proof of Work security icon" width="44" height="44" loading="lazy">
           <h3>dPoW 51% Attack Protection</h3>
-          <p>As a proof of work privacy coin secured by Equihash (200,9) mining, ARRR coin adds Komodo dPoW notarization checkpoints anchored onto Litecoin. Litecoin notarization hardens finality against chain reorganizations and double-spend attacks.</p>
+          <p>As a proof of work privacy coin secured by Equihash (200,9) miners, ARRR coin adds Komodo dPoW notarization checkpoints written onto Litecoin. Litecoin notarization hardens finality against chain reorganizations and double-spend attacks.</p>
         </article>
 
         <article class="card">
           <img class="card-icon" src="/assets/img/wallets/paper-wallet-gold.svg" alt="Viewing key selective disclosure icon" width="44" height="44" loading="lazy">
           <h3>Viewing &amp; Disclosure Keys</h3>
-          <p>Financial privacy never prevents voluntary compliance. Holders of ARRR crypto can export a cryptographic viewing key or disclosure key to prove specific incoming payments to an auditor, merchant, or tax authority without exposing spending keys.</p>
+          <p>Financial privacy stays compatible with voluntary auditing. Anyone holding ARRR crypto can export a read-only viewing key or a single-payment disclosure key to prove receipts to an accountant, merchant, or regulator without risking spending keys.</p>
         </article>
       </div>
 
@@ -296,7 +296,7 @@
         <div class="network-copy">
           <span class="kicker">Shielded Ledger</span>
           <h3>Shielded by default.</h3>
-          <p>Peers relay and verify every payment using a zero-knowledge proof. Sender addresses, recipient addresses, and transfer amounts stay off the public ledger across the entire peer-to-peer network.</p>
+          <p>Nodes verify each payment mathematically using a zero-knowledge proof. Sender addresses, recipient addresses, and transfer amounts stay off the public ledger across the entire network.</p>
           <div class="card-actions" style="margin-top: 1.15rem;">
             <a class="button button-outline button-sm" href="/technology/">Explore Cryptography</a>
             <a class="text-link" href="/ironwood/">Read Ironwood Guide</a>
@@ -313,7 +313,7 @@
           <span class="kicker">Self-Custody Wallets</span>
           <h2 id="wallets-preview-title">Choose your Pirate Chain wallet.</h2>
         </div>
-        <p>Every release below syncs directly from official GitHub builds with verifiable SHA-256 checksums and GPG signatures.</p>
+        <p>Every download links straight to official PirateNetwork GitHub releases with verifiable SHA-256 checksums and GPG signatures.</p>
       </div>
 
       <!-- AUTO-RELEASE:HOME-WALLETS:START -->
@@ -368,7 +368,7 @@
           <span class="kicker">Objective Benchmarks</span>
           <h2 id="compare-preview-title">Default privacy vs optional privacy.</h2>
         </div>
-        <p>Evaluating the best privacy coins 2026 requires comparing real protocol guarantees rather than slogans. Review our technical breakdowns side by side.</p>
+        <p>Comparing the best privacy coins 2026 starts with verifiable protocol guarantees rather than hype. Inspect the core engineering differences side by side.</p>
       </div>
 
       <div class="table-wrap" data-reveal>
@@ -424,14 +424,14 @@
           <span class="kicker">Use &amp; Trade ARRR</span>
           <h2 id="ecosystem-preview-title">Non-custodial swaps, bridges &amp; merchants.</h2>
         </div>
-        <p>Spend, accept, and exchange private digital cash without surrendering custody or personal identity documents.</p>
+        <p>Swap, spend, and accept private digital cash without surrendering custody or personal identity records.</p>
       </div>
 
       <div class="grid-3" data-reveal>
         <article class="card">
           <img class="card-icon" src="/assets/img/swaps/exchanges-gold.svg" alt="Atomic swaps icon" width="44" height="44" loading="lazy">
-          <h3>Stashi Wallet &amp; Gleec DEX Atomic Swaps</h3>
-          <p>Swap LTC to ARRR directly inside Stashi Wallet (v1.3.0+) or trade peer-to-peer via trustless ARRR to LTC atomic swap pairs on Gleec Wallet and Gleec DEX with zero KYC custody risk.</p>
+          <h3>Stashi Wallet &amp; Gleec DEX Swaps</h3>
+          <p>Swap LTC to ARRR directly inside Stashi Wallet (v1.3.0+) or trade peer-to-peer through ARRR to LTC atomic swap order books on Gleec Wallet and Gleec DEX with zero KYC custody risk.</p>
           <div class="card-actions">
             <a class="text-link" href="/exchanges/">Buy &amp; Swap Guide</a>
           </div>
@@ -440,7 +440,7 @@
         <article class="card">
           <img class="card-icon" src="/assets/img/explore/varrr-gold.svg" alt="vARRR bridge icon" width="44" height="44" loading="lazy">
           <h3>vARRR &amp; Verus Bridge</h3>
-          <p>Bridge native ARRR into vARRR on the Verus protocol for decentralized liquidity pools, with clear documentation of the public-to-shielded privacy boundary.</p>
+          <p>Bridge native ARRR into vARRR on the Verus protocol for decentralized multi-reserve liquidity pools, backed 1:1 with transparent documentation of the public bridge boundary.</p>
           <div class="card-actions">
             <a class="text-link" href="/exchanges/#varrr">Explore vARRR Bridge</a>
           </div>
@@ -448,8 +448,8 @@
 
         <article class="card">
           <img class="card-icon" src="/assets/img/explore/arrrmada-gold.svg" alt="ARRRmada merchant directory icon" width="44" height="44" loading="lazy">
-          <h3>ARRRmada, Pirate BTCPay &amp; bARRRter</h3>
-          <p>Discover merchants accepting ARRR on ARRRmada, deploy Pirate BTCPay or PiratePay as a private crypto payment gateway, or trade goods peer-to-peer on bARRRter.</p>
+          <h3>ARRRmada, Pirate BTCPay &amp; PiratePay</h3>
+          <p>Shop at independent merchants accepting ARRR on ARRRmada, or accept private payments in your own store using Pirate BTCPay or PiratePay as a self-hosted private crypto payment gateway.</p>
           <div class="card-actions">
             <a class="text-link" href="/ecosystem/">Browse Ecosystem</a>
           </div>
@@ -461,7 +461,7 @@
   <section class="band" id="support" aria-labelledby="donate-home-title">
     <div class="shell">
       <h2 id="donate-home-title" class="sr-only">Donate to Pirate Chain</h2>
-      <div class="donation-card" data-reveal>
+      <div class="donation-card">
       <div>
         <span class="kicker">Community Funded</span>
         <h3>Support Independent Privacy Engineering</h3>
@@ -518,33 +518,33 @@
           <span class="kicker">Frequently Asked Questions</span>
           <h2 id="faq-title">Straight answers on ARRR.</h2>
         </div>
-        <p>Core protocol facts covering traceability, 51% attack protection, the Ironwood upgrade, and wallet self-custody.</p>
+        <p>Direct technical answers on traceability, 51% attack protection, the Ironwood upgrade, and self-custody wallets.</p>
       </div>
 
       <div class="faq-list">
         <details class="faq-item" open>
           <summary>What is Pirate Chain and what is ARRR?</summary>
-          <div class="faq-body"><p>Pirate Chain (ARRR) is an open-source, proof-of-work privacy coin and peer-to-peer digital cash network launched on August 29, 2018. Every peer-to-peer transaction uses mandatory zero-knowledge proofs (zk-SNARKs) inside the Ironwood shielded pool so sender, recipient, and amount remain encrypted on the shielded ledger.</p></div>
+          <div class="faq-body"><p>Pirate Chain (ARRR) is an open-source, proof-of-work privacy coin built to act as peer-to-peer digital cash. Launched fairly on August 29, 2018, every peer-to-peer transfer uses mandatory zero-knowledge proofs (zk-SNARKs) inside the Ironwood shielded pool so sender, recipient, and amount stay encrypted on the shielded ledger.</p></div>
         </details>
         <details class="faq-item">
           <summary>Is Pirate Chain traceable?</summary>
-          <div class="faq-body"><p>No. Unlike blockchains with optional privacy where transparent addresses leak transaction graphs, Pirate Chain enforces default shielded transactions across all peer-to-peer transfers. Without a holder voluntarily sharing a viewing key or disclosure key, on-chain observers cannot link senders, recipients, or balances.</p></div>
+          <div class="faq-body"><p>No. Blockchains with optional privacy let transparent addresses expose transaction graphs and link user balances. Pirate Chain enforces default shielded transactions on every peer-to-peer transfer, so on-chain observers cannot trace senders, recipients, or amounts unless a holder voluntarily shares a viewing key or disclosure key.</p></div>
         </details>
         <details class="faq-item">
           <summary>Is Pirate Chain safe from 51% attacks?</summary>
-          <div class="faq-body"><p>Pirate Chain combines Equihash (200,9) mining with Delayed Proof of Work (dPoW). Through Komodo dPoW notarization, Pirate Chain block hashes are periodically notarized onto Litecoin, providing 51% attack protection that requires an attacker to reorganize both Pirate Chain and Litecoin.</p></div>
+          <div class="faq-body"><p>Pirate Chain pairs Equihash (200,9) mining with Delayed Proof of Work (dPoW). Through Komodo dPoW notarization, Pirate Chain block checkpoints are anchored onto Litecoin, giving the network 51% attack protection that requires an attacker to reorganize both Pirate Chain and Litecoin.</p></div>
         </details>
         <details class="faq-item">
           <summary>What changed in the Pirate Chain October 2026 Ironwood upgrade?</summary>
-          <div class="faq-body"><p>On October 3, 2026, Pirate Chain upgraded directly to the Ironwood shielded pool alongside a coordinated dPoW consensus update, skipping Orchard entirely. Ironwood introduces modern native shielded addresses (pirate1...), faster proving, and clean migration paths from legacy Sapling pool funds.</p></div>
+          <div class="faq-body"><p>On October 3, 2026, Pirate Chain moved straight to the Ironwood shielded pool alongside a coordinated dPoW consensus update, skipping Orchard entirely. Ironwood introduces native pirate1 shielded addresses, faster proving, and a clean migration path for existing Sapling pool balances.</p></div>
         </details>
         <details class="faq-item">
           <summary>Which Pirate Chain wallet should I use?</summary>
-          <div class="faq-body"><p>For most users on desktop or mobile, Stashi Wallet with Supernova Sync offers rapid syncing, native Ironwood support, built-in LTC to ARRR atomic swaps (v1.3.0+), and built-in Tor wallet routing. For independent full-chain validation without lightwallet servers, run the Treasure Chest full node wallet or Pirate Chain CLI node.</p></div>
+          <div class="faq-body"><p>Most desktop and mobile users start with Stashi Wallet for Supernova Sync, native Ironwood support, built-in LTC to ARRR atomic swaps (v1.3.0+), and Tor wallet routing. If you want independent local verification with zero reliance on lightwallet servers, run Treasure Chest full node wallet or Pirate Chain CLI node.</p></div>
         </details>
         <details class="faq-item">
           <summary>How do I buy ARRR with no KYC?</summary>
-          <div class="faq-body"><p>You can acquire ARRR without custodial account verification using built-in LTC to ARRR atomic swaps inside Stashi Wallet (v1.3.0+), peer-to-peer swaps via Gleec Wallet or Gleec DEX on the Komodo DeFi Framework, or via the Verus vARRR bridge before shielding back to native ARRR.</p></div>
+          <div class="faq-body"><p>You can swap directly into ARRR without custodial identity verification using built-in LTC to ARRR atomic swaps inside Stashi Wallet (v1.3.0+), peer-to-peer swaps on Gleec Wallet or Gleec DEX via the Komodo DeFi Framework, or Verus vARRR liquidity baskets before shielding back to native ARRR.</p></div>
         </details>
       </div>
     </div>
