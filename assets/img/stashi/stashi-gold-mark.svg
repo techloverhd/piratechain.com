@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2942 2940" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="1.5">
   <!-- Official Stashi mark, recoloured for this site. Source: PirateNetwork/Stashi-Wallet; MIT. -->
   <title>Stashi Wallet</title>
-  <defs><linearGradient id="stashi-gold" x1="500" y1="400" x2="2700" y2="2800" gradientUnits="userSpaceOnUse"><stop stop-color="#96724e"/><stop offset=".55" stop-color="#c79e73"/><stop offset="1" stop-color="#b78b5e"/></linearGradient></defs>
+  <defs><linearGradient id="stashi-gold" x1="500" y1="400" x2="2700" y2="2800" gradientUnits="userSpaceOnUse"><stop stop-color="#b38c30"/><stop offset=".55" stop-color="#f2de98"/><stop offset="1" stop-color="#d4ba73"/></linearGradient></defs>
   <g xmlns="http://www.w3.org/2000/svg" transform="matrix(1,0,0,1,-279.832666,-202.646038)">
         <g transform="matrix(0.998365,0,0,0.998365,146.450293,-185.305303)">
             <g id="Top" transform="matrix(1.004497,0.036922,-0.036289,0.987288,-110.493398,47.762378)">
