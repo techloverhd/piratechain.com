@@ -1,0 +1,7 @@
+Contact: mailto:security@piratechain.com
+Contact: https://github.com/PirateNetwork/pirate/security/advisories/new
+Encryption: https://github.com/PirateNetwork/Stashi-Wallet/releases/latest
+Policy: https://piratechain.com/contact/#security
+Canonical: https://piratechain.com/.well-known/security.txt
+Preferred-Languages: en
+Expires: 2027-12-31T23:59:59.000Z

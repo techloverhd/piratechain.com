@@ -16,6 +16,7 @@ const OUT = join(ROOT, '_site');
 
 const PUBLIC_ENTRIES = [
   '.nojekyll',
+  '.well-known',
   '404.html',
   'index.html',
   'robots.txt',
@@ -31,13 +32,16 @@ const PUBLIC_ENTRIES = [
   'ecosystem',
   'donate',
   'comparisons',
+  'about',
+  'contact',
+  'privacy',
+  'terms',
+  'faq',
+  'brand',
   'crowdfunding',
   'v-arrr',
-  'about',
-  'faq',
   'community',
   'whitepaper',
-  'privacy',
   'roadmap',
 ];
 

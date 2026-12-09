@@ -71,6 +71,7 @@
 .badge {
   display: inline-flex;
   align-items: center;
+  align-self: flex-start;
   gap: 0.35rem;
   padding: 0.24rem 0.62rem;
   border: 1px solid var(--line-strong);
@@ -579,9 +580,57 @@
 .calc-stat dd {
   margin: 0.3rem 0 0;
   font-family: var(--font-mono);
-  font-size: 1.1rem;
+  font-size: 1.02rem;
   font-weight: 700;
   color: var(--gold-bright);
+  line-height: 1.3;
+}
+
+.calc-results-compact {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.6rem;
+  margin-top: 0.85rem;
+}
+
+.calc-results-compact .calc-stat {
+  padding: 0.75rem 0.7rem;
+}
+
+.calc-results-compact .calc-stat dd {
+  font-size: 0.92rem;
+}
+
+/* Brand Swatch & Asset Cards */
+.swatch-tile {
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.swatch-chip {
+  height: 4.5rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-strong);
+}
+
+.logo-preview-box {
+  display: grid;
+  place-items: center;
+  height: 7.5rem;
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface-inset);
+}
+
+.logo-preview-box img {
+  max-height: 4.5rem;
+  width: auto;
 }
 
 /* Halving Progress Chart (Pure CSS) */

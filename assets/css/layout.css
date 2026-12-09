@@ -556,6 +556,17 @@
   align-items: start;
 }
 
+.grid-mining {
+  display: grid;
+  grid-template-columns: minmax(0, 1.38fr) minmax(0, 0.88fr);
+  gap: 1.25rem;
+  align-items: stretch;
+}
+
+.grid-mining > * {
+  min-width: 0;
+}
+
 .grid-2 > *,
 .grid-3 > *,
 .grid-4 > *,
@@ -718,6 +729,12 @@
 
   .footer-brand {
     grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 960px) {
+  .grid-mining {
+    grid-template-columns: 1fr;
   }
 }
 

@@ -22,6 +22,12 @@ const CANONICAL_PAGES = [
   'ecosystem/index.html',
   'ironwood/index.html',
   'donate/index.html',
+  'about/index.html',
+  'contact/index.html',
+  'privacy/index.html',
+  'terms/index.html',
+  'faq/index.html',
+  'brand/index.html',
 ];
 
 const OFFICIAL_DONATION_ADDRESS =
@@ -381,7 +387,7 @@ for (const [band, keywords] of Object.entries(KEYWORD_BANDS)) {
 console.log(`  TOTAL KEYWORD COVERAGE: ${matchedKw}/${totalKw} (${((matchedKw / totalKw) * 100).toFixed(1)}%)`);
 
 console.log('\n=== 4. RELEASE DATA & REQUIRED INFRASTRUCTURE FILES ===');
-for (const reqFile of ['.nojekyll', '404.html', 'robots.txt', 'llms.txt', 'sitemap.xml', 'data/releases.json', 'assets/img/og-default.png']) {
+for (const reqFile of ['.nojekyll', '.well-known/security.txt', '404.html', 'robots.txt', 'llms.txt', 'sitemap.xml', 'data/releases.json', 'assets/img/og-default.png']) {
   if (!existsSync(join(ROOT, reqFile))) {
     fail(`[MISSING FILE] ${reqFile}`);
   }

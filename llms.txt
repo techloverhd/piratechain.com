@@ -24,3 +24,9 @@
 - [Ironwood Upgrade](https://piratechain.com/ironwood/): October 3, 2026 Ironwood shielded pool and dPoW upgrade documentation.
 - [Ecosystem](https://piratechain.com/ecosystem/): ARRRmada merchants, Pirate BTCPay, PiratePay, vARRR liquidity, explorers, documentation, and community channels.
 - [Donate & Crowdfunding](https://piratechain.com/donate/): Official ARRR general donation address, official viewing key, multi-asset general addresses, and verifiable crowdfunding viewing keys.
+- [About](https://piratechain.com/about/): Fair launch origin story (August 29, 2018), decentralized community governance, and protocol milestones.
+- [FAQ](https://piratechain.com/faq/): Categorized answers covering privacy, Ironwood, wallets, no-KYC swaps, and mining.
+- [Contact & Security](https://piratechain.com/contact/): Official desks (marketing@piratechain.com, business@piratechain.com, security@piratechain.com), RFC 9116 security.txt, and anti-scam rules.
+- [Brand & Press Kit](https://piratechain.com/brand/): Official SVG logos, verified brand hex color tokens, and media usage guidelines.
+- [Privacy Policy](https://piratechain.com/privacy/): Zero-cookie, zero-tracker static website and wallet privacy policy.
+- [Terms of Use](https://piratechain.com/terms/): Open-source software disclaimer and self-custody terms.
