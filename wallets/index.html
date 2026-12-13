@@ -193,7 +193,8 @@
       <div class="os-tabs" role="tablist" aria-label="Stashi Wallet operating systems">
         <button type="button" class="os-tab" data-os-tab="windows" aria-selected="false"><img src="/assets/img/os/windows.svg" alt="" width="15" height="15" loading="lazy">Windows</button>
         <button type="button" class="os-tab" data-os-tab="macos" aria-selected="false"><img src="/assets/img/os/apple.svg" alt="" width="15" height="15" loading="lazy">macOS</button>
-        <button type="button" class="os-tab" data-os-tab="linux" aria-selected="false"><img src="/assets/img/os/linux.svg" alt="" width="15" height="15" loading="lazy">Linux</button>
+        <button type="button" class="os-tab" data-os-tab="linux-x64" aria-selected="false"><img src="/assets/img/os/linux.svg" alt="" width="15" height="15" loading="lazy">Linux x64</button>
+        <button type="button" class="os-tab" data-os-tab="linux-arm64" aria-selected="false"><img src="/assets/img/os/linux.svg" alt="" width="15" height="15" loading="lazy">Linux arm64</button>
         <button type="button" class="os-tab" data-os-tab="android" aria-selected="false"><img src="/assets/img/os/android.svg" alt="" width="15" height="15" loading="lazy">Android</button>
       </div>
       <p class="release-empty-prompt" data-os-prompt hidden>Select an operating system above to view verified downloads and SHA-256 checksums.</p>
@@ -240,7 +241,7 @@
           <button type="button" class="copy-mini" data-verify-cmd data-verify-os="macos" data-verify-file="Stashi-Wallet-macos-unsigned.dmg" data-verify-sha="59786508d05a05362849a2df8d47856389cee37784bb6c98f1f80f7869907d5c" data-copy-text="shasum -a 256 &quot;Stashi-Wallet-macos-unsigned.dmg&quot;  # Expected: 59786508d05a05362849a2df8d47856389cee37784bb6c98f1f80f7869907d5c">Copy Verify Cmd</button>
         </div>
       </div>
-      <div class="release-asset" data-os-item="linux">
+      <div class="release-asset" data-os-item="linux-x64">
         <div class="release-asset-head">
           <div>
             <strong>Linux AppImage</strong>
@@ -258,10 +259,10 @@
         <div class="checksum-box">
           <span class="checksum-value"><strong>SHA-256:</strong> 1baaf1a205383d1f4207dc304aaacd208e6dc9b56967f19ee9b38ee42fc04a9d</span>
           <button type="button" class="copy-mini" data-copy-text="1baaf1a205383d1f4207dc304aaacd208e6dc9b56967f19ee9b38ee42fc04a9d">Copy SHA-256</button>
-          <button type="button" class="copy-mini" data-verify-cmd data-verify-os="linux" data-verify-file="Stashi-Wallet-linux-x86_64.AppImage" data-verify-sha="1baaf1a205383d1f4207dc304aaacd208e6dc9b56967f19ee9b38ee42fc04a9d" data-copy-text="echo &quot;1baaf1a205383d1f4207dc304aaacd208e6dc9b56967f19ee9b38ee42fc04a9d  Stashi-Wallet-linux-x86_64.AppImage&quot; | sha256sum -c -">Copy Verify Cmd</button>
+          <button type="button" class="copy-mini" data-verify-cmd data-verify-os="linux-x64" data-verify-file="Stashi-Wallet-linux-x86_64.AppImage" data-verify-sha="1baaf1a205383d1f4207dc304aaacd208e6dc9b56967f19ee9b38ee42fc04a9d" data-copy-text="echo &quot;1baaf1a205383d1f4207dc304aaacd208e6dc9b56967f19ee9b38ee42fc04a9d  Stashi-Wallet-linux-x86_64.AppImage&quot; | sha256sum -c -">Copy Verify Cmd</button>
         </div>
       </div>
-      <div class="release-asset" data-os-item="linux">
+      <div class="release-asset" data-os-item="linux-x64">
         <div class="release-asset-head">
           <div>
             <strong>Linux Debian/Ubuntu (amd64)</strong>
@@ -279,31 +280,10 @@
         <div class="checksum-box">
           <span class="checksum-value"><strong>SHA-256:</strong> 019d9e5fdf606b6790948b60710614198b2efdd68eb5140cffb95b1a6b5d6496</span>
           <button type="button" class="copy-mini" data-copy-text="019d9e5fdf606b6790948b60710614198b2efdd68eb5140cffb95b1a6b5d6496">Copy SHA-256</button>
-          <button type="button" class="copy-mini" data-verify-cmd data-verify-os="linux" data-verify-file="Stashi-Wallet-amd64.deb" data-verify-sha="019d9e5fdf606b6790948b60710614198b2efdd68eb5140cffb95b1a6b5d6496" data-copy-text="echo &quot;019d9e5fdf606b6790948b60710614198b2efdd68eb5140cffb95b1a6b5d6496  Stashi-Wallet-amd64.deb&quot; | sha256sum -c -">Copy Verify Cmd</button>
+          <button type="button" class="copy-mini" data-verify-cmd data-verify-os="linux-x64" data-verify-file="Stashi-Wallet-amd64.deb" data-verify-sha="019d9e5fdf606b6790948b60710614198b2efdd68eb5140cffb95b1a6b5d6496" data-copy-text="echo &quot;019d9e5fdf606b6790948b60710614198b2efdd68eb5140cffb95b1a6b5d6496  Stashi-Wallet-amd64.deb&quot; | sha256sum -c -">Copy Verify Cmd</button>
         </div>
       </div>
-      <div class="release-asset" data-os-item="linux">
-        <div class="release-asset-head">
-          <div>
-            <strong>Linux Debian/Ubuntu (arm64)</strong>
-            <div class="release-asset-meta">
-              <span>ARM64</span>
-              <span>DEB</span>
-              <span>108.8 MB</span>
-            </div>
-          </div>
-          <div class="button-row">
-            <a class="copy-mini" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-arm64.deb.sig" target="_blank" rel="noopener noreferrer">GPG Sig</a>
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-arm64.deb" target="_blank" rel="noopener noreferrer">Download DEB</a>
-          </div>
-        </div>
-        <div class="checksum-box">
-          <span class="checksum-value"><strong>SHA-256:</strong> 3da8780d166422ada5431c35cbd094c8101e16aa5ca396bd6f77ac7a707c3ad6</span>
-          <button type="button" class="copy-mini" data-copy-text="3da8780d166422ada5431c35cbd094c8101e16aa5ca396bd6f77ac7a707c3ad6">Copy SHA-256</button>
-          <button type="button" class="copy-mini" data-verify-cmd data-verify-os="linux" data-verify-file="Stashi-Wallet-arm64.deb" data-verify-sha="3da8780d166422ada5431c35cbd094c8101e16aa5ca396bd6f77ac7a707c3ad6" data-copy-text="echo &quot;3da8780d166422ada5431c35cbd094c8101e16aa5ca396bd6f77ac7a707c3ad6  Stashi-Wallet-arm64.deb&quot; | sha256sum -c -">Copy Verify Cmd</button>
-        </div>
-      </div>
-      <div class="release-asset" data-os-item="linux">
+      <div class="release-asset" data-os-item="linux-x64">
         <div class="release-asset-head">
           <div>
             <strong>Linux Flatpak</strong>
@@ -321,7 +301,28 @@
         <div class="checksum-box">
           <span class="checksum-value"><strong>SHA-256:</strong> 6e8c7f6a121d5381e0ee7b025f81461fa3bb383ac8965e534fc9690ecfb60649</span>
           <button type="button" class="copy-mini" data-copy-text="6e8c7f6a121d5381e0ee7b025f81461fa3bb383ac8965e534fc9690ecfb60649">Copy SHA-256</button>
-          <button type="button" class="copy-mini" data-verify-cmd data-verify-os="linux" data-verify-file="Stashi-Wallet.flatpak" data-verify-sha="6e8c7f6a121d5381e0ee7b025f81461fa3bb383ac8965e534fc9690ecfb60649" data-copy-text="echo &quot;6e8c7f6a121d5381e0ee7b025f81461fa3bb383ac8965e534fc9690ecfb60649  Stashi-Wallet.flatpak&quot; | sha256sum -c -">Copy Verify Cmd</button>
+          <button type="button" class="copy-mini" data-verify-cmd data-verify-os="linux-x64" data-verify-file="Stashi-Wallet.flatpak" data-verify-sha="6e8c7f6a121d5381e0ee7b025f81461fa3bb383ac8965e534fc9690ecfb60649" data-copy-text="echo &quot;6e8c7f6a121d5381e0ee7b025f81461fa3bb383ac8965e534fc9690ecfb60649  Stashi-Wallet.flatpak&quot; | sha256sum -c -">Copy Verify Cmd</button>
+        </div>
+      </div>
+      <div class="release-asset" data-os-item="linux-arm64">
+        <div class="release-asset-head">
+          <div>
+            <strong>Linux Debian/Ubuntu (arm64)</strong>
+            <div class="release-asset-meta">
+              <span>ARM64</span>
+              <span>DEB</span>
+              <span>108.8 MB</span>
+            </div>
+          </div>
+          <div class="button-row">
+            <a class="copy-mini" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-arm64.deb.sig" target="_blank" rel="noopener noreferrer">GPG Sig</a>
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-arm64.deb" target="_blank" rel="noopener noreferrer">Download DEB</a>
+          </div>
+        </div>
+        <div class="checksum-box">
+          <span class="checksum-value"><strong>SHA-256:</strong> 3da8780d166422ada5431c35cbd094c8101e16aa5ca396bd6f77ac7a707c3ad6</span>
+          <button type="button" class="copy-mini" data-copy-text="3da8780d166422ada5431c35cbd094c8101e16aa5ca396bd6f77ac7a707c3ad6">Copy SHA-256</button>
+          <button type="button" class="copy-mini" data-verify-cmd data-verify-os="linux-arm64" data-verify-file="Stashi-Wallet-arm64.deb" data-verify-sha="3da8780d166422ada5431c35cbd094c8101e16aa5ca396bd6f77ac7a707c3ad6" data-copy-text="echo &quot;3da8780d166422ada5431c35cbd094c8101e16aa5ca396bd6f77ac7a707c3ad6  Stashi-Wallet-arm64.deb&quot; | sha256sum -c -">Copy Verify Cmd</button>
         </div>
       </div>
       <div class="release-asset" data-os-item="android">
@@ -372,13 +373,21 @@
               <a class="text-link" href="https://piratenetwork.github.io/Stashi-Wallet/" target="_blank" rel="noopener noreferrer">Stashi User Guide</a>
             </div>
           </article>
-
-          <article class="card">
-            <h3>Lightwallet Server Privacy</h3>
-            <p>Light wallets download compact encrypted outputs from lightwalletd servers and perform trial decryption strictly on your local device. Spending keys and viewing keys never leave your machine. Enabling Tor wallet routing prevents servers from correlating your IP address with wallet sync heights.</p>
-          </article>
         </aside>
       </div>
+
+      <aside class="privacy-notice-card" aria-labelledby="lightwallet-privacy-title">
+        <div class="privacy-notice-icon" aria-hidden="true">
+          <img src="/assets/img/icons/dpow-gold.svg" alt="" width="32" height="32" loading="lazy">
+        </div>
+        <div class="privacy-notice-body">
+          <div class="privacy-notice-head">
+            <h3 id="lightwallet-privacy-title">Lightwallet Server Privacy</h3>
+            <span class="badge badge-gold">Local-Only Keys</span>
+          </div>
+          <p>Light wallets download compact encrypted outputs from lightwalletd servers and perform trial decryption strictly on your local device. Spending keys and viewing keys never leave your machine. Enabling Tor wallet routing prevents servers from correlating your IP address with wallet sync heights.</p>
+        </div>
+      </aside>
     </div>
   </section>
 
@@ -404,7 +413,8 @@
       <div class="os-tabs" role="tablist" aria-label="Treasure Chest Full Node Wallet operating systems">
         <button type="button" class="os-tab" data-os-tab="windows" aria-selected="false"><img src="/assets/img/os/windows.svg" alt="" width="15" height="15" loading="lazy">Windows</button>
         <button type="button" class="os-tab" data-os-tab="macos" aria-selected="false"><img src="/assets/img/os/apple.svg" alt="" width="15" height="15" loading="lazy">macOS</button>
-        <button type="button" class="os-tab" data-os-tab="linux" aria-selected="false"><img src="/assets/img/os/linux.svg" alt="" width="15" height="15" loading="lazy">Linux</button>
+        <button type="button" class="os-tab" data-os-tab="linux-x64" aria-selected="false"><img src="/assets/img/os/linux.svg" alt="" width="15" height="15" loading="lazy">Linux x64</button>
+        <button type="button" class="os-tab" data-os-tab="linux-arm64" aria-selected="false"><img src="/assets/img/os/linux.svg" alt="" width="15" height="15" loading="lazy">Linux arm64</button>
       </div>
       <p class="release-empty-prompt" data-os-prompt hidden>Select an operating system above to view verified downloads and SHA-256 checksums.</p>
       <div class="release-asset-list">
@@ -471,49 +481,7 @@
           <button type="button" class="copy-mini" data-verify-cmd data-verify-os="macos" data-verify-file="pirate-qt-x86_64-macos-v6.0.14-b14db80.dmg" data-verify-sha="c6f0611e0bf18a6e4ca05aba0416b18074f413240bcfc41b1072c632ddcfb384" data-copy-text="shasum -a 256 &quot;pirate-qt-x86_64-macos-v6.0.14-b14db80.dmg&quot;  # Expected: c6f0611e0bf18a6e4ca05aba0416b18074f413240bcfc41b1072c632ddcfb384">Copy Verify Cmd</button>
         </div>
       </div>
-      <div class="release-asset" data-os-item="linux">
-        <div class="release-asset-head">
-          <div>
-            <strong>Linux ARM64 (Debian/Ubuntu)</strong>
-            <div class="release-asset-meta">
-              <span>ARM64 (aarch64)</span>
-              <span>DEB</span>
-              <span>103.0 MB</span>
-            </div>
-          </div>
-          <div class="button-row">
-            
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-qt-aarch64-linux-v6.0.14-b14db80.deb" target="_blank" rel="noopener noreferrer">Download DEB</a>
-          </div>
-        </div>
-        <div class="checksum-box">
-          <span class="checksum-value"><strong>SHA-256:</strong> c66b19f8c4ee050ce9e1cc644a182678ab92c71c582056f28d21ef7bba5a09c8</span>
-          <button type="button" class="copy-mini" data-copy-text="c66b19f8c4ee050ce9e1cc644a182678ab92c71c582056f28d21ef7bba5a09c8">Copy SHA-256</button>
-          <button type="button" class="copy-mini" data-verify-cmd data-verify-os="linux" data-verify-file="pirate-qt-aarch64-linux-v6.0.14-b14db80.deb" data-verify-sha="c66b19f8c4ee050ce9e1cc644a182678ab92c71c582056f28d21ef7bba5a09c8" data-copy-text="echo &quot;c66b19f8c4ee050ce9e1cc644a182678ab92c71c582056f28d21ef7bba5a09c8  pirate-qt-aarch64-linux-v6.0.14-b14db80.deb&quot; | sha256sum -c -">Copy Verify Cmd</button>
-        </div>
-      </div>
-      <div class="release-asset" data-os-item="linux">
-        <div class="release-asset-head">
-          <div>
-            <strong>Linux ARM64 (Portable)</strong>
-            <div class="release-asset-meta">
-              <span>ARM64 (aarch64)</span>
-              <span>ZIP</span>
-              <span>110.8 MB</span>
-            </div>
-          </div>
-          <div class="button-row">
-            
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-qt-aarch64-linux-v6.0.14-b14db80.zip" target="_blank" rel="noopener noreferrer">Download ZIP</a>
-          </div>
-        </div>
-        <div class="checksum-box">
-          <span class="checksum-value"><strong>SHA-256:</strong> 87453312f55d011f03dab9381230a7603ca44be1c58e8106db4525bbfd61b393</span>
-          <button type="button" class="copy-mini" data-copy-text="87453312f55d011f03dab9381230a7603ca44be1c58e8106db4525bbfd61b393">Copy SHA-256</button>
-          <button type="button" class="copy-mini" data-verify-cmd data-verify-os="linux" data-verify-file="pirate-qt-aarch64-linux-v6.0.14-b14db80.zip" data-verify-sha="87453312f55d011f03dab9381230a7603ca44be1c58e8106db4525bbfd61b393" data-copy-text="echo &quot;87453312f55d011f03dab9381230a7603ca44be1c58e8106db4525bbfd61b393  pirate-qt-aarch64-linux-v6.0.14-b14db80.zip&quot; | sha256sum -c -">Copy Verify Cmd</button>
-        </div>
-      </div>
-      <div class="release-asset" data-os-item="linux">
+      <div class="release-asset" data-os-item="linux-x64">
         <div class="release-asset-head">
           <div>
             <strong>Linux x86_64 (Debian/Ubuntu)</strong>
@@ -531,10 +499,10 @@
         <div class="checksum-box">
           <span class="checksum-value"><strong>SHA-256:</strong> 98ca659b936b42b7ad8862390aac6c715ea7fc8755b50e7eda3b9344c9ca2394</span>
           <button type="button" class="copy-mini" data-copy-text="98ca659b936b42b7ad8862390aac6c715ea7fc8755b50e7eda3b9344c9ca2394">Copy SHA-256</button>
-          <button type="button" class="copy-mini" data-verify-cmd data-verify-os="linux" data-verify-file="pirate-qt-x86_64-linux-v6.0.14-b14db80.deb" data-verify-sha="98ca659b936b42b7ad8862390aac6c715ea7fc8755b50e7eda3b9344c9ca2394" data-copy-text="echo &quot;98ca659b936b42b7ad8862390aac6c715ea7fc8755b50e7eda3b9344c9ca2394  pirate-qt-x86_64-linux-v6.0.14-b14db80.deb&quot; | sha256sum -c -">Copy Verify Cmd</button>
+          <button type="button" class="copy-mini" data-verify-cmd data-verify-os="linux-x64" data-verify-file="pirate-qt-x86_64-linux-v6.0.14-b14db80.deb" data-verify-sha="98ca659b936b42b7ad8862390aac6c715ea7fc8755b50e7eda3b9344c9ca2394" data-copy-text="echo &quot;98ca659b936b42b7ad8862390aac6c715ea7fc8755b50e7eda3b9344c9ca2394  pirate-qt-x86_64-linux-v6.0.14-b14db80.deb&quot; | sha256sum -c -">Copy Verify Cmd</button>
         </div>
       </div>
-      <div class="release-asset" data-os-item="linux">
+      <div class="release-asset" data-os-item="linux-x64">
         <div class="release-asset-head">
           <div>
             <strong>Linux x86_64 (Portable)</strong>
@@ -552,7 +520,49 @@
         <div class="checksum-box">
           <span class="checksum-value"><strong>SHA-256:</strong> 4fdf26666c3e138915fb896a900e3b3bbd0efa1dace1ef6fc6687598d5fe65fc</span>
           <button type="button" class="copy-mini" data-copy-text="4fdf26666c3e138915fb896a900e3b3bbd0efa1dace1ef6fc6687598d5fe65fc">Copy SHA-256</button>
-          <button type="button" class="copy-mini" data-verify-cmd data-verify-os="linux" data-verify-file="pirate-qt-x86_64-linux-v6.0.14-b14db80.zip" data-verify-sha="4fdf26666c3e138915fb896a900e3b3bbd0efa1dace1ef6fc6687598d5fe65fc" data-copy-text="echo &quot;4fdf26666c3e138915fb896a900e3b3bbd0efa1dace1ef6fc6687598d5fe65fc  pirate-qt-x86_64-linux-v6.0.14-b14db80.zip&quot; | sha256sum -c -">Copy Verify Cmd</button>
+          <button type="button" class="copy-mini" data-verify-cmd data-verify-os="linux-x64" data-verify-file="pirate-qt-x86_64-linux-v6.0.14-b14db80.zip" data-verify-sha="4fdf26666c3e138915fb896a900e3b3bbd0efa1dace1ef6fc6687598d5fe65fc" data-copy-text="echo &quot;4fdf26666c3e138915fb896a900e3b3bbd0efa1dace1ef6fc6687598d5fe65fc  pirate-qt-x86_64-linux-v6.0.14-b14db80.zip&quot; | sha256sum -c -">Copy Verify Cmd</button>
+        </div>
+      </div>
+      <div class="release-asset" data-os-item="linux-arm64">
+        <div class="release-asset-head">
+          <div>
+            <strong>Linux ARM64 (Debian/Ubuntu)</strong>
+            <div class="release-asset-meta">
+              <span>ARM64 (aarch64)</span>
+              <span>DEB</span>
+              <span>103.0 MB</span>
+            </div>
+          </div>
+          <div class="button-row">
+            
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-qt-aarch64-linux-v6.0.14-b14db80.deb" target="_blank" rel="noopener noreferrer">Download DEB</a>
+          </div>
+        </div>
+        <div class="checksum-box">
+          <span class="checksum-value"><strong>SHA-256:</strong> c66b19f8c4ee050ce9e1cc644a182678ab92c71c582056f28d21ef7bba5a09c8</span>
+          <button type="button" class="copy-mini" data-copy-text="c66b19f8c4ee050ce9e1cc644a182678ab92c71c582056f28d21ef7bba5a09c8">Copy SHA-256</button>
+          <button type="button" class="copy-mini" data-verify-cmd data-verify-os="linux-arm64" data-verify-file="pirate-qt-aarch64-linux-v6.0.14-b14db80.deb" data-verify-sha="c66b19f8c4ee050ce9e1cc644a182678ab92c71c582056f28d21ef7bba5a09c8" data-copy-text="echo &quot;c66b19f8c4ee050ce9e1cc644a182678ab92c71c582056f28d21ef7bba5a09c8  pirate-qt-aarch64-linux-v6.0.14-b14db80.deb&quot; | sha256sum -c -">Copy Verify Cmd</button>
+        </div>
+      </div>
+      <div class="release-asset" data-os-item="linux-arm64">
+        <div class="release-asset-head">
+          <div>
+            <strong>Linux ARM64 (Portable)</strong>
+            <div class="release-asset-meta">
+              <span>ARM64 (aarch64)</span>
+              <span>ZIP</span>
+              <span>110.8 MB</span>
+            </div>
+          </div>
+          <div class="button-row">
+            
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-qt-aarch64-linux-v6.0.14-b14db80.zip" target="_blank" rel="noopener noreferrer">Download ZIP</a>
+          </div>
+        </div>
+        <div class="checksum-box">
+          <span class="checksum-value"><strong>SHA-256:</strong> 87453312f55d011f03dab9381230a7603ca44be1c58e8106db4525bbfd61b393</span>
+          <button type="button" class="copy-mini" data-copy-text="87453312f55d011f03dab9381230a7603ca44be1c58e8106db4525bbfd61b393">Copy SHA-256</button>
+          <button type="button" class="copy-mini" data-verify-cmd data-verify-os="linux-arm64" data-verify-file="pirate-qt-aarch64-linux-v6.0.14-b14db80.zip" data-verify-sha="87453312f55d011f03dab9381230a7603ca44be1c58e8106db4525bbfd61b393" data-copy-text="echo &quot;87453312f55d011f03dab9381230a7603ca44be1c58e8106db4525bbfd61b393  pirate-qt-aarch64-linux-v6.0.14-b14db80.zip&quot; | sha256sum -c -">Copy Verify Cmd</button>
         </div>
       </div>
       </div>
@@ -604,7 +614,8 @@
       <div class="os-tabs" role="tablist" aria-label="Pirate Chain CLI Node operating systems">
         <button type="button" class="os-tab" data-os-tab="windows" aria-selected="false"><img src="/assets/img/os/windows.svg" alt="" width="15" height="15" loading="lazy">Windows</button>
         <button type="button" class="os-tab" data-os-tab="macos" aria-selected="false"><img src="/assets/img/os/apple.svg" alt="" width="15" height="15" loading="lazy">macOS</button>
-        <button type="button" class="os-tab" data-os-tab="linux" aria-selected="false"><img src="/assets/img/os/linux.svg" alt="" width="15" height="15" loading="lazy">Linux</button>
+        <button type="button" class="os-tab" data-os-tab="linux-x64" aria-selected="false"><img src="/assets/img/os/linux.svg" alt="" width="15" height="15" loading="lazy">Linux x64</button>
+        <button type="button" class="os-tab" data-os-tab="linux-arm64" aria-selected="false"><img src="/assets/img/os/linux.svg" alt="" width="15" height="15" loading="lazy">Linux arm64</button>
       </div>
       <p class="release-empty-prompt" data-os-prompt hidden>Select an operating system above to view verified downloads and SHA-256 checksums.</p>
       <div class="release-asset-list">
@@ -671,28 +682,7 @@
           <button type="button" class="copy-mini" data-verify-cmd data-verify-os="macos" data-verify-file="pirate-cli-x86_64-macos-v6.0.14-b14db80.zip" data-verify-sha="8af415fdc6b0c442e23a437b05cbe1dee227596c0023f957a147246fcba0b468" data-copy-text="shasum -a 256 &quot;pirate-cli-x86_64-macos-v6.0.14-b14db80.zip&quot;  # Expected: 8af415fdc6b0c442e23a437b05cbe1dee227596c0023f957a147246fcba0b468">Copy Verify Cmd</button>
         </div>
       </div>
-      <div class="release-asset" data-os-item="linux">
-        <div class="release-asset-head">
-          <div>
-            <strong>Linux ARM64 (Portable)</strong>
-            <div class="release-asset-meta">
-              <span>ARM64 (aarch64)</span>
-              <span>ZIP</span>
-              <span>65.5 MB</span>
-            </div>
-          </div>
-          <div class="button-row">
-            
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-cli-aarch64-linux-v6.0.14-b14db80.zip" target="_blank" rel="noopener noreferrer">Download ZIP</a>
-          </div>
-        </div>
-        <div class="checksum-box">
-          <span class="checksum-value"><strong>SHA-256:</strong> c615adfa49f9005f117d7a6a095091e05b75ebb7536adc5542a2abdddd399ce2</span>
-          <button type="button" class="copy-mini" data-copy-text="c615adfa49f9005f117d7a6a095091e05b75ebb7536adc5542a2abdddd399ce2">Copy SHA-256</button>
-          <button type="button" class="copy-mini" data-verify-cmd data-verify-os="linux" data-verify-file="pirate-cli-aarch64-linux-v6.0.14-b14db80.zip" data-verify-sha="c615adfa49f9005f117d7a6a095091e05b75ebb7536adc5542a2abdddd399ce2" data-copy-text="echo &quot;c615adfa49f9005f117d7a6a095091e05b75ebb7536adc5542a2abdddd399ce2  pirate-cli-aarch64-linux-v6.0.14-b14db80.zip&quot; | sha256sum -c -">Copy Verify Cmd</button>
-        </div>
-      </div>
-      <div class="release-asset" data-os-item="linux">
+      <div class="release-asset" data-os-item="linux-x64">
         <div class="release-asset-head">
           <div>
             <strong>Linux x86_64 (Portable)</strong>
@@ -710,7 +700,28 @@
         <div class="checksum-box">
           <span class="checksum-value"><strong>SHA-256:</strong> d3e674042144e5d4e7e0370c3f7a4cd52ed110a398ec8496ef32c5e4d29473d3</span>
           <button type="button" class="copy-mini" data-copy-text="d3e674042144e5d4e7e0370c3f7a4cd52ed110a398ec8496ef32c5e4d29473d3">Copy SHA-256</button>
-          <button type="button" class="copy-mini" data-verify-cmd data-verify-os="linux" data-verify-file="pirate-cli-x86_64-linux-v6.0.14-b14db80.zip" data-verify-sha="d3e674042144e5d4e7e0370c3f7a4cd52ed110a398ec8496ef32c5e4d29473d3" data-copy-text="echo &quot;d3e674042144e5d4e7e0370c3f7a4cd52ed110a398ec8496ef32c5e4d29473d3  pirate-cli-x86_64-linux-v6.0.14-b14db80.zip&quot; | sha256sum -c -">Copy Verify Cmd</button>
+          <button type="button" class="copy-mini" data-verify-cmd data-verify-os="linux-x64" data-verify-file="pirate-cli-x86_64-linux-v6.0.14-b14db80.zip" data-verify-sha="d3e674042144e5d4e7e0370c3f7a4cd52ed110a398ec8496ef32c5e4d29473d3" data-copy-text="echo &quot;d3e674042144e5d4e7e0370c3f7a4cd52ed110a398ec8496ef32c5e4d29473d3  pirate-cli-x86_64-linux-v6.0.14-b14db80.zip&quot; | sha256sum -c -">Copy Verify Cmd</button>
+        </div>
+      </div>
+      <div class="release-asset" data-os-item="linux-arm64">
+        <div class="release-asset-head">
+          <div>
+            <strong>Linux ARM64 (Portable)</strong>
+            <div class="release-asset-meta">
+              <span>ARM64 (aarch64)</span>
+              <span>ZIP</span>
+              <span>65.5 MB</span>
+            </div>
+          </div>
+          <div class="button-row">
+            
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-cli-aarch64-linux-v6.0.14-b14db80.zip" target="_blank" rel="noopener noreferrer">Download ZIP</a>
+          </div>
+        </div>
+        <div class="checksum-box">
+          <span class="checksum-value"><strong>SHA-256:</strong> c615adfa49f9005f117d7a6a095091e05b75ebb7536adc5542a2abdddd399ce2</span>
+          <button type="button" class="copy-mini" data-copy-text="c615adfa49f9005f117d7a6a095091e05b75ebb7536adc5542a2abdddd399ce2">Copy SHA-256</button>
+          <button type="button" class="copy-mini" data-verify-cmd data-verify-os="linux-arm64" data-verify-file="pirate-cli-aarch64-linux-v6.0.14-b14db80.zip" data-verify-sha="c615adfa49f9005f117d7a6a095091e05b75ebb7536adc5542a2abdddd399ce2" data-copy-text="echo &quot;c615adfa49f9005f117d7a6a095091e05b75ebb7536adc5542a2abdddd399ce2  pirate-cli-aarch64-linux-v6.0.14-b14db80.zip&quot; | sha256sum -c -">Copy Verify Cmd</button>
         </div>
       </div>
       </div>
@@ -798,7 +809,8 @@
       <div class="os-tabs" role="tablist" aria-label="Pirate Wallet Lite Recovery operating systems">
         <button type="button" class="os-tab" data-os-tab="windows" aria-selected="false"><img src="/assets/img/os/windows.svg" alt="" width="15" height="15" loading="lazy">Windows</button>
         <button type="button" class="os-tab" data-os-tab="macos" aria-selected="false"><img src="/assets/img/os/apple.svg" alt="" width="15" height="15" loading="lazy">macOS</button>
-        <button type="button" class="os-tab" data-os-tab="linux" aria-selected="false"><img src="/assets/img/os/linux.svg" alt="" width="15" height="15" loading="lazy">Linux</button>
+        <button type="button" class="os-tab" data-os-tab="linux-x64" aria-selected="false"><img src="/assets/img/os/linux.svg" alt="" width="15" height="15" loading="lazy">Linux x64</button>
+        <button type="button" class="os-tab" data-os-tab="linux-arm64" aria-selected="false"><img src="/assets/img/os/linux.svg" alt="" width="15" height="15" loading="lazy">Linux arm64</button>
       </div>
       <p class="release-empty-prompt" data-os-prompt hidden>Select an operating system above to view verified downloads and SHA-256 checksums.</p>
       <div class="release-asset-list">
@@ -865,28 +877,7 @@
           <button type="button" class="copy-mini" data-verify-cmd data-verify-os="macos" data-verify-file="pirate-wallet-lite-recovery-1.0.0-macos-x64.tar.gz" data-verify-sha="48a3732991a85ade66c1e1bb588cb0596862ab1bcd4f58f36e761a42c5c78e38" data-copy-text="shasum -a 256 &quot;pirate-wallet-lite-recovery-1.0.0-macos-x64.tar.gz&quot;  # Expected: 48a3732991a85ade66c1e1bb588cb0596862ab1bcd4f58f36e761a42c5c78e38">Copy Verify Cmd</button>
         </div>
       </div>
-      <div class="release-asset" data-os-item="linux">
-        <div class="release-asset-head">
-          <div>
-            <strong>Linux ARM64</strong>
-            <div class="release-asset-meta">
-              <span>ARM64</span>
-              <span>TAR.GZ</span>
-              <span>26.8 MB</span>
-            </div>
-          </div>
-          <div class="button-row">
-            <a class="copy-mini" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-linux-arm64.tar.gz.asc" target="_blank" rel="noopener noreferrer">GPG Sig</a>
-            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-linux-arm64.tar.gz" target="_blank" rel="noopener noreferrer">Download TAR.GZ</a>
-          </div>
-        </div>
-        <div class="checksum-box">
-          <span class="checksum-value"><strong>SHA-256:</strong> 2570cd67cf48ef2dde7d032210f6eb9daeaa926ff34784229ba18a44b72be208</span>
-          <button type="button" class="copy-mini" data-copy-text="2570cd67cf48ef2dde7d032210f6eb9daeaa926ff34784229ba18a44b72be208">Copy SHA-256</button>
-          <button type="button" class="copy-mini" data-verify-cmd data-verify-os="linux" data-verify-file="pirate-wallet-lite-recovery-1.0.0-linux-arm64.tar.gz" data-verify-sha="2570cd67cf48ef2dde7d032210f6eb9daeaa926ff34784229ba18a44b72be208" data-copy-text="echo &quot;2570cd67cf48ef2dde7d032210f6eb9daeaa926ff34784229ba18a44b72be208  pirate-wallet-lite-recovery-1.0.0-linux-arm64.tar.gz&quot; | sha256sum -c -">Copy Verify Cmd</button>
-        </div>
-      </div>
-      <div class="release-asset" data-os-item="linux">
+      <div class="release-asset" data-os-item="linux-x64">
         <div class="release-asset-head">
           <div>
             <strong>Linux x64</strong>
@@ -904,7 +895,28 @@
         <div class="checksum-box">
           <span class="checksum-value"><strong>SHA-256:</strong> ce5811dd7678338e1603541967f53ebfbd72c61e543697a1ab2aef0deee3f6db</span>
           <button type="button" class="copy-mini" data-copy-text="ce5811dd7678338e1603541967f53ebfbd72c61e543697a1ab2aef0deee3f6db">Copy SHA-256</button>
-          <button type="button" class="copy-mini" data-verify-cmd data-verify-os="linux" data-verify-file="pirate-wallet-lite-recovery-1.0.0-linux-x64.tar.gz" data-verify-sha="ce5811dd7678338e1603541967f53ebfbd72c61e543697a1ab2aef0deee3f6db" data-copy-text="echo &quot;ce5811dd7678338e1603541967f53ebfbd72c61e543697a1ab2aef0deee3f6db  pirate-wallet-lite-recovery-1.0.0-linux-x64.tar.gz&quot; | sha256sum -c -">Copy Verify Cmd</button>
+          <button type="button" class="copy-mini" data-verify-cmd data-verify-os="linux-x64" data-verify-file="pirate-wallet-lite-recovery-1.0.0-linux-x64.tar.gz" data-verify-sha="ce5811dd7678338e1603541967f53ebfbd72c61e543697a1ab2aef0deee3f6db" data-copy-text="echo &quot;ce5811dd7678338e1603541967f53ebfbd72c61e543697a1ab2aef0deee3f6db  pirate-wallet-lite-recovery-1.0.0-linux-x64.tar.gz&quot; | sha256sum -c -">Copy Verify Cmd</button>
+        </div>
+      </div>
+      <div class="release-asset" data-os-item="linux-arm64">
+        <div class="release-asset-head">
+          <div>
+            <strong>Linux ARM64</strong>
+            <div class="release-asset-meta">
+              <span>ARM64</span>
+              <span>TAR.GZ</span>
+              <span>26.8 MB</span>
+            </div>
+          </div>
+          <div class="button-row">
+            <a class="copy-mini" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-linux-arm64.tar.gz.asc" target="_blank" rel="noopener noreferrer">GPG Sig</a>
+            <a class="button button-gold button-sm" href="https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-linux-arm64.tar.gz" target="_blank" rel="noopener noreferrer">Download TAR.GZ</a>
+          </div>
+        </div>
+        <div class="checksum-box">
+          <span class="checksum-value"><strong>SHA-256:</strong> 2570cd67cf48ef2dde7d032210f6eb9daeaa926ff34784229ba18a44b72be208</span>
+          <button type="button" class="copy-mini" data-copy-text="2570cd67cf48ef2dde7d032210f6eb9daeaa926ff34784229ba18a44b72be208">Copy SHA-256</button>
+          <button type="button" class="copy-mini" data-verify-cmd data-verify-os="linux-arm64" data-verify-file="pirate-wallet-lite-recovery-1.0.0-linux-arm64.tar.gz" data-verify-sha="2570cd67cf48ef2dde7d032210f6eb9daeaa926ff34784229ba18a44b72be208" data-copy-text="echo &quot;2570cd67cf48ef2dde7d032210f6eb9daeaa926ff34784229ba18a44b72be208  pirate-wallet-lite-recovery-1.0.0-linux-arm64.tar.gz&quot; | sha256sum -c -">Copy Verify Cmd</button>
         </div>
       </div>
       </div>
@@ -933,27 +945,47 @@
       <div class="grid-3">
         <article class="card">
           <h3>Linux (SHA-256)</h3>
-          <pre><code>sha256sum Stashi-Wallet-linux-x86_64.AppImage</code></pre>
+          <div class="code-copy-box">
+            <pre><code>sha256sum Stashi-Wallet-linux-x86_64.AppImage</code></pre>
+            <button type="button" class="copy-icon-btn" data-copy-icon data-copy-text="sha256sum Stashi-Wallet-linux-x86_64.AppImage" aria-label="Copy Linux SHA-256 command" title="Copy Linux SHA-256 command">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5" y="5" width="8.5" height="8.5" rx="1.5" stroke="currentColor" stroke-width="1.5"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2H3.5A1.5 1.5 0 0 0 2 3.5V9.5A1.5 1.5 0 0 0 3.5 11H5" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+          </div>
           <p>Compare the output against the SHA-256 digest shown above or inside <code>sha256sum-*.txt</code>.</p>
         </article>
 
         <article class="card">
           <h3>macOS (SHA-256)</h3>
-          <pre><code>shasum -a 256 pirate-qt-arm-macos-*.dmg</code></pre>
+          <div class="code-copy-box">
+            <pre><code>shasum -a 256 pirate-qt-arm-macos-*.dmg</code></pre>
+            <button type="button" class="copy-icon-btn" data-copy-icon data-copy-text="shasum -a 256 pirate-qt-arm-macos-*.dmg" aria-label="Copy macOS SHA-256 command" title="Copy macOS SHA-256 command">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5" y="5" width="8.5" height="8.5" rx="1.5" stroke="currentColor" stroke-width="1.5"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2H3.5A1.5 1.5 0 0 0 2 3.5V9.5A1.5 1.5 0 0 0 3.5 11H5" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+          </div>
           <p>Confirm every character matches the official release digest before mounting the disk image.</p>
         </article>
 
         <article class="card">
           <h3>Windows PowerShell</h3>
-          <pre><code>Get-FileHash .Stashi-Wallet-windows-installer.exe -Algorithm SHA256</code></pre>
+          <div class="code-copy-box">
+            <pre><code>Get-FileHash .\Stashi-Wallet-windows-installer.exe -Algorithm SHA256</code></pre>
+            <button type="button" class="copy-icon-btn" data-copy-icon data-copy-text="Get-FileHash .\Stashi-Wallet-windows-installer.exe -Algorithm SHA256" aria-label="Copy Windows PowerShell SHA-256 command" title="Copy Windows PowerShell SHA-256 command">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5" y="5" width="8.5" height="8.5" rx="1.5" stroke="currentColor" stroke-width="1.5"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2H3.5A1.5 1.5 0 0 0 2 3.5V9.5A1.5 1.5 0 0 0 3.5 11H5" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+          </div>
           <p>Confirm the returned Hash field matches the official SHA-256 value listed in the release matrix.</p>
         </article>
       </div>
 
       <article class="card">
         <h3>GPG Signature Verification (All Platforms)</h3>
-        <pre><code>gpg --import public_key.asc
+        <div class="code-copy-box">
+          <pre><code>gpg --import public_key.asc
 gpg --verify Stashi-Wallet-linux-x86_64.AppImage.sig Stashi-Wallet-linux-x86_64.AppImage</code></pre>
+          <button type="button" class="copy-icon-btn" data-copy-icon data-copy-text="gpg --import public_key.asc&#10;gpg --verify Stashi-Wallet-linux-x86_64.AppImage.sig Stashi-Wallet-linux-x86_64.AppImage" aria-label="Copy GPG verification commands" title="Copy GPG verification commands">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5" y="5" width="8.5" height="8.5" rx="1.5" stroke="currentColor" stroke-width="1.5"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2H3.5A1.5 1.5 0 0 0 2 3.5V9.5A1.5 1.5 0 0 0 3.5 11H5" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+        </div>
         <p>Look for <code>Good signature</code> from the official PirateNetwork release signing key. Download <code>public_key.asc</code> directly from the GitHub release links in each section above.</p>
       </article>
     </div>

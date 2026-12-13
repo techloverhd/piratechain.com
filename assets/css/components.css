@@ -383,6 +383,122 @@
   color: var(--ok);
 }
 
+/* Wrapped Verification Command Boxes with Copy Icon */
+.code-copy-box {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.85rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--surface-inset);
+}
+
+.grid-3 .code-copy-box {
+  min-height: 6rem;
+}
+
+.code-copy-box pre {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  overflow-x: visible;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+
+.copy-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 2.15rem;
+  height: 2.15rem;
+  padding: 0;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface-raised);
+  color: var(--muted);
+  transition: border-color var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease), background var(--dur-fast) var(--ease);
+}
+
+.copy-icon-btn:hover {
+  border-color: var(--gold);
+  background: var(--accent-soft);
+  color: var(--gold-bright);
+}
+
+.copy-icon-btn.is-copied {
+  border-color: var(--ok);
+  background: var(--ok-soft);
+  color: var(--ok);
+}
+
+/* Full-Width Privacy Notice Banner */
+.privacy-notice-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 1rem 1.35rem;
+  align-items: start;
+  padding: clamp(1.2rem, 2.2vw, 1.65rem);
+  border: 1px solid var(--accent-border);
+  border-left: 3px solid var(--gold);
+  border-radius: var(--radius-md);
+  background:
+    linear-gradient(90deg, rgb(196 178 122 / 0.08), transparent 48%),
+    var(--surface);
+}
+
+.privacy-notice-icon {
+  display: grid;
+  place-items: center;
+  width: 3.35rem;
+  height: 3.35rem;
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-md);
+  background: var(--accent-soft);
+  flex: none;
+}
+
+.privacy-notice-icon img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.privacy-notice-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  min-width: 0;
+}
+
+.privacy-notice-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem 0.75rem;
+}
+
+.privacy-notice-body p {
+  max-width: none;
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .privacy-notice-card {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Official Donation Card */
 .donation-card {
   display: grid;

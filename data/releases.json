@@ -37,7 +37,7 @@
       },
       {
         "name": "Stashi-Wallet-linux-x86_64.AppImage",
-        "os": "linux",
+        "os": "linux-x64",
         "arch": "x86_64",
         "label": "Linux AppImage",
         "format": "AppImage",
@@ -49,7 +49,7 @@
       },
       {
         "name": "Stashi-Wallet-amd64.deb",
-        "os": "linux",
+        "os": "linux-x64",
         "arch": "x86_64 (amd64)",
         "label": "Linux Debian/Ubuntu (amd64)",
         "format": "DEB",
@@ -60,20 +60,8 @@
         "signatureUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-amd64.deb.sig"
       },
       {
-        "name": "Stashi-Wallet-arm64.deb",
-        "os": "linux",
-        "arch": "ARM64",
-        "label": "Linux Debian/Ubuntu (arm64)",
-        "format": "DEB",
-        "sizeBytes": 114135054,
-        "sizeLabel": "108.8 MB",
-        "downloadUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-arm64.deb",
-        "sha256": "3da8780d166422ada5431c35cbd094c8101e16aa5ca396bd6f77ac7a707c3ad6",
-        "signatureUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-arm64.deb.sig"
-      },
-      {
         "name": "Stashi-Wallet.flatpak",
-        "os": "linux",
+        "os": "linux-x64",
         "arch": "x86_64",
         "label": "Linux Flatpak",
         "format": "Flatpak",
@@ -82,6 +70,18 @@
         "downloadUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet.flatpak",
         "sha256": "6e8c7f6a121d5381e0ee7b025f81461fa3bb383ac8965e534fc9690ecfb60649",
         "signatureUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet.flatpak.sig"
+      },
+      {
+        "name": "Stashi-Wallet-arm64.deb",
+        "os": "linux-arm64",
+        "arch": "ARM64",
+        "label": "Linux Debian/Ubuntu (arm64)",
+        "format": "DEB",
+        "sizeBytes": 114135054,
+        "sizeLabel": "108.8 MB",
+        "downloadUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-arm64.deb",
+        "sha256": "3da8780d166422ada5431c35cbd094c8101e16aa5ca396bd6f77ac7a707c3ad6",
+        "signatureUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-arm64.deb.sig"
       },
       {
         "name": "Stashi-Wallet-android-V8.apk",
@@ -145,32 +145,8 @@
         "signatureUrl": null
       },
       {
-        "name": "pirate-qt-aarch64-linux-v6.0.14-b14db80.deb",
-        "os": "linux",
-        "arch": "ARM64 (aarch64)",
-        "label": "Linux ARM64 (Debian/Ubuntu)",
-        "format": "DEB",
-        "sizeBytes": 108042080,
-        "sizeLabel": "103.0 MB",
-        "downloadUrl": "https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-qt-aarch64-linux-v6.0.14-b14db80.deb",
-        "sha256": "c66b19f8c4ee050ce9e1cc644a182678ab92c71c582056f28d21ef7bba5a09c8",
-        "signatureUrl": null
-      },
-      {
-        "name": "pirate-qt-aarch64-linux-v6.0.14-b14db80.zip",
-        "os": "linux",
-        "arch": "ARM64 (aarch64)",
-        "label": "Linux ARM64 (Portable)",
-        "format": "ZIP",
-        "sizeBytes": 116162404,
-        "sizeLabel": "110.8 MB",
-        "downloadUrl": "https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-qt-aarch64-linux-v6.0.14-b14db80.zip",
-        "sha256": "87453312f55d011f03dab9381230a7603ca44be1c58e8106db4525bbfd61b393",
-        "signatureUrl": null
-      },
-      {
         "name": "pirate-qt-x86_64-linux-v6.0.14-b14db80.deb",
-        "os": "linux",
+        "os": "linux-x64",
         "arch": "x86_64",
         "label": "Linux x86_64 (Debian/Ubuntu)",
         "format": "DEB",
@@ -182,7 +158,7 @@
       },
       {
         "name": "pirate-qt-x86_64-linux-v6.0.14-b14db80.zip",
-        "os": "linux",
+        "os": "linux-x64",
         "arch": "x86_64",
         "label": "Linux x86_64 (Portable)",
         "format": "ZIP",
@@ -190,6 +166,30 @@
         "sizeLabel": "112.1 MB",
         "downloadUrl": "https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-qt-x86_64-linux-v6.0.14-b14db80.zip",
         "sha256": "4fdf26666c3e138915fb896a900e3b3bbd0efa1dace1ef6fc6687598d5fe65fc",
+        "signatureUrl": null
+      },
+      {
+        "name": "pirate-qt-aarch64-linux-v6.0.14-b14db80.deb",
+        "os": "linux-arm64",
+        "arch": "ARM64 (aarch64)",
+        "label": "Linux ARM64 (Debian/Ubuntu)",
+        "format": "DEB",
+        "sizeBytes": 108042080,
+        "sizeLabel": "103.0 MB",
+        "downloadUrl": "https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-qt-aarch64-linux-v6.0.14-b14db80.deb",
+        "sha256": "c66b19f8c4ee050ce9e1cc644a182678ab92c71c582056f28d21ef7bba5a09c8",
+        "signatureUrl": null
+      },
+      {
+        "name": "pirate-qt-aarch64-linux-v6.0.14-b14db80.zip",
+        "os": "linux-arm64",
+        "arch": "ARM64 (aarch64)",
+        "label": "Linux ARM64 (Portable)",
+        "format": "ZIP",
+        "sizeBytes": 116162404,
+        "sizeLabel": "110.8 MB",
+        "downloadUrl": "https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-qt-aarch64-linux-v6.0.14-b14db80.zip",
+        "sha256": "87453312f55d011f03dab9381230a7603ca44be1c58e8106db4525bbfd61b393",
         "signatureUrl": null
       }
     ]
@@ -242,20 +242,8 @@
         "signatureUrl": null
       },
       {
-        "name": "pirate-cli-aarch64-linux-v6.0.14-b14db80.zip",
-        "os": "linux",
-        "arch": "ARM64 (aarch64)",
-        "label": "Linux ARM64 (Portable)",
-        "format": "ZIP",
-        "sizeBytes": 68732599,
-        "sizeLabel": "65.5 MB",
-        "downloadUrl": "https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-cli-aarch64-linux-v6.0.14-b14db80.zip",
-        "sha256": "c615adfa49f9005f117d7a6a095091e05b75ebb7536adc5542a2abdddd399ce2",
-        "signatureUrl": null
-      },
-      {
         "name": "pirate-cli-x86_64-linux-v6.0.14-b14db80.zip",
-        "os": "linux",
+        "os": "linux-x64",
         "arch": "x86_64",
         "label": "Linux x86_64 (Portable)",
         "format": "ZIP",
@@ -263,6 +251,18 @@
         "sizeLabel": "66.8 MB",
         "downloadUrl": "https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-cli-x86_64-linux-v6.0.14-b14db80.zip",
         "sha256": "d3e674042144e5d4e7e0370c3f7a4cd52ed110a398ec8496ef32c5e4d29473d3",
+        "signatureUrl": null
+      },
+      {
+        "name": "pirate-cli-aarch64-linux-v6.0.14-b14db80.zip",
+        "os": "linux-arm64",
+        "arch": "ARM64 (aarch64)",
+        "label": "Linux ARM64 (Portable)",
+        "format": "ZIP",
+        "sizeBytes": 68732599,
+        "sizeLabel": "65.5 MB",
+        "downloadUrl": "https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/pirate-cli-aarch64-linux-v6.0.14-b14db80.zip",
+        "sha256": "c615adfa49f9005f117d7a6a095091e05b75ebb7536adc5542a2abdddd399ce2",
         "signatureUrl": null
       }
     ]
@@ -315,20 +315,8 @@
         "signatureUrl": "https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-macos-x64.tar.gz.asc"
       },
       {
-        "name": "pirate-wallet-lite-recovery-1.0.0-linux-arm64.tar.gz",
-        "os": "linux",
-        "arch": "ARM64",
-        "label": "Linux ARM64",
-        "format": "TAR.GZ",
-        "sizeBytes": 28055383,
-        "sizeLabel": "26.8 MB",
-        "downloadUrl": "https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-linux-arm64.tar.gz",
-        "sha256": "2570cd67cf48ef2dde7d032210f6eb9daeaa926ff34784229ba18a44b72be208",
-        "signatureUrl": "https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-linux-arm64.tar.gz.asc"
-      },
-      {
         "name": "pirate-wallet-lite-recovery-1.0.0-linux-x64.tar.gz",
-        "os": "linux",
+        "os": "linux-x64",
         "arch": "x64",
         "label": "Linux x64",
         "format": "TAR.GZ",
@@ -337,6 +325,18 @@
         "downloadUrl": "https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-linux-x64.tar.gz",
         "sha256": "ce5811dd7678338e1603541967f53ebfbd72c61e543697a1ab2aef0deee3f6db",
         "signatureUrl": "https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-linux-x64.tar.gz.asc"
+      },
+      {
+        "name": "pirate-wallet-lite-recovery-1.0.0-linux-arm64.tar.gz",
+        "os": "linux-arm64",
+        "arch": "ARM64",
+        "label": "Linux ARM64",
+        "format": "TAR.GZ",
+        "sizeBytes": 28055383,
+        "sizeLabel": "26.8 MB",
+        "downloadUrl": "https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-linux-arm64.tar.gz",
+        "sha256": "2570cd67cf48ef2dde7d032210f6eb9daeaa926ff34784229ba18a44b72be208",
+        "signatureUrl": "https://github.com/PirateNetwork/pirate-wallet-lite-recovery/releases/download/v1.0.0-090087728508/pirate-wallet-lite-recovery-1.0.0-linux-arm64.tar.gz.asc"
       }
     ]
   }

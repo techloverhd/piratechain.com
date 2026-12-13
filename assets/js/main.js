@@ -112,7 +112,7 @@
     });
   });
 
-  /* Generic Mini Copy Buttons (Checksums, Viewing Keys, CLI Commands) */
+  /* Generic Mini & Icon Copy Buttons (Checksums, Viewing Keys, CLI Commands) */
   document.addEventListener('click', async (event) => {
     const btn = event.target.closest('[data-copy-text]');
     if (!btn) return;
@@ -122,13 +122,33 @@
     const ok = await copyToClipboard(text);
     if (!ok) return;
 
+    const isIconBtn = btn.hasAttribute('data-copy-icon');
+    const existingTimer = Number(btn.getAttribute('data-timer-id') || 0);
+    if (existingTimer) window.clearTimeout(existingTimer);
+
+    if (isIconBtn) {
+      const originalAria = btn.getAttribute('data-original-aria') || btn.getAttribute('aria-label') || 'Copy command';
+      btn.setAttribute('data-original-aria', originalAria);
+      btn.classList.add('is-copied');
+      btn.innerHTML = ICON_CHECK;
+      btn.setAttribute('aria-label', 'Copied to clipboard');
+      btn.setAttribute('title', 'Copied');
+
+      const id = window.setTimeout(() => {
+        btn.classList.remove('is-copied');
+        btn.innerHTML = ICON_COPY;
+        btn.setAttribute('aria-label', originalAria);
+        btn.setAttribute('title', originalAria);
+      }, 2200);
+      btn.setAttribute('data-timer-id', String(id));
+      return;
+    }
+
     const original = btn.getAttribute('data-original-label') || btn.textContent;
     btn.setAttribute('data-original-label', original);
     btn.classList.add('is-copied');
     btn.textContent = 'Copied';
 
-    const existingTimer = Number(btn.getAttribute('data-timer-id') || 0);
-    if (existingTimer) window.clearTimeout(existingTimer);
     const id = window.setTimeout(() => {
       btn.classList.remove('is-copied');
       btn.textContent = original;

@@ -16,7 +16,9 @@
     if (/iphone|ipad|ipod/.test(combined)) return 'ios';
     if (/mac|darwin/.test(combined)) return 'macos';
     if (/win/.test(combined)) return 'windows';
-    if (/linux|x11/.test(combined)) return 'linux';
+    if (/linux|x11/.test(combined)) {
+      return /aarch64|arm64/.test(combined) ? 'linux-arm64' : 'linux-x64';
+    }
     return null;
   }
 

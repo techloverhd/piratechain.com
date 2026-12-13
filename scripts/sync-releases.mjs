@@ -22,6 +22,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
 const DATA_PATH = join(ROOT, 'data', 'releases.json');
 const INCLUDE_PRERELEASE = process.argv.includes('--include-prerelease');
+const FROM_CACHE = process.argv.includes('--from-cache');
 
 const REPOS = {
   pirate: 'PirateNetwork/pirate',
@@ -165,7 +166,7 @@ function classifyPirateAsset(name, prefix) {
   if (/x86_64-linux/i.test(name)) {
     const isDeb = name.endsWith('.deb');
     return {
-      os: 'linux',
+      os: 'linux-x64',
       arch: 'x86_64',
       label: isDeb ? 'Linux x86_64 (Debian/Ubuntu)' : 'Linux x86_64 (Portable)',
       format: isDeb ? 'DEB' : 'ZIP',
@@ -174,7 +175,7 @@ function classifyPirateAsset(name, prefix) {
   if (/aarch64-linux|arm64-linux/i.test(name)) {
     const isDeb = name.endsWith('.deb');
     return {
-      os: 'linux',
+      os: 'linux-arm64',
       arch: 'ARM64 (aarch64)',
       label: isDeb ? 'Linux ARM64 (Debian/Ubuntu)' : 'Linux ARM64 (Portable)',
       format: isDeb ? 'DEB' : 'ZIP',
@@ -195,16 +196,28 @@ function classifyStashiAsset(name) {
     return { os: 'macos', arch: 'Universal / Apple Silicon & Intel', label: 'macOS Disk Image', format: 'DMG' };
   }
   if (/\.AppImage$/i.test(name)) {
-    return { os: 'linux', arch: 'x86_64', label: 'Linux AppImage', format: 'AppImage' };
+    const isArm = /arm64|aarch64/i.test(name);
+    return {
+      os: isArm ? 'linux-arm64' : 'linux-x64',
+      arch: isArm ? 'ARM64' : 'x86_64',
+      label: isArm ? 'Linux AppImage (arm64)' : 'Linux AppImage',
+      format: 'AppImage',
+    };
   }
   if (/amd64\.deb$/i.test(name)) {
-    return { os: 'linux', arch: 'x86_64 (amd64)', label: 'Linux Debian/Ubuntu (amd64)', format: 'DEB' };
+    return { os: 'linux-x64', arch: 'x86_64 (amd64)', label: 'Linux Debian/Ubuntu (amd64)', format: 'DEB' };
   }
   if (/arm64\.deb$/i.test(name)) {
-    return { os: 'linux', arch: 'ARM64', label: 'Linux Debian/Ubuntu (arm64)', format: 'DEB' };
+    return { os: 'linux-arm64', arch: 'ARM64', label: 'Linux Debian/Ubuntu (arm64)', format: 'DEB' };
   }
   if (/\.flatpak$/i.test(name)) {
-    return { os: 'linux', arch: 'x86_64', label: 'Linux Flatpak', format: 'Flatpak' };
+    const isArm = /arm64|aarch64/i.test(name);
+    return {
+      os: isArm ? 'linux-arm64' : 'linux-x64',
+      arch: isArm ? 'ARM64' : 'x86_64',
+      label: isArm ? 'Linux Flatpak (arm64)' : 'Linux Flatpak',
+      format: 'Flatpak',
+    };
   }
   if (/android.*\.apk$/i.test(name) || /\.apk$/i.test(name)) {
     return { os: 'android', arch: 'ARM64-v8a', label: 'Android APK Direct Install', format: 'APK' };
@@ -230,15 +243,15 @@ function classifyRecoveryAsset(name) {
     return { os: 'macos', arch: 'Intel (x64)', label: 'macOS Intel', format: 'TAR.GZ' };
   }
   if (/linux-x64/i.test(name)) {
-    return { os: 'linux', arch: 'x64', label: 'Linux x64', format: 'TAR.GZ' };
+    return { os: 'linux-x64', arch: 'x64', label: 'Linux x64', format: 'TAR.GZ' };
   }
   if (/linux-arm64/i.test(name)) {
-    return { os: 'linux', arch: 'ARM64', label: 'Linux ARM64', format: 'TAR.GZ' };
+    return { os: 'linux-arm64', arch: 'ARM64', label: 'Linux ARM64', format: 'TAR.GZ' };
   }
   return null;
 }
 
-const OS_ORDER = { windows: 1, macos: 2, linux: 3, android: 4, ios: 5 };
+const OS_ORDER = { windows: 1, macos: 2, 'linux-x64': 3, 'linux-arm64': 4, android: 5, ios: 6 };
 
 function sortAssets(list) {
   return list.sort((a, b) => (OS_ORDER[a.os] || 9) - (OS_ORDER[b.os] || 9) || a.label.localeCompare(b.label));
@@ -256,11 +269,19 @@ function verifyCmdFor(asset) {
 
 function renderAssetMatrix(release, walletId, extraNote = '') {
   const osPresent = [...new Set(release.assets.map((a) => a.os))];
-  const osLabels = { windows: 'Windows', macos: 'macOS', linux: 'Linux', android: 'Android', ios: 'iOS' };
+  const osLabels = {
+    windows: 'Windows',
+    macos: 'macOS',
+    'linux-x64': 'Linux x64',
+    'linux-arm64': 'Linux arm64',
+    android: 'Android',
+    ios: 'iOS',
+  };
   const osIcons = {
     windows: '/assets/img/os/windows.svg',
     macos: '/assets/img/os/apple.svg',
-    linux: '/assets/img/os/linux.svg',
+    'linux-x64': '/assets/img/os/linux.svg',
+    'linux-arm64': '/assets/img/os/linux.svg',
     android: '/assets/img/os/android.svg',
     ios: '/assets/img/os/ios.svg',
   };
@@ -549,8 +570,29 @@ async function buildReleaseData() {
   };
 }
 
+function normalizeCachedReleases(data) {
+  const migrateAssets = (assets) =>
+    sortAssets(
+      assets.map((asset) => {
+        if (asset.os !== 'linux') return asset;
+        const isArm = /arm64|aarch64/i.test(`${asset.name} ${asset.arch}`);
+        return { ...asset, os: isArm ? 'linux-arm64' : 'linux-x64' };
+      })
+    );
+
+  return {
+    ...data,
+    stashi: { ...data.stashi, assets: migrateAssets(data.stashi.assets) },
+    treasureChest: { ...data.treasureChest, assets: migrateAssets(data.treasureChest.assets) },
+    pirateCli: { ...data.pirateCli, assets: migrateAssets(data.pirateCli.assets) },
+    liteRecovery: { ...data.liteRecovery, assets: migrateAssets(data.liteRecovery.assets) },
+  };
+}
+
 async function main() {
-  const data = await buildReleaseData();
+  const data = FROM_CACHE
+    ? normalizeCachedReleases(JSON.parse(readFileSync(DATA_PATH, 'utf8')))
+    : await buildReleaseData();
   mkdirSync(dirname(DATA_PATH), { recursive: true });
 
   // Compare semantic release payload (excluding syncedAt) to avoid noisy commits when nothing changed
