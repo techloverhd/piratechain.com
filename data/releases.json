@@ -1,15 +1,15 @@
 {
-  "syncedAt": "2026-12-08T19:38:05.106Z",
+  "syncedAt": "2026-12-14T05:33:34.019Z",
   "stashi": {
     "product": "Stashi Wallet",
     "repository": "PirateNetwork/Stashi-Wallet",
-    "tag": "v1.3.0",
-    "publishedAt": "2026-12-05T04:48:51Z",
-    "publishedDate": "2026-12-05",
-    "releaseUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/tag/v1.3.0",
-    "checksumFileUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/sha256sum-v1.3.0.txt",
-    "publicKeyUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/public_key.asc",
-    "signaturesBundleUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/signatures-v1.3.0.zip",
+    "tag": "v1.3.1",
+    "publishedAt": "2026-12-14T05:28:32Z",
+    "publishedDate": "2026-12-14",
+    "releaseUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/tag/v1.3.1",
+    "checksumFileUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.1/sha256sum-v1.3.1.txt",
+    "publicKeyUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.1/public_key.asc",
+    "signaturesBundleUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.1/signatures-v1.3.1.zip",
     "assets": [
       {
         "name": "Stashi-Wallet-windows-installer.exe",
@@ -17,11 +17,11 @@
         "arch": "x86_64",
         "label": "Windows Installer",
         "format": "EXE",
-        "sizeBytes": 128270648,
-        "sizeLabel": "122.3 MB",
-        "downloadUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-windows-installer.exe",
-        "sha256": "b16b54dc6755da3792fc0b7b34c79c7f2bf1b8f46fada53cf59df76d21768b6d",
-        "signatureUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-windows-installer.exe.sig"
+        "sizeBytes": 128716288,
+        "sizeLabel": "122.8 MB",
+        "downloadUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.1/Stashi-Wallet-windows-installer.exe",
+        "sha256": "9048cef1914938045d808053e82557cb22a8a4b1a4b61c1f62994c8c76a27f3a",
+        "signatureUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.1/Stashi-Wallet-windows-installer.exe.sig"
       },
       {
         "name": "Stashi-Wallet-macos-unsigned.dmg",
@@ -29,11 +29,11 @@
         "arch": "Universal / Apple Silicon & Intel",
         "label": "macOS Disk Image",
         "format": "DMG",
-        "sizeBytes": 273770276,
-        "sizeLabel": "261.1 MB",
-        "downloadUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-macos-unsigned.dmg",
-        "sha256": "59786508d05a05362849a2df8d47856389cee37784bb6c98f1f80f7869907d5c",
-        "signatureUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-macos-unsigned.dmg.sig"
+        "sizeBytes": 274702515,
+        "sizeLabel": "262.0 MB",
+        "downloadUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.1/Stashi-Wallet-macos-unsigned.dmg",
+        "sha256": "7ae3b25a6fcfb5500dba16e49c0e0553e25c303516b2a92f8d3cf45e0ab2d1bd",
+        "signatureUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.1/Stashi-Wallet-macos-unsigned.dmg.sig"
       },
       {
         "name": "Stashi-Wallet-linux-x86_64.AppImage",
@@ -41,11 +41,11 @@
         "arch": "x86_64",
         "label": "Linux AppImage",
         "format": "AppImage",
-        "sizeBytes": 130742776,
-        "sizeLabel": "124.7 MB",
-        "downloadUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-linux-x86_64.AppImage",
-        "sha256": "1baaf1a205383d1f4207dc304aaacd208e6dc9b56967f19ee9b38ee42fc04a9d",
-        "signatureUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-linux-x86_64.AppImage.sig"
+        "sizeBytes": 131066360,
+        "sizeLabel": "125.0 MB",
+        "downloadUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.1/Stashi-Wallet-linux-x86_64.AppImage",
+        "sha256": "5ccfe6ae582e055e9ee384f8cb9dd48863369a74c7b28aa4d982e7ffaa468501",
+        "signatureUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.1/Stashi-Wallet-linux-x86_64.AppImage.sig"
       },
       {
         "name": "Stashi-Wallet-amd64.deb",
@@ -53,11 +53,11 @@
         "arch": "x86_64 (amd64)",
         "label": "Linux Debian/Ubuntu (amd64)",
         "format": "DEB",
-        "sizeBytes": 116233204,
-        "sizeLabel": "110.8 MB",
-        "downloadUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-amd64.deb",
-        "sha256": "019d9e5fdf606b6790948b60710614198b2efdd68eb5140cffb95b1a6b5d6496",
-        "signatureUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-amd64.deb.sig"
+        "sizeBytes": 116609778,
+        "sizeLabel": "111.2 MB",
+        "downloadUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.1/Stashi-Wallet-amd64.deb",
+        "sha256": "0d09ab25d32ec14ada3ed875711cc47a9f843e1678fe841a3423cbfa09dbd9a6",
+        "signatureUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.1/Stashi-Wallet-amd64.deb.sig"
       },
       {
         "name": "Stashi-Wallet.flatpak",
@@ -65,11 +65,11 @@
         "arch": "x86_64",
         "label": "Linux Flatpak",
         "format": "Flatpak",
-        "sizeBytes": 109255560,
-        "sizeLabel": "104.2 MB",
-        "downloadUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet.flatpak",
-        "sha256": "6e8c7f6a121d5381e0ee7b025f81461fa3bb383ac8965e534fc9690ecfb60649",
-        "signatureUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet.flatpak.sig"
+        "sizeBytes": 109578656,
+        "sizeLabel": "104.5 MB",
+        "downloadUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.1/Stashi-Wallet.flatpak",
+        "sha256": "ca671fbd087866462bc99b990a99e1d3c5ff1e7e51fa90e237da00cca454d5ff",
+        "signatureUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.1/Stashi-Wallet.flatpak.sig"
       },
       {
         "name": "Stashi-Wallet-arm64.deb",
@@ -77,11 +77,11 @@
         "arch": "ARM64",
         "label": "Linux Debian/Ubuntu (arm64)",
         "format": "DEB",
-        "sizeBytes": 114135054,
-        "sizeLabel": "108.8 MB",
-        "downloadUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-arm64.deb",
-        "sha256": "3da8780d166422ada5431c35cbd094c8101e16aa5ca396bd6f77ac7a707c3ad6",
-        "signatureUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-arm64.deb.sig"
+        "sizeBytes": 114538038,
+        "sizeLabel": "109.2 MB",
+        "downloadUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.1/Stashi-Wallet-arm64.deb",
+        "sha256": "25ab001154d2db14894bb4a4552c65b8b8c8ded34c1f7cac2a014be9b032b68c",
+        "signatureUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.1/Stashi-Wallet-arm64.deb.sig"
       },
       {
         "name": "Stashi-Wallet-android-V8.apk",
@@ -89,11 +89,11 @@
         "arch": "ARM64-v8a",
         "label": "Android APK Direct Install",
         "format": "APK",
-        "sizeBytes": 222359655,
-        "sizeLabel": "212.1 MB",
-        "downloadUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-android-V8.apk",
-        "sha256": "d62df1fa5d190f105766e53b5c685bdce7f55a99c10ec637e51cf7bf5db05bf6",
-        "signatureUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/Stashi-Wallet-android-V8.apk.sig"
+        "sizeBytes": 223006823,
+        "sizeLabel": "212.7 MB",
+        "downloadUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.1/Stashi-Wallet-android-V8.apk",
+        "sha256": "682e1f2fa2dabac90e86af0ccac48236b5e17728c42c20d84ea857df45f4b150",
+        "signatureUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.1/Stashi-Wallet-android-V8.apk.sig"
       }
     ]
   },
@@ -105,7 +105,7 @@
     "publishedDate": "2026-10-21",
     "releaseUrl": "https://github.com/PirateNetwork/pirate/releases/tag/v6.0.14-b14db80",
     "checksumFileUrl": null,
-    "publicKeyUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/public_key.asc",
+    "publicKeyUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.1/public_key.asc",
     "signaturesBundleUrl": "https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/signatures-v6.0.14-b14db80.zip",
     "assets": [
       {
@@ -202,7 +202,7 @@
     "publishedDate": "2026-10-21",
     "releaseUrl": "https://github.com/PirateNetwork/pirate/releases/tag/v6.0.14-b14db80",
     "checksumFileUrl": null,
-    "publicKeyUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.0/public_key.asc",
+    "publicKeyUrl": "https://github.com/PirateNetwork/Stashi-Wallet/releases/download/v1.3.1/public_key.asc",
     "signaturesBundleUrl": "https://github.com/PirateNetwork/pirate/releases/download/v6.0.14-b14db80/signatures-v6.0.14-b14db80.zip",
     "assets": [
       {
