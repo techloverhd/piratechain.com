@@ -765,12 +765,13 @@
         <article class="card">
           <div class="card-head-row">
             <img class="card-icon" src="/assets/img/icons/mobile-gold.svg" alt="Edge Wallet mobile icon" width="44" height="44" loading="lazy">
-            <span class="badge">iOS &amp; Android</span>
+            <span class="badge badge-gold">iOS &amp; Android</span>
           </div>
           <h3>Edge Wallet ARRR</h3>
           <p>Edge Wallet delivers a battle-tested iOS privacy wallet and Android multi-asset wallet supporting shielded ARRR with client-side encrypted backups.</p>
           <div class="card-actions">
-            <a class="text-link" href="https://apps.apple.com/app/id1344400091" target="_blank" rel="noopener noreferrer">Apple App Store</a>
+            <a class="button button-outline button-sm" href="https://apps.apple.com/app/id1344400091" target="_blank" rel="noopener noreferrer"><img src="/assets/img/os/apple.svg" alt="" width="15" height="15" loading="lazy">App Store</a>
+            <a class="button button-outline button-sm" href="https://play.google.com/store/apps/details?id=co.edgesecure.app" target="_blank" rel="noopener noreferrer"><img src="/assets/img/os/android.svg" alt="" width="15" height="15" loading="lazy">Google Play</a>
             <a class="text-link" href="https://edge.app/get-started/" target="_blank" rel="noopener noreferrer">Edge Website</a>
           </div>
         </article>
@@ -945,7 +946,7 @@
       </div>
 
       <div class="grid-3">
-        <article class="card">
+        <article class="card card-featured">
           <h3>Linux (SHA-256)</h3>
           <div class="code-copy-box">
             <pre><code>sha256sum Stashi-Wallet-linux-x86_64.AppImage</code></pre>
@@ -956,7 +957,7 @@
           <p>Compare the output against the SHA-256 digest shown above or inside <code>sha256sum-*.txt</code>.</p>
         </article>
 
-        <article class="card">
+        <article class="card card-featured">
           <h3>macOS (SHA-256)</h3>
           <div class="code-copy-box">
             <pre><code>shasum -a 256 pirate-qt-arm-macos-*.dmg</code></pre>
@@ -967,7 +968,7 @@
           <p>Confirm every character matches the official release digest before mounting the disk image.</p>
         </article>
 
-        <article class="card">
+        <article class="card card-featured">
           <h3>Windows PowerShell</h3>
           <div class="code-copy-box">
             <pre><code>Get-FileHash .\Stashi-Wallet-windows-installer.exe -Algorithm SHA256</code></pre>
@@ -979,7 +980,7 @@
         </article>
       </div>
 
-      <article class="card">
+      <article class="card card-featured">
         <h3>GPG Signature Verification (All Platforms)</h3>
         <div class="code-copy-box">
           <pre><code>gpg --import public_key.asc

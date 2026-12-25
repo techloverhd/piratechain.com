@@ -1,0 +1,24 @@
+name: Suggest a Blog Correction
+description: Report a typo, outdated link, or factual correction for a Pirate Chain blog article (no code required).
+title: "Blog correction: "
+labels: ["blog"]
+body:
+  - type: input
+    id: article_url
+    attributes:
+      label: Article URL
+      placeholder: https://piratechain.com/blog/...
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What should be updated?
+      description: Describe the typo, dead link, or factual correction you noticed.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Supporting link or reference (optional)
+      description: Optional link to an official release, commit, or announcement.

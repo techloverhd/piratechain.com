@@ -23,6 +23,7 @@ const CONTENT_DIR = join(ROOT, 'content', 'blog');
 const MANIFEST_PATH = join(ROOT, 'data', 'blog-media-manifest.json');
 const BLOG_OUT = join(ROOT, 'blog');
 const SITE_URL = 'https://piratechain.com';
+const BLOG_REPO = (process.env.BLOG_REPO || 'techloverhd/piratechain.com').trim();
 const POSTS_PER_PAGE = 10;
 
 const TOPIC_DESCRIPTIONS = {
@@ -874,6 +875,9 @@ function main() {
           }
         </nav>`;
 
+    const editUrl = `https://github.com/${BLOG_REPO}/edit/main/content/blog/${post.id}.html`;
+    const reportUrl = `https://github.com/${BLOG_REPO}/issues/new?template=blog-correction.yml&title=${encodeURIComponent(`Blog correction: ${post.title}`)}`;
+
     const mainHtml = `  <section class="page-hero">
     <div class="shell">
       <div class="article-shell">
@@ -908,8 +912,15 @@ function main() {
 ${post.bodyHtml}
         </div>
         <div class="article-footer-bar">
-          <a class="button button-outline button-sm" href="/blog/">Back to All Articles</a>
           <div class="button-row">
+            <a class="button button-outline button-sm" href="/blog/">Back to All Articles</a>
+            <a class="button button-subtle button-sm" href="${escapeHtml(editUrl)}" target="_blank" rel="noopener noreferrer">
+              <img src="/assets/img/icons/github.svg" alt="" width="15" height="15" loading="lazy">
+              <span>Suggest an Edit</span>
+            </a>
+          </div>
+          <div class="button-row">
+            <a class="text-link" href="${escapeHtml(reportUrl)}" target="_blank" rel="noopener noreferrer">Report a Correction</a>
             ${mediumNote}
             <a class="text-link" href="/blog/feed.xml">Atom Feed</a>
           </div>
@@ -1007,7 +1018,7 @@ ${post.bodyHtml}
         <span class="badge badge-gold">${posts.length} Published Articles</span>
         <a class="badge" href="/blog/topics/">Browse ${topicList.length} Topics</a>
         <a class="badge" href="/blog/feed.xml">Atom Feed</a>
-        <a class="text-link" href="https://github.com/PirateNetwork" target="_blank" rel="noopener noreferrer">Propose an Update on GitHub</a>
+        <a class="text-link" href="https://github.com/${BLOG_REPO}/tree/main/content/blog" target="_blank" rel="noopener noreferrer">Propose an Update on GitHub</a>
       </div>
     </div>
   </section>
