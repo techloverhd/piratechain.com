@@ -181,24 +181,20 @@
           <img src="/assets/img/blog/pirate-chain-monthly-update-may-2026/pirate-chain-monthly-update-may-2026-cover.webp" alt="Pirate Chain monthly update | May 2026" width="1280" height="720" fetchpriority="high" decoding="async">
         </figure>
         <details class="article-toc">
-          <summary>In This Article (15 sections)</summary>
+          <summary>In This Article (11 sections)</summary>
           <nav aria-label="Table of contents">
             <ol>
               <li><a href="#section-1-monthly-update-meeting">Monthly update meeting</a></li>
               <li><a href="#section-2-unified-wallet-progress">Unified Wallet Progress</a></li>
-              <li><a href="#section-3-key-wallet-updates-this-month">Key wallet updates this month</a></li>
-              <li><a href="#section-4-call-for-wallet-testers">Call for Wallet Testers</a></li>
-              <li><a href="#section-5-privacy-by-default-why-the-wallet-matters">Privacy by Default: Why the Wallet Matters</a></li>
-              <li><a href="#section-6-single-payment-disclosure">Single Payment Disclosure</a></li>
-              <li><a href="#section-7-orchard-testnet-continues">Orchard Testnet Continues</a></li>
-              <li><a href="#section-8-sal-the-agorist-sponsorship-completed">Sal the Agorist Sponsorship Completed</a></li>
-              <li><a href="#section-9-anonbazaar-fundraising-still-ongoing">AnonBazaar Fundraising Still Ongoing</a></li>
-              <li><a href="#section-10-community-logo">Community Logo</a></li>
-              <li><a href="#section-11-enemies-of-the-state-event">Enemies of the State Event</a></li>
-              <li><a href="#section-12-defcon-null404-party">DEFCON: Null404 Party</a></li>
-              <li><a href="#section-13-quarterly-report">Quarterly Report</a></li>
-              <li><a href="#section-14-interesting-posts">Interesting Posts</a></li>
-              <li><a href="#section-15-in-closing">In closing</a></li>
+              <li><a href="#section-3-orchard-testnet-continues">Orchard Testnet Continues</a></li>
+              <li><a href="#section-4-sal-the-agorist-sponsorship-completed">Sal the Agorist Sponsorship Completed</a></li>
+              <li><a href="#section-5-anonbazaar-fundraising-still-ongoing">AnonBazaar Fundraising Still Ongoing</a></li>
+              <li><a href="#section-6-community-logo">Community Logo</a></li>
+              <li><a href="#section-7-enemies-of-the-state-event">Enemies of the State Event</a></li>
+              <li><a href="#section-8-defcon-null404-party">DEFCON: Null404 Party</a></li>
+              <li><a href="#section-9-quarterly-report">Quarterly Report</a></li>
+              <li><a href="#section-10-interesting-posts">Interesting Posts</a></li>
+              <li><a href="#section-11-in-closing">In closing</a></li>
             </ol>
           </nav>
         </details>
@@ -207,7 +203,7 @@
 <p><a href="https://x.com/i/status/2061154019113132426" rel="noopener noreferrer" target="_blank">View post on X</a></p>
 <h2 id="section-2-unified-wallet-progress">Unified Wallet Progress</h2>
 <p>A lot of work this month focused on making the Unified Wallet more reliable, smoother to use, and easier to test across more devices. One of the biggest backend improvements is a new adaptive sync system, which allows the wallet to choose better sync profiles depending on the device. Lower-powered phones will not be pushed too hard, while stronger devices can sync more aggressively.</p>
-<h3 id="section-3-key-wallet-updates-this-month">Key wallet updates this month</h3>
+<h3>Key wallet updates this month</h3>
 <ul>
 <li>New adaptive sync profiles for different device strengths</li>
 <li>Better sync recovery on slow or unstable networks</li>
@@ -223,23 +219,23 @@
 <li>GitHub release assets cleaned up so users see fewer confusing files</li>
 <li>CI build and dependency updates completed</li>
 </ul>
-<h3 id="section-4-call-for-wallet-testers">Call for Wallet Testers</h3>
+<h3>Call for Wallet Testers</h3>
 <p>The Unified Wallet is now far enough along that community testing is extremely important. If you use iOS, Android, GrapheneOS, Windows, macOS, or Linux, this is a chance to help improve one of Pirate Chain’s biggest releases.</p>
 <p>Testing does not require large amounts of ARRR. Even one ARRR is enough to test many transactions. What matters most is feedback: whether syncing feels smooth, whether the UI is easy to understand, whether anything breaks, and whether any part of the wallet feels confusing to a new user.</p>
 <p>The wallet is still in testing, so use small amounts only. For iOS TestFlight access, message <a href="https://discordapp.com/users/272002675401424897" rel="noopener noreferrer" target="_blank">Oswald</a> privately. For other versions, check the <a href="https://github.com/PirateNetwork" rel="noopener noreferrer" target="_blank">Pirate Network GitHub</a> and the <a href="https://discord.com/channels/512188534111862784/1468241148161294518" rel="noopener noreferrer" target="_blank">Unified Wallet testing </a>channel on Discord.</p>
-<h3 id="section-5-privacy-by-default-why-the-wallet-matters">Privacy by Default: Why the Wallet Matters</h3>
+<h3>Privacy by Default: Why the Wallet Matters</h3>
 <p>One of the most important features of the Unified Wallet is that Tor is enabled by default. This means users get network privacy without needing to configure extra tools manually. Pirate Chain’s goal has always been to make financial privacy simple enough for anyone to use, not something that requires advanced technical knowledge.</p>
 <p>This is especially important because private payments are only one part of digital privacy. Users are also encouraged to learn and use other privacy tools, such as Tor, VPNs, GrapheneOS, VeraCrypt, self-hosting solutions, and privacy-respecting storage. The broader message is simple: privacy tools only survive if people use them.</p>
-<h3 id="section-6-single-payment-disclosure">Single Payment Disclosure</h3>
+<h3>Single Payment Disclosure</h3>
 <p>Another major feature highlighted this month is single payment disclosure. Pirate Chain has long supported view keys, which allow a user to reveal wallet activity without giving spending access. However, full view keys can reveal much more information than needed.</p>
 <p><a href="https://github.com/PirateNetwork/pirate/blob/dev/doc/payment-disclosure.md" rel="noopener noreferrer" target="_blank">Single payment disclosure</a> solves that by allowing a user to prove one specific transaction without revealing the entire wallet. This is useful for payment disputes, exchange confirmations, merchant issues, and business verification. As far as the team is aware, Pirate Chain may be the first privacy coin to implement this style of single transaction disclosure using an outgoing cipher key.</p>
-<h2 id="section-7-orchard-testnet-continues">Orchard Testnet Continues</h2>
+<h2 id="section-3-orchard-testnet-continues">Orchard Testnet Continues</h2>
 <p>Orchard remains in public testnet and still needs more testers. Users can download the Orchard testnet release from the <a href="https://github.com/PirateNetwork/pirate/releases/" rel="noopener noreferrer" target="_blank">PirateNetwork / Pirate GitHub </a>under 6.0.0, then join the <a href="https://discord.com/channels/512188534111862784/1469647729822269440" rel="noopener noreferrer" target="_blank">Orchard testing channel </a>on Discord to request testnet coins.</p>
 <p>Note that these are not real ARRR and cannot be deposited on exchanges. They are only for testing. Users can also mine testnet coins with CPU if they prefer. The more devices, users, and edge cases tested now, the stronger the final release will be.</p>
-<h2 id="section-8-sal-the-agorist-sponsorship-completed">Sal the Agorist Sponsorship Completed</h2>
+<h2 id="section-4-sal-the-agorist-sponsorship-completed">Sal the Agorist Sponsorship Completed</h2>
 <p>The <a href="https://x.com/SallyMayweather" rel="noopener noreferrer" target="_blank">Sal the Agorist</a> sponsorship fundraiser has officially closed, and the funds have been sent. Pirate Chain is now an official sponsor of The Subversive Spectrum.</p>
 <p>Sal has supported Pirate Chain for a long time, has hosted Pirate Chain discussions before, and already shares many of the same values around privacy, decentralization, agorism, and building alternatives outside the traditional system. The sponsorship will include Pirate Chain branding behind him during podcast recordings, and DaJohns is expected to appear regularly to discuss Pirate Chain, privacy, and cryptocurrency.</p>
-<h2 id="section-9-anonbazaar-fundraising-still-ongoing">AnonBazaar Fundraising Still Ongoing</h2>
+<h2 id="section-5-anonbazaar-fundraising-still-ongoing">AnonBazaar Fundraising Still Ongoing</h2>
 <p>The <a href="https://anonbazaar.com/" rel="noopener noreferrer" target="_blank">AnonBazaar </a>fundraiser remains active. AnonBazaar is a privacy-coin marketplace built by the same people behind XMR Bazaar, but with the goal of supporting multiple privacy coins rather than only Monero.</p>
 <p>Getting Pirate Chain listed there would give users a place to buy and sell goods directly with ARRR. It would also allow sellers to reach multiple privacy communities in one place instead of managing separate listings across different platforms.</p>
 <p>Donations are still needed. Even small contributions help signal demand and show the team that the community wants this integration. The fundraiser can be found on the <a href="https://piratechain.com/crowdfunding/" rel="noopener noreferrer" target="_blank">Pirate Chain Community Crowdfunding</a> page.</p>
@@ -252,23 +248,23 @@
 <p><strong>ARRR on AnonBazaar multisig Litecoin (LTC) donation address</strong></p>
 <p>ltc1qrmtwjshqu2s53z63eetcgpn27c0umxvxh5t4lw7qvm77xzxu4n8sdjnn35</p>
 <p><a href="https://x.com/i/status/2037590067385192733" rel="noopener noreferrer" target="_blank">View post on X</a></p>
-<h2 id="section-10-community-logo">Community Logo</h2>
+<h2 id="section-6-community-logo">Community Logo</h2>
 <p>Pirate Chain now has a new community logo for memes, graphics, creative posts, and community-made content and is intended to help distinguish community-made material while keeping it visually connected to Pirate Chain.</p>
 <p>The logos are available in the Pirate Chain Discord in the <a href="https://discord.com/channels/512188534111862784/1430806571721556069" rel="noopener noreferrer" target="_blank">Creative channel</a>.</p>
 <img src="https://media.piratechain.com/blog/pirate-chain-monthly-update-may-2026/pirate-chain-community.webp" alt="Pirate Chain Community" width="300" height="300" loading="lazy" decoding="async">
-<h2 id="section-11-enemies-of-the-state-event">Enemies of the State Event</h2>
+<h2 id="section-7-enemies-of-the-state-event">Enemies of the State Event</h2>
 <p>Pirate Chain was a sponsor of the <a href="https://www.enemiesofthestate.net/" rel="noopener noreferrer" target="_blank">Enemies of the State</a> Renegades at the Rapids event on 23 May 2026. The event was emceed by Mark Edge and speakers at the event included Aaron Day, Ammon Bundy, and Lyn Ulbricht. Video speakers included Tor Ekeland and Michael Hassard of Tor Ekeland Law, Chris Horlacher, and Ray Youssef. The Aaron Day Show streamed the <a href="https://www.youtube.com/watch?v=h450fh7qvks" rel="noopener noreferrer" target="_blank">Enemies of the State LIVE on YouTube</a>.</p>
-<h2 id="section-12-defcon-null404-party">DEFCON: Null404 Party</h2>
+<h2 id="section-8-defcon-null404-party">DEFCON: Null404 Party</h2>
 <p>Pirate Chain will once again sponsor the <a href="https://www.null404.org/" rel="noopener noreferrer" target="_blank">Null404 cybersecurity</a> afterparty at <a href="https://defcon.org/" rel="noopener noreferrer" target="_blank">DEFCON</a> in Las Vegas this August. Null404 has grown into one of the most popular DEFCON afterparties, and Pirate Chain has supported it since its early days.</p>
 <p>This is a strong outreach opportunity because DEFCON brings together cybersecurity professionals, hackers, developers, researchers, and privacy-minded technologists. The plan is to introduce attendees to Pirate Chain, encourage wallet downloads, run Pirate-themed activities, and give out small amounts of ARRR to help onboard new users.</p>
-<h2 id="section-13-quarterly-report">Quarterly Report</h2>
+<h2 id="section-9-quarterly-report">Quarterly Report</h2>
 <p>Pirate Chain has published a new <a href="/blog/pirate-chain-quarterly-report-q1-2026/" rel="noopener noreferrer">quarterly report</a>. These reports are more formal than the monthly updates and are useful for sharing with businesses, media contacts, exchanges, and people who may only be loosely familiar with Pirate Chain.</p>
 <p>Monthly updates, such as this post, are mainly for the active community, while the quarterly reports are designed to present Pirate Chain’s progress in a more polished and professional format.</p>
-<h2 id="section-14-interesting-posts">Interesting Posts</h2>
+<h2 id="section-10-interesting-posts">Interesting Posts</h2>
 <p><a href="https://x.com/i/status/2057720829178520008" rel="noopener noreferrer" target="_blank">View post on X</a></p>
 <blockquote><a href="https://crypto-lowcap.com/privacy-coins-a-decade-of-cryptographic-resistance-2012-2026/" rel="noopener noreferrer" target="_blank">Privacy Coins: A Decade of Cryptographic Resistance (2012–2026)</a></blockquote>
 <p><a href="https://crypto-lowcap.com/privacy-coins-a-decade-of-cryptographic-resistance-2012-2026/" rel="noopener noreferrer" target="_blank">“Privacy Coins: A Decade of Cryptographic Resistance (2012–2026)” — Crypto Lowcap</a></p>
-<h2 id="section-15-in-closing">In closing</h2>
+<h2 id="section-11-in-closing">In closing</h2>
 <p>This year continues to be a major one for Pirate Chain, with core upgrades, better usability, stronger wallet infrastructure, and more community outreach all moving forward at the same time. The <a href="https://discord.com/events/512188534111862784/1393056928510378135/1513618617139200000" rel="noopener noreferrer" target="_blank">next Pirate Chain monthly update</a> will take place on the 8th of June at 3 PM Eastern Time.</p>
 <p><a href="https://discord.com/events/512188534111862784/1451049785649008874" rel="noopener noreferrer" target="_blank">Pirate Chain community calls</a> continue on Sundays at 1 PM Eastern Time on Discord. These calls are open to everyone and remain one of the best places to ask questions, share ideas, and get involved directly with the Pirate Chain community.</p>
 <p>Remember: your privacy is your freedom.</p>

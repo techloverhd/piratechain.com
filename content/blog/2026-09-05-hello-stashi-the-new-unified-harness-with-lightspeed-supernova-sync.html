@@ -77,352 +77,109 @@
 <p>That is a small slice of the Stashi harness. Browse the full feature list in the technical specification below.</p>
 <h2>Stashi Harness Feature Bank</h2>
 <p>85 features across 6 feature banks</p>
-<h2>01 Private payments and everyday use...</h2>
-<h3>New 24-word wallets</h3>
-<ul>
-<li><strong>1</strong>New wallets use a 24-word recovery phrase with a guided backup and confirmation flow.</li>
-</ul>
-<h3>Legacy seed recovery</h3>
-<ul>
-<li><strong>2</strong>Existing 12-word, 18-word, and 24-word recovery phrases can be restored for compatibility with older wallets.</li>
-</ul>
-<h3>Sapling and Ironwood payments</h3>
-<ul>
-<li><strong>3</strong>Users can receive, scan, manage, and spend from either shielded pool.</li>
-</ul>
-<h3>Multi-recipient sends</h3>
-<ul>
-<li><strong>4</strong>A single transaction can include as many as 50 recipients, each with its own amount and memo.</li>
-</ul>
-<h3>Private memos</h3>
-<ul>
-<li><strong>5</strong>Each recipient can receive a private text memo of up to 512 bytes.</li>
-</ul>
-<h3>Clear transaction review</h3>
-<ul>
-<li><strong>6</strong>Before signing, the wallet shows recipients, amounts, fees, spend source, and any change coming back.</li>
-</ul>
-<h3>Automatic spend selection</h3>
-<ul>
-<li><strong>7</strong>Auto mode can choose spendable notes across all eligible wallet keys.</li>
-</ul>
-<h3>Manual spend control</h3>
-<ul>
-<li><strong>8</strong>Users can select a specific key group or address when they want tighter control over which funds are used.</li>
-</ul>
-<h3>Fee controls</h3>
-<ul>
-<li><strong>9</strong>Low, standard, high, and custom fee choices are available, with warnings for fees that look unsafe or unusual.</li>
-</ul>
-<h3>Quick amount controls</h3>
-<ul>
-<li><strong>10</strong>Half-balance and maximum-balance shortcuts make common sends quicker to prepare.</li>
-</ul>
-<h3>QR scanning</h3>
-<ul>
-<li><strong>11</strong>Payment details can be scanned with the camera or read from a saved image.</li>
-</ul>
-<h3>Shareable payment requests</h3>
-<ul>
-<li><strong>12</strong>Receive QR codes can include an address, requested amount, and private memo.</li>
-</ul>
-<h3>Detailed activity</h3>
-<ul>
-<li><strong>13</strong>The activity view and transaction details show status, confirmations, amounts, fees, memos, recipients, and transaction IDs when available.</li>
-</ul>
-<h3>Balance privacy</h3>
-<ul>
-<li><strong>14</strong>The displayed balance can be hidden with one tap.</li>
-</ul>
-<h3>Fiat and BTC values</h3>
-<ul>
-<li><strong>15</strong>ARRR value can be shown in Bitcoin or any of 20 supported fiat currencies, and the user can switch which value is shown first.</li>
-</ul>
-<h2>02 Keys, addresses, and recovery</h2>
-<h3>Multiple wallets</h3>
-<ul>
-<li><strong>16</strong>Users can create, restore, rename, remove, and switch between separate wallets inside the same app.</li>
-</ul>
-<h3>Additional seed accounts</h3>
-<ul>
-<li><strong>17</strong>The Keys and Addresses screen can add the next ZIP-32 account or the next five accounts from the active recovery phrase, then scan them for history.</li>
-</ul>
-<h3>Sapling and Ironwood account keys</h3>
-<ul>
-<li><strong>18</strong>Every seed account carries its own keys for both supported shielded pools.</li>
-</ul>
-<h3>Spending-key import</h3>
-<ul>
-<li><strong>19</strong>Sapling and Ironwood spending keys can be added to an existing wallet and scanned from a chosen birthday height.</li>
-</ul>
-<h3>Viewing-key import</h3>
-<ul>
-<li><strong>20</strong>Sapling and Ironwood viewing keys can be added for wallets that need visibility without spending access.</li>
-</ul>
-<h3>Watch-only wallets</h3>
-<ul>
-<li><strong>21</strong>A separate watch-only wallet can monitor incoming activity while keeping spending keys on another device.</li>
-</ul>
-<h3>Per-key controls</h3>
-<ul>
-<li><strong>22</strong>Each key group has its own addresses, balances, export options, consolidation tools, and sweep tools where its capabilities allow them.</li>
-</ul>
-<h3>Manual address generation</h3>
-<ul>
-<li><strong>23</strong>Users can create a fresh Sapling or Ironwood address for a selected key group.</li>
-</ul>
-<h3>Automatic address rotation</h3>
-<ul>
-<li><strong>24</strong>After an address receives funds, Stashi prepares a new receive address while continuing to watch the old one.</li>
-</ul>
-<h3>Address history</h3>
-<ul>
-<li><strong>25</strong>Receive addresses can be sorted, labeled, color-tagged, pinned, shared, or archived. Archived addresses remain monitored.</li>
-</ul>
-<h3>Address book</h3>
-<ul>
-<li><strong>26</strong>Saved recipients support labels, notes, favorites, color tags, search, recent-use tracking, QR import, and one-tap send setup.</li>
-</ul>
-<h3>Automatic note consolidation</h3>
-<ul>
-<li><strong>27</strong>The wallet can combine eligible unlabeled notes during ordinary sends to reduce future note fragmentation.</li>
-</ul>
-<h3>Manual consolidation</h3>
-<ul>
-<li><strong>28</strong>A user can preview and consolidate funds for a specific key and shielded pool.</li>
-</ul>
-<h3>Key sweeping</h3>
-<ul>
-<li><strong>29</strong>A key's spendable balance can be swept to a chosen wallet address or another destination after review.</li>
-</ul>
-<h3>Birthday height controls</h3>
-<ul>
-<li><strong>30</strong>The wallet can estimate, save, or change the starting block used for recovery.</li>
-</ul>
-<h3>Guided rescans</h3>
-<ul>
-<li><strong>31</strong>Users can rebuild wallet state from the birthday height or another selected height when recovery is needed.</li>
-</ul>
-<h3>Eight recovery-phrase languages</h3>
-<ul>
-<li><strong>32</strong>English, simplified and traditional Chinese, French, Italian, Japanese, Korean, and Spanish word lists are supported.</li>
-</ul>
-<h2>03 Network privacy and connection control</h2>
-<h3>Built-in Tor</h3>
-<ul>
-<li><strong>33</strong>Tor is the default transport and runs inside the wallet, so a separate Tor client is not required.</li>
-</ul>
-<h3>Tor exit rotation</h3>
-<ul>
-<li><strong>34</strong>A user can request a new Tor route from the Network Privacy screen.</li>
-</ul>
-<h3>Built-in I2P</h3>
-<ul>
-<li><strong>35</strong>Stashi can start an embedded I2P router with a fresh temporary identity for each app session.</li>
-</ul>
-<h3>Custom SOCKS5 proxy</h3>
-<ul>
-<li><strong>36</strong>Users can route wallet traffic through their own compatible proxy.</li>
-</ul>
-<h3>Direct mode</h3>
-<ul>
-<li><strong>37</strong>A direct connection is available for users who choose speed or simplicity over IP privacy, with a clear warning about the tradeoff.</li>
-</ul>
-<h3>Automatic server selection</h3>
-<ul>
-<li><strong>38</strong>Auto mode probes curated light servers and chooses healthy endpoints without making the user manage a server list.</li>
-</ul>
-<h3>Validated multi-server sync</h3>
-<ul>
-<li><strong>39</strong>Historical ranges can be downloaded from more than one agreeing server, then reordered and checked as one continuous chain.</li>
-</ul>
-<h3>Route-aware endpoint choices</h3>
-<ul>
-<li><strong>40</strong>Onion services stay first when Tor is selected, while approved TLS clearnet servers can still be reached through Tor when needed.</li>
-</ul>
-<h3>Manual node selection</h3>
-<ul>
-<li><strong>41</strong>Users can choose a preset server or enter their own lightwalletd endpoint.</li>
-</ul>
-<h3>TLS certificate pinning</h3>
-<ul>
-<li><strong>42</strong>Advanced users can pin a server certificate identity and test the live connection before trusting it.</li>
-</ul>
-<h3>Outbound API controls</h3>
-<ul>
-<li><strong>43</strong>Price feeds, GitHub verification checks, and desktop update checks can be turned off without disabling light-server sync.</li>
-</ul>
-<h3>Connection diagnostics</h3>
-<ul>
-<li><strong>44</strong>The app shows the active route, endpoint health, tunnel state, and connection errors in plain language.</li>
-</ul>
-<h3>Local shielded scanning</h3>
-<ul>
-<li><strong>45</strong>Viewing keys stay on the device while compact chain data is trial-decrypted locally.</li>
-</ul>
-<h2>04 Fast sync with careful recovery</h2>
-<h3>Supernova sync engine</h3>
-<ul>
-<li><strong>46</strong>A Rust sync pipeline overlaps downloading, local trial decryption, commitment-tree work, and storage without allowing competing database writers.</li>
-</ul>
-<h3>Very fast cached rescans</h3>
-<ul>
-<li><strong>47</strong>A representative development run processed roughly 583,000 cached blocks in the low-20-second range. Device, storage, block density, and cache state still matter.</li>
-</ul>
-<h3>Adaptive device profiles</h3>
-<ul>
-<li><strong>48</strong>Batch size, worker use, and memory targets adjust to the device instead of treating a phone like a desktop computer.</li>
-</ul>
-<h3>Memory-bounded processing</h3>
-<ul>
-<li><strong>49</strong>Queues are limited by the actual bytes received, which helps prevent a busy shielded range from consuming unbounded memory.</li>
-</ul>
-<h3>Continuous streaming</h3>
-<ul>
-<li><strong>50</strong>The downloader keeps a validated stream moving and can preserve a good prefix if a server fails partway through a range.</li>
-</ul>
-<h3>Checksummed compact-block cache</h3>
-<ul>
-<li><strong>51</strong>Cached protobuf records carry an integrity checksum and are structurally checked before reuse.</li>
-</ul>
-<h3>Automatic cache repair</h3>
-<ul>
-<li><strong>52</strong>Damaged or malformed cached ranges are discarded and downloaded again instead of being treated as wallet history.</li>
-</ul>
-<h3>Interruption-safe sync</h3>
-<ul>
-<li><strong>53</strong>Closing the wallet, cancelling a scan, switching wallets, or restarting after a crash does not leave a hidden writer behind.</li>
-</ul>
-<h3>Reorg recovery</h3>
-<ul>
-<li><strong>54</strong>Sapling and Ironwood rewind together to a shared valid checkpoint and replay from there when the chain reorganizes.</li>
-</ul>
-<h3>Crash-safe state updates</h3>
-<ul>
-<li><strong>55</strong>Notes, transactions, commitment trees, checkpoints, and sync cursors become visible as one ordered database transition.</li>
-</ul>
-<h3>Mobile background sync</h3>
-<ul>
-<li><strong>56</strong>Android WorkManager and iOS background tasks can run short maintenance syncs and deeper scheduled syncs when the operating system permits them.</li>
-</ul>
-<h3>Fair multi-wallet maintenance</h3>
-<ul>
-<li><strong>57</strong>Background work can rotate among eligible wallets instead of keeping only one wallet current.</li>
-</ul>
-<h3>Honest progress reporting</h3>
-<ul>
-<li><strong>58</strong>The app distinguishes preparation, fetching, scanning, storage, repair, and final verification, then reports speed from completed work.</li>
-</ul>
-<h2>05 Local security and release trust</h2>
-<h3>Passphrase-protected wallet</h3>
-<ul>
-<li><strong>59</strong>Local wallet data is protected by the app passphrase, which is required to unlock the wallet.</li>
-</ul>
-<h3>Biometric unlock</h3>
-<ul>
-<li><strong>60</strong>Supported devices can use system biometrics for quicker access, with the passphrase kept as a fallback.</li>
-</ul>
-<h3>Sensitive-action approval</h3>
-<ul>
-<li><strong>61</strong>Sending funds, changing security settings, and revealing recovery material require fresh authorization.</li>
-</ul>
-<h3>Duress passphrase</h3>
-<ul>
-<li><strong>62</strong>A separate passphrase can open a believable decoy wallet instead of the real wallet.</li>
-</ul>
-<h3>Protected recovery screens</h3>
-<ul>
-<li><strong>63</strong>Seed and key screens request screenshot and screen-recording protection on supported platforms.</li>
-</ul>
-<h3>Timed clipboard clearing</h3>
-<ul>
-<li><strong>64</strong>Sensitive copied values are cleared after a short timer, and Stashi avoids erasing unrelated clipboard content copied afterward.</li>
-</ul>
-<h3>Guarded seed export</h3>
-<ul>
-<li><strong>65</strong>Revealing a recovery phrase uses warnings, authentication, and a deliberate confirmation flow.</li>
-</ul>
-<h3>Native secure storage</h3>
-<ul>
-<li><strong>66</strong>The app uses the operating system's protected key store for supported secrets and security preferences.</li>
-</ul>
-<h3>In-app PGP verification</h3>
-<ul>
-<li><strong>67</strong>Verify Build checks the exact release tag, the official wallet release key identity, the signed checksum manifest, and the local artifact hash.</li>
-</ul>
-<h3>Signed release downloads</h3>
-<ul>
-<li><strong>68</strong>Release bundles include SHA-256 manifests, detached PGP signatures, and the public verification key.</li>
-</ul>
-<h3>Verified desktop updates</h3>
-<ul>
-<li><strong>69</strong>Downloaded updates must match published checksums. Windows and macOS add platform signature checks before replacement or launch.</li>
-</ul>
-<h3>Inspectable release records</h3>
-<ul>
-<li><strong>70</strong>The release process can publish software bills of materials, provenance files, and reproducible unsigned builds for comparison.</li>
-</ul>
-<h3>Redacted support logs</h3>
-<ul>
-<li><strong>71</strong>Debug logging can be enabled for troubleshooting, and exported logs redact recognized secrets before sharing.</li>
-</ul>
-<h3>Single desktop instance</h3>
-<ul>
-<li><strong>72</strong>Desktop builds prevent two copies of the wallet from opening the same local state at once.</li>
-</ul>
-<h2>06 Design, access, and platform reach</h2>
-<h3>Five major platforms</h3>
-<ul>
-<li><strong>73</strong>The project produces release builds for Windows, Linux, macOS, Android, and iOS.</li>
-</ul>
-<h3>Flexible Linux packages</h3>
-<ul>
-<li><strong>74</strong>Linux users can choose AppImage, Flatpak, or Debian package formats.</li>
-</ul>
-<h3>Responsive layouts</h3>
-<ul>
-<li><strong>75</strong>Phone, tablet, compact landscape, and desktop layouts are tested separately so controls remain reachable at different sizes.</li>
-</ul>
-<h3>Desktop-first navigation where it helps</h3>
-<ul>
-<li><strong>76</strong>Desktop builds use a persistent side rail, wide content panes, a live status bar, and window-aware layouts.</li>
-</ul>
-<h3>Mobile-first controls where they help</h3>
-<ul>
-<li><strong>77</strong>Phones use bottom navigation, adaptive sheets, camera scanning, safe-area handling, and touch-sized actions.</li>
-</ul>
-<h3>Sixteen interface languages</h3>
-<ul>
-<li><strong>78</strong>English, Arabic, simplified Chinese, Dutch, French, German, Hindi, Indonesian, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Turkish, and Urdu are included.</li>
-</ul>
-<h3>Right-to-left layouts</h3>
-<ul>
-<li><strong>79</strong>Arabic and Urdu switch the interface to the correct reading direction.</li>
-</ul>
-<h3>Accessible interaction</h3>
-<ul>
-<li><strong>80</strong>Important controls include screen-reader labels, keyboard and focus behavior, large-text layouts, high-contrast tokens, and reduced-animation handling.</li>
-</ul>
-<h3>Light, dark, and system themes</h3>
-<ul>
-<li><strong>81</strong>Users can choose a theme or let Stashi follow the operating system.</li>
-</ul>
-<h3>Twenty-one display currencies</h3>
-<ul>
-<li><strong>82</strong>Balances can be paired with Bitcoin plus 20 fiat currencies, including major global and regional options.</li>
-</ul>
-<h3>Open source</h3>
-<ul>
-<li><strong>83</strong>The wallet is published under the MIT License, and its build, packaging, and verification scripts are available for inspection.</li>
-</ul>
-<h3>Shared Rust wallet core</h3>
-<ul>
-<li><strong>84</strong>The Flutter app, command-line tools, native SDKs, React Native package, and Qortal integrations share the same wallet service instead of reimplementing core behavior.</li>
-</ul>
-<h3>Developer-friendly integration</h3>
-<ul>
-<li><strong>85</strong>The repository includes Android, iOS, React Native, native FFI, CLI, and Qortal deliverables for other products that need Pirate Chain support.</li>
-</ul>
+<h3>01 Private payments and everyday use</h3>
+<ol>
+<li><strong>New 24-word wallets:</strong> New wallets use a 24-word recovery phrase with a guided backup and confirmation flow.</li>
+<li><strong>Legacy seed recovery:</strong> Existing 12-word, 18-word, and 24-word recovery phrases can be restored for compatibility with older wallets.</li>
+<li><strong>Sapling and Ironwood payments:</strong> Users can receive, scan, manage, and spend from either shielded pool.</li>
+<li><strong>Multi-recipient sends:</strong> A single transaction can include as many as 50 recipients, each with its own amount and memo.</li>
+<li><strong>Private memos:</strong> Each recipient can receive a private text memo of up to 512 bytes.</li>
+<li><strong>Clear transaction review:</strong> Before signing, the wallet shows recipients, amounts, fees, spend source, and any change coming back.</li>
+<li><strong>Automatic spend selection:</strong> Auto mode can choose spendable notes across all eligible wallet keys.</li>
+<li><strong>Manual spend control:</strong> Users can select a specific key group or address when they want tighter control over which funds are used.</li>
+<li><strong>Fee controls:</strong> Low, standard, high, and custom fee choices are available, with warnings for fees that look unsafe or unusual.</li>
+<li><strong>Quick amount controls:</strong> Half-balance and maximum-balance shortcuts make common sends quicker to prepare.</li>
+<li><strong>QR scanning:</strong> Payment details can be scanned with the camera or read from a saved image.</li>
+<li><strong>Shareable payment requests:</strong> Receive QR codes can include an address, requested amount, and private memo.</li>
+<li><strong>Detailed activity:</strong> The activity view and transaction details show status, confirmations, amounts, fees, memos, recipients, and transaction IDs when available.</li>
+<li><strong>Balance privacy:</strong> The displayed balance can be hidden with one tap.</li>
+<li><strong>Fiat and BTC values:</strong> ARRR value can be shown in Bitcoin or any of 20 supported fiat currencies, and the user can switch which value is shown first.</li>
+</ol>
+<h3>02 Keys, addresses, and recovery</h3>
+<ol start="16">
+<li><strong>Multiple wallets:</strong> Users can create, restore, rename, remove, and switch between separate wallets inside the same app.</li>
+<li><strong>Additional seed accounts:</strong> The Keys and Addresses screen can add the next ZIP-32 account or the next five accounts from the active recovery phrase, then scan them for history.</li>
+<li><strong>Sapling and Ironwood account keys:</strong> Every seed account carries its own keys for both supported shielded pools.</li>
+<li><strong>Spending-key import:</strong> Sapling and Ironwood spending keys can be added to an existing wallet and scanned from a chosen birthday height.</li>
+<li><strong>Viewing-key import:</strong> Sapling and Ironwood viewing keys can be added for wallets that need visibility without spending access.</li>
+<li><strong>Watch-only wallets:</strong> A separate watch-only wallet can monitor incoming activity while keeping spending keys on another device.</li>
+<li><strong>Per-key controls:</strong> Each key group has its own addresses, balances, export options, consolidation tools, and sweep tools where its capabilities allow them.</li>
+<li><strong>Manual address generation:</strong> Users can create a fresh Sapling or Ironwood address for a selected key group.</li>
+<li><strong>Automatic address rotation:</strong> After an address receives funds, Stashi prepares a new receive address while continuing to watch the old one.</li>
+<li><strong>Address history:</strong> Receive addresses can be sorted, labeled, color-tagged, pinned, shared, or archived. Archived addresses remain monitored.</li>
+<li><strong>Address book:</strong> Saved recipients support labels, notes, favorites, color tags, search, recent-use tracking, QR import, and one-tap send setup.</li>
+<li><strong>Automatic note consolidation:</strong> The wallet can combine eligible unlabeled notes during ordinary sends to reduce future note fragmentation.</li>
+<li><strong>Manual consolidation:</strong> A user can preview and consolidate funds for a specific key and shielded pool.</li>
+<li><strong>Key sweeping:</strong> A key's spendable balance can be swept to a chosen wallet address or another destination after review.</li>
+<li><strong>Birthday height controls:</strong> The wallet can estimate, save, or change the starting block used for recovery.</li>
+<li><strong>Guided rescans:</strong> Users can rebuild wallet state from the birthday height or another selected height when recovery is needed.</li>
+<li><strong>Eight recovery-phrase languages:</strong> English, simplified and traditional Chinese, French, Italian, Japanese, Korean, and Spanish word lists are supported.</li>
+</ol>
+<h3>03 Network privacy and connection control</h3>
+<ol start="33">
+<li><strong>Built-in Tor:</strong> Tor is the default transport and runs inside the wallet, so a separate Tor client is not required.</li>
+<li><strong>Tor exit rotation:</strong> A user can request a new Tor route from the Network Privacy screen.</li>
+<li><strong>Built-in I2P:</strong> Stashi can start an embedded I2P router with a fresh temporary identity for each app session.</li>
+<li><strong>Custom SOCKS5 proxy:</strong> Users can route wallet traffic through their own compatible proxy.</li>
+<li><strong>Direct mode:</strong> A direct connection is available for users who choose speed or simplicity over IP privacy, with a clear warning about the tradeoff.</li>
+<li><strong>Automatic server selection:</strong> Auto mode probes curated light servers and chooses healthy endpoints without making the user manage a server list.</li>
+<li><strong>Validated multi-server sync:</strong> Historical ranges can be downloaded from more than one agreeing server, then reordered and checked as one continuous chain.</li>
+<li><strong>Route-aware endpoint choices:</strong> Onion services stay first when Tor is selected, while approved TLS clearnet servers can still be reached through Tor when needed.</li>
+<li><strong>Manual node selection:</strong> Users can choose a preset server or enter their own lightwalletd endpoint.</li>
+<li><strong>TLS certificate pinning:</strong> Advanced users can pin a server certificate identity and test the live connection before trusting it.</li>
+<li><strong>Outbound API controls:</strong> Price feeds, GitHub verification checks, and desktop update checks can be turned off without disabling light-server sync.</li>
+<li><strong>Connection diagnostics:</strong> The app shows the active route, endpoint health, tunnel state, and connection errors in plain language.</li>
+<li><strong>Local shielded scanning:</strong> Viewing keys stay on the device while compact chain data is trial-decrypted locally.</li>
+</ol>
+<h3>04 Fast sync with careful recovery</h3>
+<ol start="46">
+<li><strong>Supernova sync engine:</strong> A Rust sync pipeline overlaps downloading, local trial decryption, commitment-tree work, and storage without allowing competing database writers.</li>
+<li><strong>Very fast cached rescans:</strong> A representative development run processed roughly 583,000 cached blocks in the low-20-second range. Device, storage, block density, and cache state still matter.</li>
+<li><strong>Adaptive device profiles:</strong> Batch size, worker use, and memory targets adjust to the device instead of treating a phone like a desktop computer.</li>
+<li><strong>Memory-bounded processing:</strong> Queues are limited by the actual bytes received, which helps prevent a busy shielded range from consuming unbounded memory.</li>
+<li><strong>Continuous streaming:</strong> The downloader keeps a validated stream moving and can preserve a good prefix if a server fails partway through a range.</li>
+<li><strong>Checksummed compact-block cache:</strong> Cached protobuf records carry an integrity checksum and are structurally checked before reuse.</li>
+<li><strong>Automatic cache repair:</strong> Damaged or malformed cached ranges are discarded and downloaded again instead of being treated as wallet history.</li>
+<li><strong>Interruption-safe sync:</strong> Closing the wallet, cancelling a scan, switching wallets, or restarting after a crash does not leave a hidden writer behind.</li>
+<li><strong>Reorg recovery:</strong> Sapling and Ironwood rewind together to a shared valid checkpoint and replay from there when the chain reorganizes.</li>
+<li><strong>Crash-safe state updates:</strong> Notes, transactions, commitment trees, checkpoints, and sync cursors become visible as one ordered database transition.</li>
+<li><strong>Mobile background sync:</strong> Android WorkManager and iOS background tasks can run short maintenance syncs and deeper scheduled syncs when the operating system permits them.</li>
+<li><strong>Fair multi-wallet maintenance:</strong> Background work can rotate among eligible wallets instead of keeping only one wallet current.</li>
+<li><strong>Honest progress reporting:</strong> The app distinguishes preparation, fetching, scanning, storage, repair, and final verification, then reports speed from completed work.</li>
+</ol>
+<h3>05 Local security and release trust</h3>
+<ol start="59">
+<li><strong>Passphrase-protected wallet:</strong> Local wallet data is protected by the app passphrase, which is required to unlock the wallet.</li>
+<li><strong>Biometric unlock:</strong> Supported devices can use system biometrics for quicker access, with the passphrase kept as a fallback.</li>
+<li><strong>Sensitive-action approval:</strong> Sending funds, changing security settings, and revealing recovery material require fresh authorization.</li>
+<li><strong>Duress passphrase:</strong> A separate passphrase can open a believable decoy wallet instead of the real wallet.</li>
+<li><strong>Protected recovery screens:</strong> Seed and key screens request screenshot and screen-recording protection on supported platforms.</li>
+<li><strong>Timed clipboard clearing:</strong> Sensitive copied values are cleared after a short timer, and Stashi avoids erasing unrelated clipboard content copied afterward.</li>
+<li><strong>Guarded seed export:</strong> Revealing a recovery phrase uses warnings, authentication, and a deliberate confirmation flow.</li>
+<li><strong>Native secure storage:</strong> The app uses the operating system's protected key store for supported secrets and security preferences.</li>
+<li><strong>In-app PGP verification:</strong> Verify Build checks the exact release tag, the official wallet release key identity, the signed checksum manifest, and the local artifact hash.</li>
+<li><strong>Signed release downloads:</strong> Release bundles include SHA-256 manifests, detached PGP signatures, and the public verification key.</li>
+<li><strong>Verified desktop updates:</strong> Downloaded updates must match published checksums. Windows and macOS add platform signature checks before replacement or launch.</li>
+<li><strong>Inspectable release records:</strong> The release process can publish software bills of materials, provenance files, and reproducible unsigned builds for comparison.</li>
+<li><strong>Redacted support logs:</strong> Debug logging can be enabled for troubleshooting, and exported logs redact recognized secrets before sharing.</li>
+<li><strong>Single desktop instance:</strong> Desktop builds prevent two copies of the wallet from opening the same local state at once.</li>
+</ol>
+<h3>06 Design, access, and platform reach</h3>
+<ol start="73">
+<li><strong>Five major platforms:</strong> The project produces release builds for Windows, Linux, macOS, Android, and iOS.</li>
+<li><strong>Flexible Linux packages:</strong> Linux users can choose AppImage, Flatpak, or Debian package formats.</li>
+<li><strong>Responsive layouts:</strong> Phone, tablet, compact landscape, and desktop layouts are tested separately so controls remain reachable at different sizes.</li>
+<li><strong>Desktop-first navigation where it helps:</strong> Desktop builds use a persistent side rail, wide content panes, a live status bar, and window-aware layouts.</li>
+<li><strong>Mobile-first controls where they help:</strong> Phones use bottom navigation, adaptive sheets, camera scanning, safe-area handling, and touch-sized actions.</li>
+<li><strong>Sixteen interface languages:</strong> English, Arabic, simplified Chinese, Dutch, French, German, Hindi, Indonesian, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Turkish, and Urdu are included.</li>
+<li><strong>Right-to-left layouts:</strong> Arabic and Urdu switch the interface to the correct reading direction.</li>
+<li><strong>Accessible interaction:</strong> Important controls include screen-reader labels, keyboard and focus behavior, large-text layouts, high-contrast tokens, and reduced-animation handling.</li>
+<li><strong>Light, dark, and system themes:</strong> Users can choose a theme or let Stashi follow the operating system.</li>
+<li><strong>Twenty-one display currencies:</strong> Balances can be paired with Bitcoin plus 20 fiat currencies, including major global and regional options.</li>
+<li><strong>Open source:</strong> The wallet is published under the MIT License, and its build, packaging, and verification scripts are available for inspection.</li>
+<li><strong>Shared Rust wallet core:</strong> The Flutter app, command-line tools, native SDKs, React Native package, and Qortal integrations share the same wallet service instead of reimplementing core behavior.</li>
+<li><strong>Developer-friendly integration:</strong> The repository includes Android, iOS, React Native, native FFI, CLI, and Qortal deliverables for other products that need Pirate Chain support.</li>
+</ol>
 <h2>Complete Stashi User Guide</h2>
 <p>The Pirate Chain Foundation has created a comprehensive <a href="https://piratenetwork.github.io/Stashi-Wallet/" rel="noopener noreferrer">Stashi harness user guide</a> to help you get the most out of Stashi and learn how to use all of its new features. If you need any additional assistance, you can contact the core developers through the user support channels in the <a href="https://piratechain.com/discord" rel="noopener noreferrer">Pirate Chain Discord server</a>.</p>
 <figure><a href="https://piratenetwork.github.io/Stashi-Wallet/" rel="noopener noreferrer"><img src="media://blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/stashi-userguide.webp" alt="stashi userguide"></a></figure>

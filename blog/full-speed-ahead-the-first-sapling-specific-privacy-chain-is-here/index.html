@@ -182,21 +182,7 @@
         <figure class="article-cover">
           <img src="https://media.piratechain.com/blog/full-speed-ahead-the-first-sapling-specific-privacy-chain-is-here/full-speed-ahead-the-first-sapling-specific-cover.webp" alt="PIRATE_ship_on_sea_with_logo" width="1280" height="720" fetchpriority="high" decoding="async">
         </figure>
-        <details class="article-toc">
-          <summary>In This Article (8 sections)</summary>
-          <nav aria-label="Table of contents">
-            <ol>
-              <li><a href="#section-1-key-information-about-the-next-network-upgrade-at-a-glance">Key information about the next network upgrade at a glance</a></li>
-              <li><a href="#section-2-frequently-asked-questions"># Frequently asked questions</a></li>
-              <li><a href="#section-3-how-to-identify-or-differentiate-sprout-and-sapling-addresses">How to identify or differentiate Sprout and Sapling addresses?</a></li>
-              <li><a href="#section-4-are-my-coins-safe">Are my coins safe?</a></li>
-              <li><a href="#section-5-what-should-an-end-user-do">What should an end-user do?</a></li>
-              <li><a href="#section-6-how-to-migrate-funds-from-zc-to-zs-address-using-zmigrate-dapp">How to migrate funds from zc to zs address using ZMIGRATE dAPP?</a></li>
-              <li><a href="#section-7-what-happens-if-i-don-t-move-my-funds-to-sapling-address-before-dead">What happens if I don't move my funds to sapling address before deadline?</a></li>
-              <li><a href="#section-8-where-can-i-get-help-if-i-need-it">Where can I get help if I need it?</a></li>
-            </ol>
-          </nav>
-        </details>
+        
         <div class="article-prose">
 <p>Pirate (ARRR)is an independent block chain based on Zcash's zk-SNARK (zero knowledge proof) tech and created using Komodo Platform. Pirate is a forced Z transaction coin. No transparent transactions are possible apart from Komodo's Notary Nodes. Notary Nodes have hard-coded transparent addresses that are required in order to conduct delayed Proof of Work services.</p>
 <img src="https://media.piratechain.com/blog/full-speed-ahead-the-first-sapling-specific-privacy-chain-is-here/pirate-ship-on-sea-with-logo.webp" alt="PIRATE_ship_on_sea_with_logo" width="1024" height="576" loading="lazy" decoding="async">
@@ -206,7 +192,7 @@
 <p>There are more benefits with this upgrade. Komodo source code is being upgraded to increase block size from 2MB to 4MB. That doubles the capacity. Also, a single transaction size is being increased to 200KB, the current limit is 100KB. Currently you can send Pirate to roughly 50 addresses within a single transaction. After the sapling upgrade, this will double, giving the ability to send funds to 100 addresses.</p>
 <p>The sapling upgrades will also make it easier to implement zSPV (Z Simple Payment Validation). This will enable the implementation of mobile wallet apps and point of sale options.</p>
 <p>Users must migrate funds from their current sprout addresses to the new sapling addresses prior to the 15th of February 2019. On that date, all sprout addresses will be unusable and any funds in those addresses will no longer be usable.</p>
-<h3 id="section-1-key-information-about-the-next-network-upgrade-at-a-glance">Key information about the next network upgrade at a glance</h3>
+<h3>Key information about the next network upgrade at a glance</h3>
 <ul>
 <li>Sapling activation on the 15th December 2018</li>
 <li>Sprout address deactivation from the 15th of February 2019</li>
@@ -215,17 +201,17 @@
 <li>Z transactions in under a few seconds</li>
 <li>Low resource usage; even a Raspberry Pi will be able to handle Pirate Chain</li>
 </ul>
-<h2 id="section-2-frequently-asked-questions"># Frequently asked questions</h2>
-<h3 id="section-3-how-to-identify-or-differentiate-sprout-and-sapling-addresses">How to identify or differentiate Sprout and Sapling addresses?</h3>
+<h2># Frequently asked questions</h2>
+<h3>How to identify or differentiate Sprout and Sapling addresses?</h3>
 <p>Sprout addresses starts with <code>zc</code> and Sapling addresses starts with <code>zs</code>. Below are examples of valid sprout and sapling address:</p>
 <p><code>Sprout: zcaBDGXgR5WkfViXoGjyh57oxDoSGFEne633FjxqPVzm3yVNiwnpKXxcKEcAYyzCyQKivcSnPZgPrMR5rvxuFY16s4JrJc5</code></p>
 <p><code>Sapling: zs1fp7h7y348l6nm4qwwqq2ntu8vjtsgkmf7ghntsd72tef2wkzdh8ppyeegv9klaj4zzcpupfr0kd</code></p>
-<h3 id="section-4-are-my-coins-safe">Are my coins safe?</h3>
+<h3>Are my coins safe?</h3>
 <p>Your coins are safe as long as you keep a backup of your <strong>wallet.dat</strong> and/or <strong>private key</strong> of the address(es) that contains your funds, in a secure place. You will also need to move all of your coins to a new Sapling address by the 15th of February otherwise they will be unusable.</p>
-<h3 id="section-5-what-should-an-end-user-do">What should an end-user do?</h3>
+<h3>What should an end-user do?</h3>
 <p>All you have to do is, download the <a href="https://github.com/TheComputerGenie/PirateOcean/releases" rel="noopener noreferrer" target="_blank">PirateOceanQT wallet</a> and keep using it. For CLI users, compile your daemon locally and keep using it.</p>
 <p>If you are storing coins in your computer, after the Sapling activation, you must to create a new Sapling address and use <code>zmigrate</code> dAPP to migrate your funds from your Sprout addresses to a new Sapling address by 15 February 2019. Any coins left in Sprout addresses after that date will be burnt, and completely <strong>unusable.</strong></p>
-<h3 id="section-6-how-to-migrate-funds-from-zc-to-zs-address-using-zmigrate-dapp">How to migrate funds from zc to zs address using ZMIGRATE dAPP?</h3>
+<h3>How to migrate funds from zc to zs address using ZMIGRATE dAPP?</h3>
 <p><a href="https://github.com/PirateNetwork/docs/wiki" rel="noopener noreferrer" target="_blank"><strong>Full guides here</strong></a></p>
 <p>1. You need to create a Sapling z address which starts with <code>zs</code> prefix</p>
 <p>2. Download the <code>zmigrate</code> dAPP with required Komodo binaries <a href="https://github.com/PirateNetwork/komodo/releases/tag/beta-0.3.1" rel="noopener noreferrer" target="_blank">from here</a></p>
@@ -235,9 +221,9 @@
 <p>6. Follow the process until you have no funds left in sprout address</p>
 <p>7. Use <code>z_listunspent</code> call and search for and address that starts with <code>zc</code>. If none, that means the migrate has been successful for you. CLI command <code>./komodo-cli -ac_name=PIRATE z_listunspent</code></p>
 <p>N.B.: Make sure you create the <code>zs</code> address in the same computer you want to migrate from. Otherwise, it will not work.</p>
-<h3 id="section-7-what-happens-if-i-don-t-move-my-funds-to-sapling-address-before-dead">What happens if I don't move my funds to sapling address before deadline?</h3>
+<h3>What happens if I don't move my funds to sapling address before deadline?</h3>
 <p>You will lose your funds. There would be no way to recover them. There is 2 months to complete this. We recommend you to complete the coin migration at your earliest convenience and remind others to do so as well.</p>
-<h3 id="section-8-where-can-i-get-help-if-i-need-it">Where can I get help if I need it?</h3>
+<h3>Where can I get help if I need it?</h3>
 <p>Reach out to the #support channel of <a href="https://piratechain.com/discord/" rel="noopener noreferrer" target="_blank">Pirate Discord</a> to get support and help if you need any. The team would be happy to help.</p>
         </div>
         <div class="article-footer-bar">

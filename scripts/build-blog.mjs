@@ -198,19 +198,19 @@ function enhanceBodyHtml(rawBody, post, manifest, mediaBaseUrl) {
     }
   );
 
-  // 5. Generate heading IDs and Table of Contents when article has 4+ headings
+  // 5. Generate anchor IDs on <h2> sections and build a clean TOC for articles with 4 to 18 top-level <h2> sections
   const sections = [];
-  const withAnchors = html.replace(/<h([2-6])>([\s\S]*?)<\/h\1>/gi, (full, level, inner) => {
+  const withAnchors = html.replace(/<h2>([\s\S]*?)<\/h2>/gi, (full, inner) => {
     const text = stripTags(inner);
     if (!text) return full;
     const slug = slugify(text).slice(0, 68).replace(/-+$/, '');
     const id = `section-${sections.length + 1}${slug ? `-${slug}` : ''}`;
     sections.push({ id, title: text });
-    return `<h${level} id="${id}">${inner}</h${level}>`;
+    return `<h2 id="${id}">${inner}</h2>`;
   });
 
-  const finalHtml = sections.length >= 4 ? withAnchors : html;
-  const tocSections = sections.length >= 4 ? sections : [];
+  const finalHtml = sections.length >= 2 ? withAnchors : html;
+  const tocSections = sections.length >= 4 && sections.length <= 18 ? sections : [];
   assertSafeBody(finalHtml, post.id);
   return { html: finalHtml, tocSections };
 }

@@ -19,9 +19,9 @@
 ---
 <p><strong>Pirate Chain (ARRR)</strong>, the Privacy Blockchain has made several improvements to full node functionality. This change will mainly improve the functionality and reliability of wallets. Pirate Chain wallet owners will notice the most significant improvements. But there are also good news for traders. The upgrades will also help exchanges handle transactions in a more efficient manner. This means a leaner operation and less downtime for wallet maintenance.</p>
 <p>So let's have a look at the particular areas of improvement.</p>
-<h3>Archived Transactions</h3>
+<h2>Archived Transactions</h2>
 <p>Transactions are now saved to the wallet in a minimalistic fashion so that they may be recovered from the blockchain. The new structure only contains enough data to pinpoint the transaction on the blockchain and retrieve after they have been deleted from the active transactions using the deletetx functions. Active transactions are unchanged and still retain all of the original data structures.</p>
-<h3>New RPC</h3>
+<h2>New RPC</h2>
 <p>Multiple new RPC have been added to the full node to provide exchanges with detailed transaction information for both incoming and outgoing addresses. All of these new RPCs utilize the new Archived Transaction feature to provide full wallet history.</p>
 <ul>
 <li>🏴‍☠️ zs_gettransaction</li>
@@ -30,8 +30,7 @@
 <li>🏴‍☠️ zs_listspentbyaddress</li>
 <li>🏴‍☠️ zs_listsentbyaddress</li>
 </ul>
-<h3>Extended Full View Key support</h3>
+<h2>Extended Full View Key support</h2>
 <p>o Extended Full view key support has been added to the full node so that users can see all of the incoming and outgoing transactions associated to this key</p>
 <p>o Support for this key is present in all of the new RPC calls above.</p>
 <img src="media://blog/the-privacy-blockchain-makes-full-node-upgrades/full-blockchain-node-upgrades.webp" alt="Full Blockchain Node Upgrades">
-<p><br></p>

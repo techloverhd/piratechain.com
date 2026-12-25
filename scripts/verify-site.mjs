@@ -481,6 +481,13 @@ if (existsSync(blogManifestPath) && existsSync(blogContentDir)) {
       fail(`[BLOG SEO] Missing canonical link in ${rel}`);
     }
 
+    // Prevent runaway TOC / glued numbered list regressions in article pages
+    const tocItems = (html.match(/class="article-toc"[\s\S]*?<\/details>/i)?.[0]?.match(/<li>/gi) || []).length;
+    if (tocItems > 18) fail(`[BLOG UX] Excessive TOC size (${tocItems} items) in ${rel}`);
+    if (/<li><strong>\d+<\/strong>[A-Za-z]/.test(html)) {
+      fail(`[BLOG FORMAT] Glued numbered list item found in ${rel}`);
+    }
+
     // Valid JSON-LD
     const ldMatches = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
     if (ldMatches.length === 0) {
