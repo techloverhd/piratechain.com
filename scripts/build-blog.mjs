@@ -113,6 +113,8 @@ function extractYoutubeId(urlStr) {
 function assertSafeBody(html, postId) {
   const forbidden = [
     { name: 'script tag', re: /<script\b/i },
+    { name: 'style tag', re: /<style\b/i },
+    { name: 'h1 heading inside body (use h2-h6)', re: /<h1\b/i },
     { name: 'iframe tag', re: /<iframe\b/i },
     { name: 'object/embed tag', re: /<(?:object|embed|applet)\b/i },
     { name: 'inline event handler', re: /\son[a-z]+\s*=/i },
@@ -121,7 +123,46 @@ function assertSafeBody(html, postId) {
   ];
   for (const check of forbidden) {
     if (check.re.test(html)) {
-      throw new Error(`Security check failed (${check.name}) in post ${postId}`);
+      throw new Error(`Security/SEO check failed (${check.name}) in post ${postId}`);
+    }
+  }
+}
+
+function validatePostFrontmatter(meta, file) {
+  const err = (msg) => {
+    throw new Error(`Invalid frontmatter in content/blog/${file}: ${msg}`);
+  };
+  if (typeof meta.id !== 'string' || !/^\d{4}-\d{2}-\d{2}-[a-z0-9]+(?:-[a-z0-9]+)*$/.test(meta.id)) {
+    err('"id" must match YYYY-MM-DD-lowercase-slug');
+  }
+  if (typeof meta.slug !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(meta.slug)) {
+    err('"slug" must be lowercase alphanumeric kebab-case');
+  }
+  if (['page', 'topics', 'contributing'].includes(meta.slug)) {
+    err(`"slug" "${meta.slug}" is a reserved blog route`);
+  }
+  if (typeof meta.title !== 'string' || !meta.title.trim() || meta.title.length > 140) {
+    err('"title" must be a non-empty string up to 140 characters');
+  }
+  if (typeof meta.date !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(meta.date) || Number.isNaN(Date.parse(`${meta.date}T00:00:00Z`))) {
+    err('"date" must be a valid YYYY-MM-DD date');
+  }
+  if (typeof meta.author !== 'string' || !meta.author.trim() || meta.author.length > 80) {
+    err('"author" must be a non-empty string up to 80 characters');
+  }
+  if (typeof meta.excerpt !== 'string' || !meta.excerpt.trim() || meta.excerpt.length > 500) {
+    err('"excerpt" must be a non-empty string up to 500 characters');
+  }
+  if (typeof meta.metaDescription !== 'string' || !meta.metaDescription.trim() || meta.metaDescription.length > 165) {
+    err('"metaDescription" must be a non-empty string up to 165 characters');
+  }
+  if (!Array.isArray(meta.topics) || meta.topics.length < 1 || meta.topics.length > 3) {
+    err('"topics" must be an array of 1 to 3 canonical topics');
+  }
+  const validTopics = new Set(Object.keys(TOPIC_DESCRIPTIONS));
+  for (const topic of meta.topics) {
+    if (!validTopics.has(topic)) {
+      err(`unknown topic "${topic}". Allowed: ${[...validTopics].join(', ')}`);
     }
   }
 }
@@ -225,6 +266,9 @@ function markdownToHtml(md) {
       closeList();
       out.push('<hr>');
       continue;
+    }
+    if (/^#\s+/.test(line)) {
+      throw new Error('Do not use top-level "# " H1 headings inside Markdown post bodies; use "## " for section headings.');
     }
     const hMatch = line.match(/^(#{2,6})\s+(.+)$/);
     if (hMatch) {
@@ -873,7 +917,9 @@ function main() {
     const match = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
     if (!match) throw new Error(`Invalid frontmatter in content/blog/${file}`);
     const meta = JSON.parse(match[1]);
+    validatePostFrontmatter(meta, file);
     const rawContent = match[2].trim();
+    if (!rawContent) throw new Error(`Empty article body in content/blog/${file}`);
     const rawBody = file.endsWith('.md') ? markdownToHtml(rawContent) : rawContent;
 
     if (!meta.slug || seenSlugs.has(meta.slug)) {
@@ -1177,7 +1223,7 @@ ${post.bodyHtml}
       <h1>${isFirst ? 'Pirate Chain Blog' : `Pirate Chain Blog: Page ${page}`}</h1>
       <p class="lead">Monthly engineering updates, Ironwood shielded pool milestones, Stashi and Treasure Chest wallet releases, and privacy research from 2018 through ${years[0]}.</p>
       <div class="page-hero-meta">
-        <a class="button button-gold button-sm" href="/blog/contributing/">+ Write a Post</a>
+        <a class="badge badge-action" href="/blog/contributing/">+ Write a Post</a>
         <span class="badge badge-gold">${posts.length} Published Articles</span>
         <a class="badge" href="/blog/topics/">Browse ${topicList.length} Topics</a>
         <a class="badge" href="/blog/feed.xml">Atom Feed</a>
@@ -1428,52 +1474,50 @@ Write your article in standard Markdown. Bold (**text**), italics (*text*), inli
       },
       mainHtml: `  <section class="page-hero">
     <div class="shell">
-      <div class="article-shell">
-        <nav class="breadcrumbs" aria-label="Breadcrumb">
-          <a href="/">Home</a>
-          <span aria-hidden="true">/</span>
-          <a href="/blog/">Blog</a>
-          <span aria-hidden="true">/</span>
-          <span aria-current="page">Write a Post</span>
-        </nav>
-        <span class="kicker">Open-Source Publishing</span>
-        <h1>Write &amp; Publish a Blog Post</h1>
-        <p class="lead">PirateChain.com uses zero third-party CMS platforms, OAuth trackers, or CAPTCHAs. Anyone can propose a new article or edit an existing post directly via GitHub Markdown, with automated CI verification before merge.</p>
-        <div class="button-row" style="margin-top: 1.5rem;">
-          <a class="button button-gold" href="${escapeHtml(githubNewPostUrl)}" target="_blank" rel="noopener noreferrer">
-            <img src="/assets/img/icons/github.svg" alt="" width="16" height="16">
-            <span>Create New Post on GitHub</span>
-          </a>
-          <a class="button button-outline" href="${escapeHtml(githubIssueSubmitUrl)}" target="_blank" rel="noopener noreferrer">Submit Draft (No Code)</a>
-          <a class="text-link" href="/blog/">Back to Blog</a>
-        </div>
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="/blog/">Blog</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Write a Post</span>
+      </nav>
+      <span class="kicker">Open-Source Publishing</span>
+      <h1>Write &amp; Publish a Blog Post</h1>
+      <p class="lead">PirateChain.com uses zero third-party CMS platforms, OAuth trackers, or CAPTCHAs. Anyone can propose a new article or edit an existing post directly via GitHub Markdown, with automated CI verification before merge.</p>
+      <div class="button-row" style="margin-top: 1.5rem;">
+        <a class="button button-gold" href="${escapeHtml(githubNewPostUrl)}" target="_blank" rel="noopener noreferrer">
+          <img src="/assets/img/icons/github.svg" alt="" width="16" height="16">
+          <span>Create New Post on GitHub</span>
+        </a>
+        <a class="button button-outline" href="${escapeHtml(githubIssueSubmitUrl)}" target="_blank" rel="noopener noreferrer">Submit Draft (No Code)</a>
+        <a class="text-link" href="/blog/">Back to Blog</a>
       </div>
     </div>
   </section>
 
   <section class="band">
-    <div class="shell">
-      <div class="article-shell stack-lg">
-        <div class="grid-3">
-          <article class="card card-featured">
-            <span class="badge badge-gold">Option 1 (Fastest)</span>
-            <h3>Publish in Browser via GitHub</h3>
-            <p>Click <strong>Create New Post on GitHub</strong> above to open a pre-filled Markdown file in <code>content/blog/</code>. Rename the filename, write your post, and click <strong>Propose new file</strong>. GitHub opens a Pull Request automatically and CI builds &amp; verifies your post.</p>
-          </article>
+    <div class="shell stack-lg">
+      <div class="grid-3">
+        <article class="card card-featured">
+          <span class="badge badge-gold">Option 1 (Fastest)</span>
+          <h3>Publish in Browser via GitHub</h3>
+          <p>Click <strong>Create New Post on GitHub</strong> above to open a pre-filled Markdown file in <code>content/blog/</code>. Rename the filename, write your post, and click <strong>Propose new file</strong>. GitHub opens a Pull Request automatically and CI builds &amp; verifies your post.</p>
+        </article>
 
-          <article class="card card-featured">
-            <span class="badge badge-gold">Option 2 (No Code)</span>
-            <h3>Submit a Draft via Issue</h3>
-            <p>Prefer not to format JSON frontmatter or Git PRs? Use <a href="${escapeHtml(githubIssueSubmitUrl)}" target="_blank" rel="noopener noreferrer">Submit Draft via Issue</a> or email <a href="mailto:community@piratechain.com">community@piratechain.com</a> and a maintainer will format and publish it.</p>
-          </article>
+        <article class="card card-featured">
+          <span class="badge badge-gold">Option 2 (No Code)</span>
+          <h3>Submit a Draft via Issue</h3>
+          <p>Prefer not to format JSON frontmatter or Git PRs? Use the <a href="${escapeHtml(githubIssueSubmitUrl)}" target="_blank" rel="noopener noreferrer">Submit Draft via Issue</a> form on GitHub and a maintainer will review, format, and publish your post.</p>
+        </article>
 
-          <article class="card card-featured">
-            <span class="badge badge-gold">Option 3 (Local CLI)</span>
-            <h3>Maintainer Local Workflow</h3>
-            <p>Run <code>node scripts/new-post.mjs "Your Post Title"</code> to scaffold a dated Markdown file in <code>content/blog/</code>, edit locally, then run <code>node scripts/build-blog.mjs</code> and <code>node scripts/verify-site.mjs</code>.</p>
-          </article>
-        </div>
+        <article class="card card-featured">
+          <span class="badge badge-gold">Option 3 (Local CLI)</span>
+          <h3>Maintainer Local Workflow</h3>
+          <p>Run <code>node scripts/new-post.mjs "Your Post Title"</code> to scaffold a dated Markdown file in <code>content/blog/</code>, edit locally, then run <code>node scripts/build-blog.mjs</code> and <code>node scripts/verify-site.mjs</code>.</p>
+        </article>
+      </div>
 
+      <div class="grid-asymmetric">
         <article class="card card-featured">
           <h2>Starter Post Template (Markdown)</h2>
           <p>Save new posts in <code>content/blog/YYYY-MM-DD-your-slug.md</code>. Both <code>.md</code> (Markdown) and sanitized <code>.html</code> files are supported automatically.</p>
@@ -1485,12 +1529,12 @@ Write your article in standard Markdown. Bold (**text**), italics (*text*), inli
           </div>
         </article>
 
-        <article class="card">
-          <h2>Canonical Topics &amp; Media Guidelines</h2>
+        <article class="card card-featured">
+          <h2>Validation &amp; Guidelines</h2>
           <ul>
-            <li><strong>Topics (choose 1 to 3):</strong> <code>Monthly Updates</code>, <code>Wallets</code>, <code>Ironwood &amp; Upgrades</code>, <code>Privacy &amp; Technology</code>, <code>Exchanges &amp; Swaps</code>, <code>Mining</code>, <code>Ecosystem &amp; Merchants</code>, <code>Security</code>, <code>Community &amp; Events</code>, <code>Announcements</code>.</li>
-            <li><strong>Cover images:</strong> Optional (<code>"cover": null</code> uses the branded Pirate Chain emblem). For custom covers, save an optimized WebP (&lt;= 1280px wide) at <code>assets/img/blog/&lt;slug&gt;/&lt;slug&gt;-cover.webp</code> and set <code>"cover": "blog/&lt;slug&gt;/&lt;slug&gt;-cover.webp"</code>. Image dimensions are detected automatically at build time.</li>
-            <li><strong>Privacy &amp; Security:</strong> Never embed third-party scripts, iframes, external image hotlinks, or wallet seed phrases. CI automatically blocks unsafe HTML and verifies all links and JSON-LD schema before deployment.</li>
+            <li><strong>Topics (1 to 3):</strong> <code>Monthly Updates</code>, <code>Wallets</code>, <code>Ironwood &amp; Upgrades</code>, <code>Privacy &amp; Technology</code>, <code>Exchanges &amp; Swaps</code>, <code>Mining</code>, <code>Ecosystem &amp; Merchants</code>, <code>Security</code>, <code>Community &amp; Events</code>, <code>Announcements</code>.</li>
+            <li><strong>Cover images:</strong> Optional (<code>"cover": null</code> uses the branded Pirate Chain emblem). For custom covers, save an optimized WebP (&lt;= 1280px wide) at <code>assets/img/blog/&lt;slug&gt;/&lt;slug&gt;-cover.webp</code> and set <code>"cover"</code> in frontmatter. Dimensions are detected automatically.</li>
+            <li><strong>Automated PR Checks:</strong> Every Pull Request runs <code>build-blog.mjs</code> and <code>verify-site.mjs</code> to validate frontmatter JSON, canonical topics, single <code>&lt;h1&gt;</code>, valid JSON-LD schema, image dimensions, internal links, and zero trackers/XSS before merge.</li>
           </ul>
         </article>
       </div>

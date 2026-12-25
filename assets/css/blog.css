@@ -3,6 +3,30 @@
    Uses existing design tokens from tokens.css exclusively.
    ========================================================================== */
 
+/* Interactive Hero Pill Row (Unified height, radius & typography with .badge) */
+a.badge {
+  transition: border-color var(--dur-fast) var(--ease), background var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease);
+}
+
+a.badge:hover {
+  border-color: var(--gold);
+  background: var(--accent-soft);
+  color: var(--gold-bright);
+}
+
+.badge-action {
+  border-color: var(--gold);
+  background: var(--gold);
+  color: var(--bg);
+  font-weight: 700;
+}
+
+.badge-action:hover {
+  border-color: var(--gold-bright);
+  background: var(--gold-bright);
+  color: var(--bg);
+}
+
 /* Topic Filter Pills (Work with zero JS via static /blog/topics/<slug>/ pages) */
 .topic-pills {
   display: flex;
