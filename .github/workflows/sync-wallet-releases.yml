@@ -1,0 +1,47 @@
+name: Sync Wallet Releases
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  repository_dispatch:
+    types: [wallet-release]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-wallet-releases
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Sync latest GitHub wallet releases
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/sync-releases.mjs
+
+      - name: Verify updated site integrity
+        run: node scripts/verify-site.mjs
+
+      - name: Commit and push if release metadata changed
+        run: |
+          if git diff --quiet -- data/releases.json index.html wallets/index.html sitemap.xml; then
+            echo "No release changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/releases.json index.html wallets/index.html sitemap.xml
+          git commit -m "chore(releases): sync latest Pirate Chain wallet releases"
+          git push

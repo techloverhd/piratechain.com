@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Million Zaddr Wallet Support Update Notes... | Pirate Chain</title>
+  <meta name="description" content="An exchange may manage far more shielded addresses than a personal wallet. JL777 shares benchmarks for generating addresses and rescanning large wallets.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://piratechain.com/blog/million-zaddr-wallet-support-update-notes-from-jl777/">
+  <link rel="alternate" type="application/atom+xml" title="Pirate Chain Blog Atom Feed" href="/blog/feed.xml">
+  <meta name="theme-color" content="#101111">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Pirate Chain">
+  <meta property="og:title" content="Million Zaddr Wallet Support Update Notes From JL777">
+  <meta property="og:description" content="An exchange may manage far more shielded addresses than a personal wallet. JL777 shares benchmarks for generating addresses and rescanning large wallets.">
+  <meta property="og:url" content="https://piratechain.com/blog/million-zaddr-wallet-support-update-notes-from-jl777/">
+  <meta property="og:image" content="https://media.piratechain.com/blog/million-zaddr-wallet-support-update-notes-from-jl777/million-zaddr-wallet-support-update-notes-cover.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="670">
+  <meta property="article:published_time" content="2021-07-16T00:00:00Z">
+  <meta property="article:author" content="KOSIUS">
+  <meta property="article:section" content="Wallets">
+  <meta property="article:tag" content="Wallets">
+  <meta property="article:tag" content="Exchanges &amp; Swaps">
+  <meta property="article:tag" content="Privacy &amp; Technology">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@PirateChain">
+  <meta name="twitter:title" content="Million Zaddr Wallet Support Update Notes From JL777">
+  <meta name="twitter:description" content="An exchange may manage far more shielded addresses than a personal wallet. JL777 shares benchmarks for generating addresses and rescanning large wallets.">
+  <meta name="twitter:image" content="https://media.piratechain.com/blog/million-zaddr-wallet-support-update-notes-from-jl777/million-zaddr-wallet-support-update-notes-cover.webp">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/pirate-favicon.svg">
+  <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/ibm-plex-mono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/blog.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://piratechain.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://piratechain.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Million Zaddr Wallet Support Update Notes From JL777",
+          "item": "https://piratechain.com/blog/million-zaddr-wallet-support-update-notes-from-jl777/"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://piratechain.com/blog/million-zaddr-wallet-support-update-notes-from-jl777/#article",
+      "headline": "Million Zaddr Wallet Support Update Notes From JL777",
+      "description": "An exchange may manage far more shielded addresses than a personal wallet. JL777 shares benchmarks for generating addresses and rescanning large wallets.",
+      "datePublished": "2021-07-16T00:00:00Z",
+      "dateModified": "2021-07-16T00:00:00Z",
+      "inLanguage": "en",
+      "wordCount": 1327,
+      "articleSection": "Wallets",
+      "keywords": "Wallets, Exchanges & Swaps, Privacy & Technology",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://piratechain.com/blog/million-zaddr-wallet-support-update-notes-from-jl777/"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "KOSIUS"
+      },
+      "publisher": {
+        "@id": "https://piratechain.com/#organization"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.piratechain.com/blog/million-zaddr-wallet-support-update-notes-from-jl777/million-zaddr-wallet-support-update-notes-cover.webp",
+        "width": 1200,
+        "height": 670
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/" aria-label="Pirate Chain home">
+        <img src="/assets/img/pirate-p.svg" alt="" width="28" height="28">
+        <span>Pirate Chain</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="/wallets/">Wallets</a>
+        <a href="/technology/">Technology</a>
+        <a href="/exchanges/">Buy &amp; Swap</a>
+        <a href="/mining/">Mining</a>
+        <a href="/ironwood/">Ironwood</a>
+        <a href="/ecosystem/">Ecosystem</a>
+        <a href="/blog/" aria-current="page">Blog</a>
+        <a href="/donate/">Donate</a>
+      </nav>
+
+      <div class="header-cta">
+        <a class="button button-gold button-sm" href="/wallets/">Get Wallet</a>
+      </div>
+
+      <details class="mobile-nav">
+        <summary aria-label="Toggle navigation menu">
+          <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </summary>
+        <nav class="mobile-nav-panel" aria-label="Mobile navigation">
+          <a href="/wallets/">Wallets</a>
+          <a href="/technology/">Technology</a>
+          <a href="/exchanges/">Buy &amp; Swap</a>
+          <a href="/mining/">Mining</a>
+          <a href="/ironwood/">Ironwood</a>
+          <a href="/ecosystem/">Ecosystem</a>
+          <a href="/blog/" aria-current="page">Blog</a>
+          <a href="/donate/">Donate</a>
+          <div class="mobile-nav-divider" aria-hidden="true"></div>
+          <a href="/comparisons/pirate-chain-vs-monero/">ARRR vs Monero</a>
+          <a href="/comparisons/pirate-chain-vs-zcash/">ARRR vs Zcash</a>
+          <a class="button button-gold button-sm" href="/wallets/">Download Wallet</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main-content">
+  <section class="page-hero">
+    <div class="shell">
+      <div class="article-shell">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/blog/">Blog</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Million Zaddr Wallet Support Update Notes From JL777</span>
+        </nav>
+        <div class="badge-row" style="margin-bottom: 1rem;"><a class="badge badge-gold" href="/blog/topics/wallets/">Wallets</a><a class="badge badge-gold" href="/blog/topics/exchanges-and-swaps/">Exchanges &amp; Swaps</a><a class="badge badge-gold" href="/blog/topics/privacy-and-technology/">Privacy &amp; Technology</a></div>
+        <h1 style="max-width: 28ch;">Million Zaddr Wallet Support Update Notes From JL777</h1>
+        <p class="lead">An exchange may manage far more shielded addresses than a personal wallet. JL777 shares benchmarks for generating addresses and rescanning large wallets.</p>
+        <div class="article-header-meta">
+          <time datetime="2021-07-16">July 16, 2021</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>By KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>6 min read</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="shell">
+      <article class="article-shell">
+        <aside class="callout callout-warn" aria-label="Historical archive notice" style="margin-bottom: 1.75rem;">
+          <p class="callout-title">Historical Archive (2021)</p>
+          <p>This article is preserved for historical context. Legacy wallets, exchanges, or third-party links mentioned here may be retired. For current software and swaps, use the verified <a href="/wallets/">Wallets</a> and <a href="/exchanges/">Buy &amp; Swap</a> pages.</p>
+        </aside>
+        <figure class="article-cover">
+          <img src="https://media.piratechain.com/blog/million-zaddr-wallet-support-update-notes-from-jl777/million-zaddr-wallet-support-update-notes-cover.webp" alt="jl777" width="1200" height="670" fetchpriority="high" decoding="async">
+        </figure>
+        <details class="article-toc">
+          <summary>In This Article (8 sections)</summary>
+          <nav aria-label="Table of contents">
+            <ol>
+              <li><a href="#section-1-migration-of-existing-exchanges">Migration of existing exchanges</a></li>
+              <li><a href="#section-2-end-user-usage-of-diversified-addresses">End user usage of diversified addresses</a></li>
+              <li><a href="#section-3-performance-results">Performance Results</a></li>
+              <li><a href="#section-4-address-generation">- Address generation</a></li>
+              <li><a href="#section-5-rescan-time-for-wallet-dat-consisting-only-empty-diversified-zs-addr">- Rescan time for wallet.dat consisting only empty diversified zs addresses</a></li>
+              <li><a href="#section-6-rescan-time-with-1-million-addresses-with-12117-utxos-with-daemon-st">- Rescan time with 1 million addresses with 12117 UTXOs with daemon starting with -rescan param</a></li>
+              <li><a href="#section-7-rescan-time-with-1-million-addresses-with-12117-utxos-rescan-trigger">- Rescan time with 1 million addresses with 12117 UTXOs, rescan triggered by importing a private key</a></li>
+              <li><a href="#section-8-rescan-time-for-importing-the-rootkey-of-the-diversified-zs-addresse">- Rescan time for importing the rootkey of the diversified zs addresses in an empty wallet.dat</a></li>
+            </ol>
+          </nav>
+        </details>
+        <div class="article-prose">
+<img src="https://media.piratechain.com/blog/million-zaddr-wallet-support-update-notes-from-jl777/jl777.webp" alt="jl777" width="1024" height="572" loading="lazy" decoding="async">
+<p>You have probably noticed that the exchange wallets are very slow, even as your own ARRR wallet is basically instant. Is this due to poor exchanges, the <strong>ARRR</strong> wallet or something else?</p>
+<p>We have been hard at work to solve this problem and the first thing to notice, was that no other blockchain is doing anywhere close to the amount of zaddr transactions as ARRR. The fundamental reason of why the exchange wallets slow down is due to how zk-SNARKs are processed. The following is not a 100% technically accurate description, it has been simplified to be able to explain more clearly the fundamental issue.</p>
+<p>The ARRR network can be viewed as sending a private transaction by encrypting it so only the receiver can decrypt it. (in reality all nodes are able to validate that the operation is correct, so not all is encrypted). So you can imagine a zaddr (z address) transaction being encrypted and then broadcast to the blockchain. Nobody knows who you sent the funds to, nor that you sent it, nor the amount. All the nodes have to try to decrypt that encrypted transaction to see if they can, and if they can, they will know it was sent to them. Still it is hard to know who sent it, but usually there are off-chain communications that indicate the amount, timing, even the txid, so even though you don't know the sending zaddr, you at least have a way to know who sent it. If the sender is cooperative.</p>
+<p>That seems simple enough, so what is the problem with exchanges? The problem is N * B, where N is the number of zaddrs in a wallet and B is the number of transactions of the entire blockchain. For each of the N zaddrs in a wallet, B decryptions need to be done, just to know that it was funds for this wallet. Of course, each decryption takes significant time, lets use a 0.1 seconds as a rough estimate. If the blockchain is doing 60000 transactions per day, a wallet with a single zaddr would take 6000 seconds of processing. For a node that is online this is 6000/86400 = ~7% CPU load. Currently ARRR is doing about 10% of that, so the typical end user node would be at 0.7% CPU core of usage. That is basically next to nothing and why everyone says ARRR is nearly instant. So why are the exchanges so slow?</p>
+<img src="https://media.piratechain.com/blog/million-zaddr-wallet-support-update-notes-from-jl777/pirate-jl777.webp" alt="pirate jl777" width="1024" height="572" loading="lazy" decoding="async">
+<p>Let us look at a small exchange with 100 zaddr wallet, using the above numbers, it is already at 70% load with current transaction levels. In the event a rescan is needed, then all transactions from day 1 need to be reprocessed. Unless the small exchange has very fast server, they might not be able to catch up to real-time. That happens when every new block takes longer than the blocktime to process. It seems some exchanges are in this situation, maybe they upgraded to the top of the line server, but that at most does a 10x on processing speed, so at 1000 zaddr, it bogs down. Then there are the exchanges with 10000 zaddr, where they would run into a wall. N*B is a brutal multiplier, especially as B is increasing with more ARRR popularity.</p>
+<p>OK, so now you understand the problem and actually it seems like a very big problem without any possible solution. Luckily we have the zero knowledge experts at <strong>Zcash</strong> to find a solution to this scaling problem. They made this fantastic thing call <strong>diversified addresses</strong>. It is similar to HD wallet, where a single private key gets many different public addresses. The absolutely critical factor is that with a diversified zaddr, no matter how many diversified addresses you have all you need is a single decryption to determine that the encrypted transaction is from a specific diversified address. No need to even scan all your diversified addresses!</p>
+<p>Now the performance equation goes to B, namely the performance will go proportionally to the number of blockchain transactions. A totally fantastic result. However, it was not that simple as we pushed the boundaries. First to 10,000 zaddrs, then to 100,000, then to one million and we are even in the process of making a 10 million zaddr wallet to make sure it will perform as expected. You can see the various performance of the different wallets in the Performance Results section. During our tests we kept finding things that became too slow for practical usage. The reason is that even if each additional address in the wallet slows things down by a single millisecond, a million zaddr wallet would take 1000 seconds which is over 15 minutes. And many things could easily take 10 milliseconds or more, so we had to optimize many different things.</p>
+<p>Thanks to the amazing work of <strong>CryptoForge</strong>, that is able to support exchanges with million(s) of zaddrs. ARRR is lucky to have one of the best zk-SNARKs core devs in the industry.</p>
+<h3 id="section-1-migration-of-existing-exchanges">Migration of existing exchanges</h3>
+<p>Due to the way diversified addresses work, the new exchanges will have a much easier time as they don't have the original type zaddrs to slow them down. For the existing exchanges, they will need to make all the users generate new deposit zaddr and switch to using them. The performance of the old deposit zaddr will continue to be slow due to the above N * B factor. During this migration, the existing exchanges would need to run two nodes, one for the old zaddr and one for the new diversified zaddrs and when people have stopped using the old deposit zaddr, they would be able to go to a single node.</p>
+<h3 id="section-2-end-user-usage-of-diversified-addresses">End user usage of diversified addresses</h3>
+<p>Due to the way diversified addresses work, there is a slight mathematical linkage between them, so if one is compromised, it could compromise the linkage of other diversified addresses. For this reason, it is recommended that end users do not use the diversified addresses unless you really know what you are doing. You should always have a dedicated private key for a zaddr that you never tell anybody else its zaddr. Only send funds to and from yourself from this special zaddr. Then when you are interacting with others and especially exchanges, use a totally different zaddr. This additional z-&gt;z between zaddr having different private keys will totally delink things, even if one is compromised, the other is still private.</p>
+<p>We will be working on the wallets to help manage the different types of zaddr that are now possible to create.</p>
+<img src="https://media.piratechain.com/blog/million-zaddr-wallet-support-update-notes-from-jl777/jl777-article.webp" alt="jl777 article" width="1024" height="572" loading="lazy" decoding="async">
+<h3 id="section-3-performance-results">Performance Results</h3>
+<p>Test Machine Specs:</p>
+<p>CPU: AMD Ryzen Threadripper 1950x</p>
+<p>RAM: 64GB</p>
+<p>SSD: Samsung 950 Pro M.2</p>
+<p>OS: Ubuntu 16.04</p>
+<h4 id="section-4-address-generation">- Address generation</h4>
+<p>100,000 diversified zs address creation took 3864.2258 seconds. About 1 hour and 7 minutes.</p>
+<p>1,000,000 (1 Million) diversified zs address creation took 40583.6817 seconds. About 11 hours and 27 minutes.</p>
+<h4 id="section-5-rescan-time-for-wallet-dat-consisting-only-empty-diversified-zs-addr">- Rescan time for wallet.dat consisting only empty diversified zs addresses</h4>
+<p>100,000 address rescan time: 13m</p>
+<p>1,000,000 address rescan time: 13m 20s</p>
+<h4 id="section-6-rescan-time-with-1-million-addresses-with-12117-utxos-with-daemon-st">- Rescan time with 1 million addresses with 12117 UTXOs with daemon starting with -rescan param</h4>
+<p>Rescan time - 28 minutes and 47 seconds</p>
+<p>Witness building time - 2 hours 45 minutes and 44 seconds</p>
+<p>Total time: 3 hours 14 minutes and 31 seconds</p>
+<h4 id="section-7-rescan-time-with-1-million-addresses-with-12117-utxos-rescan-trigger">- Rescan time with 1 million addresses with 12117 UTXOs, rescan triggered by importing a private key</h4>
+<p>Rescan time - 29 minutes and 39 seconds</p>
+<p>Witness building time - 2 hours and 52 minutes</p>
+<p>Total time - 3 hours 21 minutes and 39 seconds</p>
+<h4 id="section-8-rescan-time-for-importing-the-rootkey-of-the-diversified-zs-addresse">- Rescan time for importing the rootkey of the diversified zs addresses in an empty wallet.dat</h4>
+<p>Rescan time - 20 minutes and 39 seconds</p>
+<p>Witness building time - 2 hours 57 minutes and 19 seconds</p>
+<p>Total time - 3 hours 27 minutes and 58 seconds</p>
+        </div>
+        <div class="article-footer-bar">
+          <a class="button button-outline button-sm" href="/blog/">Back to All Articles</a>
+          <div class="button-row">
+            
+            <a class="text-link" href="/blog/feed.xml">Atom Feed</a>
+          </div>
+        </div>
+        <nav class="article-pager" aria-label="Adjacent articles">
+          <a class="article-pager-card" href="/blog/pirate-chain-undergoes-qa-testing-and-security-review/">
+            <span class="article-pager-label">Older Article</span>
+            <span class="article-pager-title">Pirate Chain Undergoes QA Testing &amp; Security Review</span>
+          </a>
+          <a class="article-pager-card article-pager-card-next" href="/blog/pirate-chain-at-porcfest-2021/">
+            <span class="article-pager-label">Newer Article</span>
+            <span class="article-pager-title">Pirate Chain At PorcFest 2021</span>
+          </a>
+        </nav>
+      </article>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <img src="/assets/img/pirate-p.svg" alt="" width="28" height="28" loading="lazy">
+            <span>Pirate Chain</span>
+          </a>
+          <p>Open-source, proof-of-work privacy cryptocurrency enforcing mandatory shielded transactions with zk-SNARKs, the Ironwood shielded pool, and dPoW 51% attack protection.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Network</h3>
+          <ul>
+            <li><a href="/technology/">Privacy Architecture</a></li>
+            <li><a href="/ironwood/">Ironwood Upgrade</a></li>
+            <li><a href="/mining/">Mining &amp; Tokenomics</a></li>
+            <li><a href="/faq/">FAQ</a></li>
+            <li><a href="https://explorer.piratechain.com/" target="_blank" rel="noopener noreferrer">Block Explorer</a></li>
+            <li><a href="https://pirate.watch" target="_blank" rel="noopener noreferrer">Network Monitor</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Wallets &amp; Swaps</h3>
+          <ul>
+            <li><a href="/wallets/#stashi">Stashi Wallet</a></li>
+            <li><a href="/wallets/#treasure-chest">Treasure Chest</a></li>
+            <li><a href="/wallets/#cli">Pirate CLI &amp; Paper</a></li>
+            <li><a href="/exchanges/">Buy &amp; Swap ARRR</a></li>
+            <li><a href="/exchanges/#varrr">vARRR Bridge</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Compare &amp; Ecosystem</h3>
+          <ul>
+            <li><a href="/blog/">Blog &amp; Updates</a></li>
+            <li><a href="/comparisons/pirate-chain-vs-monero/">Pirate Chain vs Monero</a></li>
+            <li><a href="/comparisons/pirate-chain-vs-zcash/">Pirate Chain vs Zcash</a></li>
+            <li><a href="/ecosystem/">Merchants &amp; Ecosystem</a></li>
+            <li><a href="/donate/">Donate &amp; Crowdfunding</a></li>
+            <li><a href="https://github.com/PirateNetwork/pirate-docs/blob/master/assets/whitepaper/Pirate_Chain_White_Paper.pdf" target="_blank" rel="noopener noreferrer">Whitepaper (PDF)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Project &amp; Legal</h3>
+          <ul>
+            <li><a href="/about/">About Pirate Chain</a></li>
+            <li><a href="/contact/">Contact &amp; Security</a></li>
+            <li><a href="/brand/">Brand &amp; Press Kit</a></li>
+            <li><a href="/privacy/">Privacy Policy</a></li>
+            <li><a href="/terms/">Terms of Use</a></li>
+            <li><a href="https://github.com/PirateNetwork" target="_blank" rel="noopener noreferrer">GitHub Organization</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-motto">
+          <img src="/assets/img/pirate.svg" alt="" width="24" height="24" loading="lazy">
+          <span>Privacy is a human right. Fair launch since August 29, 2018.</span>
+        </div>
+
+        <div class="footer-credit">Website crafted by <a href="https://techloverhd.com/" target="_blank" rel="nofollow noopener">TechLoverHD</a></div>
+
+        <div class="footer-socials" aria-label="Official community channels">
+          <a href="https://github.com/PirateNetwork" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on GitHub">
+            <img src="/assets/img/icons/github.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="/discord/" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on Discord">
+            <img src="/assets/img/icons/discord.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="https://t.me/piratechain" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on Telegram">
+            <img src="/assets/img/icons/telegram.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="https://x.com/PirateChain" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on X">
+            <img src="/assets/img/icons/x-twitter.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="https://www.youtube.com/@PirateChain" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on YouTube">
+            <img src="/assets/img/icons/youtube-play.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="/assets/js/main.js"></script>
+</body>
+</html>

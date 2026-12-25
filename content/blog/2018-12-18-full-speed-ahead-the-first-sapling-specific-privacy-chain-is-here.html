@@ -1,0 +1,60 @@
+---
+{
+  "id": "2018-12-18-full-speed-ahead-the-first-sapling-specific-privacy-chain-is-here",
+  "slug": "full-speed-ahead-the-first-sapling-specific-privacy-chain-is-here",
+  "title": "Full Speed Ahead - The First Sapling Specific Privacy Chain is Here",
+  "date": "2018-12-18",
+  "author": "ParrotGotMeEye",
+  "topics": [
+    "Ironwood & Upgrades",
+    "Privacy & Technology"
+  ],
+  "excerpt": "The move from Sprout to Sapling aimed to speed up shielded payments. This 2018 FAQ explains how holders identified old addresses and moved funds using ZMIGRATE.",
+  "metaDescription": "The move from Sprout to Sapling aimed to speed up shielded payments. This 2018 FAQ explains how holders identified old addresses and moved funds using...",
+  "cover": "blog/full-speed-ahead-the-first-sapling-specific-privacy-chain-is-here/full-speed-ahead-the-first-sapling-specific-cover.webp",
+  "coverAlt": "PIRATE_ship_on_sea_with_logo",
+  "source": "wordpress",
+  "archived": true
+}
+---
+<p>Pirate (ARRR)is an independent block chain based on Zcash's zk-SNARK (zero knowledge proof) tech and created using Komodo Platform. Pirate is a forced Z transaction coin. No transparent transactions are possible apart from Komodo's Notary Nodes. Notary Nodes have hard-coded transparent addresses that are required in order to conduct delayed Proof of Work services.</p>
+<img src="media://blog/full-speed-ahead-the-first-sapling-specific-privacy-chain-is-here/pirate-ship-on-sea-with-logo.webp" alt="PIRATE_ship_on_sea_with_logo">
+<p>Currently, Pirate's transactions are using sprout parameters which can take a very long time to process, ranging from half a minute to an hour in some cases if you have a lot of UTXOs or mined funds. Sprout is not very efficient in sending private Z transactions. Having a powerful computer or server helps but most users may not have that kind of computing power handy. So, currently, users face slow transaction times using <a href="https://piratechain.com/" rel="noopener noreferrer">Pirate Chain</a>.</p>
+<p>We now have a solution. Earlier this year Zcash team finished <a href="https://z.cash/blog/completion-of-the-sapling-mpc/" rel="noopener noreferrer">preparation of the ceremony for Sapling</a> which solves these issues. Sapling will make things work faster. With the Sapling upgrades implemented into the chain, Z transactions will be processed in seconds and not minutes or hours. Here is an <a href="https://medium.com/@John.Westbrook/everything-you-need-to-know-about-the-upcoming-zcash-sapling-upgrade-why-its-so-important-and-b5787cc7b68e" rel="noopener noreferrer">informative article</a> written by John Westbrook explaining the benefits of Sapling.</p>
+<p>Currently pools, exchanges and other service providers who are running Pirate Chain, handle heavy loads when sending and receiving transactions. The upgrade will make things operate smoothly and without such computational load. Pools, exchanges and other service providers won't need to invest in high-end servers. The Sapling upgrade will keep the chain running and operating efficiently using normal computers. Currently it requires about 3GB+ RAM and a lot of computational power and time to process a z transaction. Sapling will make this happen with only 40MB of RAM and in a split second with very low resource usage.</p>
+<p>There are more benefits with this upgrade. Komodo source code is being upgraded to increase block size from 2MB to 4MB. That doubles the capacity. Also, a single transaction size is being increased to 200KB, the current limit is 100KB. Currently you can send Pirate to roughly 50 addresses within a single transaction. After the sapling upgrade, this will double, giving the ability to send funds to 100 addresses.</p>
+<p>The sapling upgrades will also make it easier to implement zSPV (Z Simple Payment Validation). This will enable the implementation of mobile wallet apps and point of sale options.</p>
+<p>Users must migrate funds from their current sprout addresses to the new sapling addresses prior to the 15th of February 2019. On that date, all sprout addresses will be unusable and any funds in those addresses will no longer be usable.</p>
+<h3>Key information about the next network upgrade at a glance</h3>
+<ul>
+<li>Sapling activation on the 15th December 2018</li>
+<li>Sprout address deactivation from the 15th of February 2019</li>
+<li>Block size increase from 2MB to 4MB</li>
+<li>TX size increase from 100kb to 200kb</li>
+<li>Z transactions in under a few seconds</li>
+<li>Low resource usage; even a Raspberry Pi will be able to handle Pirate Chain</li>
+</ul>
+<h2># Frequently asked questions</h2>
+<h3>How to identify or differentiate Sprout and Sapling addresses?</h3>
+<p>Sprout addresses starts with <code>zc</code> and Sapling addresses starts with <code>zs</code>. Below are examples of valid sprout and sapling address:</p>
+<p><code>Sprout: zcaBDGXgR5WkfViXoGjyh57oxDoSGFEne633FjxqPVzm3yVNiwnpKXxcKEcAYyzCyQKivcSnPZgPrMR5rvxuFY16s4JrJc5</code></p>
+<p><code>Sapling: zs1fp7h7y348l6nm4qwwqq2ntu8vjtsgkmf7ghntsd72tef2wkzdh8ppyeegv9klaj4zzcpupfr0kd</code></p>
+<h3>Are my coins safe?</h3>
+<p>Your coins are safe as long as you keep a backup of your <strong>wallet.dat</strong> and/or <strong>private key</strong> of the address(es) that contains your funds, in a secure place. You will also need to move all of your coins to a new Sapling address by the 15th of February otherwise they will be unusable.</p>
+<h3>What should an end-user do?</h3>
+<p>All you have to do is, download the <a href="https://github.com/TheComputerGenie/PirateOcean/releases" rel="noopener noreferrer">PirateOceanQT wallet</a> and keep using it. For CLI users, compile your daemon locally and keep using it.</p>
+<p>If you are storing coins in your computer, after the Sapling activation, you must to create a new Sapling address and use <code>zmigrate</code> dAPP to migrate your funds from your Sprout addresses to a new Sapling address by 15 February 2019. Any coins left in Sprout addresses after that date will be burnt, and completely <strong>unusable.</strong></p>
+<h3>How to migrate funds from zc to zs address using ZMIGRATE dAPP?</h3>
+<p><a href="https://github.com/PirateNetwork/docs/wiki" rel="noopener noreferrer"><strong>Full guides here</strong></a></p>
+<p>1. You need to create a Sapling z address which starts with <code>zs</code> prefix</p>
+<p>2. Download the <code>zmigrate</code> dAPP with required Komodo binaries <a href="https://github.com/PirateNetwork/komodo/releases/tag/beta-0.3.1" rel="noopener noreferrer">from here</a></p>
+<p>3. Start your Pirate wallet using latest PirateOceanQT or CLI and make sure you are fully synced</p>
+<p>4. Copy the zmigrate dapp to the same directory as <code>komodo-cli</code> or <code>komodo-cli.exe</code> in Windows</p>
+<p>5. Start the migrate process with the following command <code>./zmigrate PIRATE zs1fp7h7y348l6nm4qwwqq2ntu8vjtsgkmf7ghntsd72tef2wkzdh8ppyeegv9klaj4zzcpupfr0kd</code> (replace the address with your own zs address that you created in step one)</p>
+<p>6. Follow the process until you have no funds left in sprout address</p>
+<p>7. Use <code>z_listunspent</code> call and search for and address that starts with <code>zc</code>. If none, that means the migrate has been successful for you. CLI command <code>./komodo-cli -ac_name=PIRATE z_listunspent</code></p>
+<p>N.B.: Make sure you create the <code>zs</code> address in the same computer you want to migrate from. Otherwise, it will not work.</p>
+<h3>What happens if I don't move my funds to sapling address before deadline?</h3>
+<p>You will lose your funds. There would be no way to recover them. There is 2 months to complete this. We recommend you to complete the coin migration at your earliest convenience and remind others to do so as well.</p>
+<h3>Where can I get help if I need it?</h3>
+<p>Reach out to the #support channel of <a href="https://piratechain.com/discord/" rel="noopener noreferrer">Pirate Discord</a> to get support and help if you need any. The team would be happy to help.</p>

@@ -1,0 +1,33 @@
+# Pirate Chain (ARRR)
+
+> Pirate Chain (ARRR) is an open-source, proof-of-work privacy cryptocurrency launched on August 29, 2018 with no premine, no ICO, no dev tax, and no founders fee. Every peer-to-peer transaction uses mandatory zk-SNARKs inside the Ironwood shielded pool (activated October 3, 2026) and is hardened against 51% attacks by Delayed Proof of Work (dPoW) notarized onto Litecoin.
+
+## Core Specifications
+- Ticker: ARRR
+- Genesis: August 29, 2018
+- Max Supply: 200,000,000 ARRR
+- Consensus: Equihash (200,9) Proof of Work + Komodo dPoW Litecoin notarization
+- Block Time: 60 seconds
+- Halving Interval: 388,885 blocks (~270 days)
+- Shielded Pool: Ironwood (native pirate1... unified shielded addresses; skipped Orchard on October 3, 2026) and legacy Sapling (zs1...)
+- Official General Donation Address (ARRR, Ironwood Unified): pirate1gnakevaf7kv2rpcjssahj9uql2juf7kacqra0ynf6j47wsk67evme0f6y0t2r2fl55dqxpktjch
+- Official General Donation Viewing Key: pirate-extended-viewing-key1qvxcu58qqyqqpqqrmdd78m3vc43m6yn7w5ufaq7tuuev3dsazkzd62y68x0n0qe60z3pp2dv9efqmnncnh5x86yx7xt4j78xyw5vp2f3qq4c64swm6zpxg564hzny6g5swdrf6t9nh5h6ny3szf6g4n2r4yh4cy0xcxcpzq3hp4g9lzkl54dk7ww9g0jvpargv4l9u4e46g9jz7e38md69pxwgaq78hs4e
+
+## Primary Pages
+- [Home](https://piratechain.com/): Protocol overview, key metrics, wallets preview, comparisons, and FAQs.
+- [Wallets](https://piratechain.com/wallets/): Stashi Wallet (Supernova Sync), Treasure Chest full node, Pirate Chain CLI, paper wallet, Edge Wallet, Pirate Wallet Lite Recovery, and SHA-256 / GPG verification.
+- [Technology](https://piratechain.com/technology/): Mandatory zk-SNARKs, Ironwood and Sapling pools, anonymity set, dPoW 51% attack protection, viewing keys, and disclosure keys.
+- [Buy & Swap ARRR](https://piratechain.com/exchanges/): Built-in LTC to ARRR atomic swaps in Stashi Wallet v1.3.0+, peer-to-peer swaps via Gleec Wallet / Gleec DEX (Komodo DeFi Framework), vARRR Verus bridge disclosures, and third-party market aggregators.
+- [Mining & Tokenomics](https://piratechain.com/mining/): Equihash (200,9) ASIC mining setup, verified pools, local profitability calculator, and 200M halving schedule.
+- [Pirate Chain vs Monero](https://piratechain.com/comparisons/pirate-chain-vs-monero/): Objective technical comparison of ARRR vs XMR.
+- [Pirate Chain vs Zcash](https://piratechain.com/comparisons/pirate-chain-vs-zcash/): Objective comparison of mandatory shielded ARRR vs optional-privacy ZEC.
+- [Ironwood Upgrade](https://piratechain.com/ironwood/): October 3, 2026 Ironwood shielded pool and dPoW upgrade documentation.
+- [Ecosystem](https://piratechain.com/ecosystem/): ARRRmada merchants, Pirate BTCPay, PiratePay, vARRR liquidity, explorers, documentation, and community channels.
+- [Blog](https://piratechain.com/blog/): Official Pirate Chain blog archive (117 posts from 2018 through 2026), topic hubs (`/blog/topics/`), and Atom feed (`/blog/feed.xml`).
+- [Donate & Crowdfunding](https://piratechain.com/donate/): Official ARRR general donation address, official viewing key, multi-asset general addresses, and verifiable crowdfunding viewing keys.
+- [About](https://piratechain.com/about/): Fair launch origin story (August 29, 2018), decentralized community governance, and protocol milestones.
+- [FAQ](https://piratechain.com/faq/): Categorized answers covering privacy, Ironwood, wallets, no-KYC swaps, and mining.
+- [Contact & Security](https://piratechain.com/contact/): Official desks (marketing@piratechain.com, business@piratechain.com, security@piratechain.com), RFC 9116 security.txt, and anti-scam rules.
+- [Brand & Press Kit](https://piratechain.com/brand/): Official SVG logos, verified brand hex color tokens, and media usage guidelines.
+- [Privacy Policy](https://piratechain.com/privacy/): Zero-cookie, zero-tracker static website and wallet privacy policy.
+- [Terms of Use](https://piratechain.com/terms/): Open-source software disclaimer and self-custody terms.

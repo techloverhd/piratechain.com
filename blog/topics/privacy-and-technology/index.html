@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy &amp; Technology | Pirate Chain Blog | Pirate Chain</title>
+  <meta name="description" content="Technical deep dives into zk-SNARKs, mandatory shielded transactions, anonymity sets, dPoW, and cryptography. Browse all 26 articles in this topic.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://piratechain.com/blog/topics/privacy-and-technology/">
+  <link rel="alternate" type="application/atom+xml" title="Pirate Chain Blog Atom Feed" href="/blog/feed.xml">
+  <meta name="theme-color" content="#101111">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pirate Chain">
+  <meta property="og:title" content="Privacy &amp; Technology | Pirate Chain Blog | Pirate Chain">
+  <meta property="og:description" content="Technical deep dives into zk-SNARKs, mandatory shielded transactions, anonymity sets, dPoW, and cryptography. Browse all 26 articles in this topic.">
+  <meta property="og:url" content="https://piratechain.com/blog/topics/privacy-and-technology/">
+  <meta property="og:image" content="https://piratechain.com/assets/img/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@PirateChain">
+  <meta name="twitter:title" content="Privacy &amp; Technology | Pirate Chain Blog | Pirate Chain">
+  <meta name="twitter:description" content="Technical deep dives into zk-SNARKs, mandatory shielded transactions, anonymity sets, dPoW, and cryptography. Browse all 26 articles in this topic.">
+  <meta name="twitter:image" content="https://piratechain.com/assets/img/og-default.png">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/pirate-favicon.svg">
+  <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/ibm-plex-mono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/blog.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://piratechain.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://piratechain.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Topics",
+          "item": "https://piratechain.com/blog/topics/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Privacy & Technology",
+          "item": "https://piratechain.com/blog/topics/privacy-and-technology/"
+        }
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "name": "Privacy & Technology | Pirate Chain Blog",
+      "url": "https://piratechain.com/blog/topics/privacy-and-technology/",
+      "description": "Technical deep dives into zk-SNARKs, mandatory shielded transactions, anonymity sets, dPoW, and cryptography. Browse all 26 articles in this topic."
+    },
+    {
+      "@type": "ItemList",
+      "name": "Privacy & Technology Articles",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "The Price of Centralization: Why Pirate Chain Is Building Beyond Centralized Exchanges",
+          "url": "https://piratechain.com/blog/the-price-of-centralization-why-pirate-chain-is-building-beyond-centralized-exchanges/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Hello Stashi: The New Unified Harness with LightSpeed Supernova Sync",
+          "url": "https://piratechain.com/blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Pirate Chain Skips a Generation: ARRR Moves Directly to Ironwood",
+          "url": "https://piratechain.com/blog/pirate-chain-skips-a-generation-arrr-moves-directly-to-ironwood/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Orchard Public Testnet Now Live!",
+          "url": "https://piratechain.com/blog/orchard-public-testnet-now-live/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Has Privacy Become A Luxury?",
+          "url": "https://piratechain.com/blog/has-privacy-become-a-luxury/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Treasure Chest Full Node Wallet Encryption Added",
+          "url": "https://piratechain.com/blog/treasure-chest-full-node-wallet-encryption-added/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Pirate Chain: NgU technology",
+          "url": "https://piratechain.com/blog/pirate-chain-ngu-technology/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "Pirate Chain Celebrates 3 Years of Financial Freedom",
+          "url": "https://piratechain.com/blog/pirate-chain-celebrates-3-years-of-financial-freedom/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "Million Zaddr Wallet Support Update Notes From JL777",
+          "url": "https://piratechain.com/blog/million-zaddr-wallet-support-update-notes-from-jl777/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "Mandatory Update For The Treasure Chest Wallet",
+          "url": "https://piratechain.com/blog/treasure-wallet-mandatory-update/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "name": "Pirate Chain At BPSAA Webinar",
+          "url": "https://piratechain.com/blog/pirate-chain-at-bpsaa-webinar/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "name": "Wall Street Vs. Reddit Vs. Privacy",
+          "url": "https://piratechain.com/blog/wall-street-vs-reddit-vs-privacy/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "name": "New Version Of The Pirate Ocean Wallet Released",
+          "url": "https://piratechain.com/blog/new-version-of-the-pirate-ocean-wallet-released/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "name": "The Privacy Blockchain Makes Full Node Upgrades",
+          "url": "https://piratechain.com/blog/the-privacy-blockchain-makes-full-node-upgrades/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "name": "Pirate Chain, The Privacy Blockchain, Introduces PiratePay",
+          "url": "https://piratechain.com/blog/pirate-chain-the-privacy-blockchain-introduces-piratepay/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "name": "One-Click Wallet Installation: Automation Script",
+          "url": "https://piratechain.com/blog/one-click-wallet-installation-automation-script/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "name": "Pirate Chain May Update",
+          "url": "https://piratechain.com/blog/pirate-chain-may-update/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "name": "Watch the latest Pirate Chain promo video",
+          "url": "https://piratechain.com/blog/watch-our-latest-promo-video/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "name": "Pirate Chain February 2020 Update",
+          "url": "https://piratechain.com/blog/pirate-chain-february-2020-update/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "name": "The Blockchain Privacy, Security & Adoption Alliance",
+          "url": "https://piratechain.com/blog/blockchain-privacy-security-adoption-alliance/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "name": "Pirate Operating System 1.0: Ghostship OS",
+          "url": "https://piratechain.com/blog/pirate-operating-system-1-0-ghostship-os/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 22,
+          "name": "Pirate Chain November Update",
+          "url": "https://piratechain.com/blog/pirate-chain-november-update/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 23,
+          "name": "Pirate Chain Update of August-October",
+          "url": "https://piratechain.com/blog/pirate-chain-update/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 24,
+          "name": "Citex and Escodex list Pirate (ARRR)",
+          "url": "https://piratechain.com/blog/citex-and-escodex-list-pirate-arrr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 25,
+          "name": "Notary Node Elections 2019 - Your vote for Pirate",
+          "url": "https://piratechain.com/blog/notary-node-elections-2019-your-vote-for-pirate/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 26,
+          "name": "Full Speed Ahead - The First Sapling Specific Privacy Chain is Here",
+          "url": "https://piratechain.com/blog/full-speed-ahead-the-first-sapling-specific-privacy-chain-is-here/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/" aria-label="Pirate Chain home">
+        <img src="/assets/img/pirate-p.svg" alt="" width="28" height="28">
+        <span>Pirate Chain</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="/wallets/">Wallets</a>
+        <a href="/technology/">Technology</a>
+        <a href="/exchanges/">Buy &amp; Swap</a>
+        <a href="/mining/">Mining</a>
+        <a href="/ironwood/">Ironwood</a>
+        <a href="/ecosystem/">Ecosystem</a>
+        <a href="/blog/" aria-current="page">Blog</a>
+        <a href="/donate/">Donate</a>
+      </nav>
+
+      <div class="header-cta">
+        <a class="button button-gold button-sm" href="/wallets/">Get Wallet</a>
+      </div>
+
+      <details class="mobile-nav">
+        <summary aria-label="Toggle navigation menu">
+          <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </summary>
+        <nav class="mobile-nav-panel" aria-label="Mobile navigation">
+          <a href="/wallets/">Wallets</a>
+          <a href="/technology/">Technology</a>
+          <a href="/exchanges/">Buy &amp; Swap</a>
+          <a href="/mining/">Mining</a>
+          <a href="/ironwood/">Ironwood</a>
+          <a href="/ecosystem/">Ecosystem</a>
+          <a href="/blog/" aria-current="page">Blog</a>
+          <a href="/donate/">Donate</a>
+          <div class="mobile-nav-divider" aria-hidden="true"></div>
+          <a href="/comparisons/pirate-chain-vs-monero/">ARRR vs Monero</a>
+          <a href="/comparisons/pirate-chain-vs-zcash/">ARRR vs Zcash</a>
+          <a class="button button-gold button-sm" href="/wallets/">Download Wallet</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main-content">
+  <section class="page-hero">
+    <div class="shell">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="/blog/">Blog</a>
+        <span aria-hidden="true">/</span>
+        <a href="/blog/topics/">Topics</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Privacy &amp; Technology</span>
+      </nav>
+      <span class="kicker">Blog Topic</span>
+      <h1>Privacy &amp; Technology</h1>
+      <p class="lead">Technical deep dives into zk-SNARKs, mandatory shielded transactions, anonymity sets, dPoW, and cryptography.</p>
+      <div class="page-hero-meta">
+        <span class="badge badge-gold">26 Articles</span>
+        <a class="text-link" href="/blog/">View All Articles</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="shell stack-lg">
+      <nav class="topic-pills" aria-label="Blog topics">
+      <a class="topic-pill" href="/blog/">All Posts <span class="topic-pill-count">117</span></a>
+      <a class="topic-pill" href="/blog/topics/wallets/">Wallets <span class="topic-pill-count">52</span></a>
+      <a class="topic-pill" href="/blog/topics/monthly-updates/">Monthly Updates <span class="topic-pill-count">47</span></a>
+      <a class="topic-pill" href="/blog/topics/ironwood-and-upgrades/">Ironwood &amp; Upgrades <span class="topic-pill-count">38</span></a>
+      <a class="topic-pill" href="/blog/topics/exchanges-and-swaps/">Exchanges &amp; Swaps <span class="topic-pill-count">28</span></a>
+      <a class="topic-pill" href="/blog/topics/privacy-and-technology/" aria-current="page">Privacy &amp; Technology <span class="topic-pill-count">26</span></a>
+      <a class="topic-pill" href="/blog/topics/community-and-events/">Community &amp; Events <span class="topic-pill-count">23</span></a>
+      <a class="topic-pill" href="/blog/topics/security/">Security <span class="topic-pill-count">16</span></a>
+      <a class="topic-pill" href="/blog/topics/ecosystem-and-merchants/">Ecosystem &amp; Merchants <span class="topic-pill-count">13</span></a>
+      <a class="topic-pill" href="/blog/topics/announcements/">Announcements <span class="topic-pill-count">10</span></a>
+      <a class="topic-pill" href="/blog/topics/mining/">Mining <span class="topic-pill-count">7</span></a>
+    </nav>
+      <div class="blog-grid">
+        <article class="blog-card">
+      <a class="blog-card-media" href="/blog/the-price-of-centralization-why-pirate-chain-is-building-beyond-centralized-exchanges/" aria-hidden="true" tabindex="-1">
+        <img src="/assets/img/blog/the-price-of-centralization-why-pirate-chain-is-building-beyond-centralized-exchanges/the-price-of-centralization-why-pirate-cover.webp" alt="" width="1280" height="720" fetchpriority="high" decoding="async">
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-meta-row">
+          <time datetime="2026-12-02">December 2, 2026</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>15 min read</span>
+        </div>
+        <h2><a href="/blog/the-price-of-centralization-why-pirate-chain-is-building-beyond-centralized-exchanges/">The Price of Centralization: Why Pirate Chain Is Building Beyond Centralized Exchanges</a></h2>
+        <p class="blog-card-excerpt">Our experiences with KuCoin and MEXC, the financial cost of centralized exchange listings, and our path toward decentralized financial infrastructure.</p>
+        <div class="blog-card-footer">
+          <div class="badge-row"><a class="badge" href="/blog/topics/exchanges-and-swaps/">Exchanges &amp; Swaps</a><a class="badge" href="/blog/topics/privacy-and-technology/">Privacy &amp; Technology</a></div>
+          <a class="text-link" href="/blog/the-price-of-centralization-why-pirate-chain-is-building-beyond-centralized-exchanges/" aria-label="Read The Price of Centralization: Why Pirate Chain Is Building Beyond Centralized Exchanges">Read article</a>
+        </div>
+      </div>
+    </article>
+      <article class="blog-card">
+      <a class="blog-card-media" href="/blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/" aria-hidden="true" tabindex="-1">
+        <img src="/assets/img/blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/hello-stashi-the-new-unified-harness-with-cover.webp" alt="" width="1200" height="675" fetchpriority="high" decoding="async">
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-meta-row">
+          <time datetime="2026-09-05">September 5, 2026</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>14 min read</span>
+        </div>
+        <h2><a href="/blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/">Hello Stashi: The New Unified Harness with LightSpeed Supernova Sync</a></h2>
+        <p class="blog-card-excerpt">Pirate Chain (ARRR), the privacy coin where transactions are always shielded using zero-knowledge proofs, just released Stashi, the new unified harness with Supernova Sync.</p>
+        <div class="blog-card-footer">
+          <div class="badge-row"><a class="badge" href="/blog/topics/ironwood-and-upgrades/">Ironwood &amp; Upgrades</a><a class="badge" href="/blog/topics/wallets/">Wallets</a></div>
+          <a class="text-link" href="/blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/" aria-label="Read Hello Stashi: The New Unified Harness with LightSpeed Supernova Sync">Read article</a>
+        </div>
+      </div>
+    </article>
+      <article class="blog-card">
+      <a class="blog-card-media" href="/blog/pirate-chain-skips-a-generation-arrr-moves-directly-to-ironwood/" aria-hidden="true" tabindex="-1">
+        <img src="/assets/img/blog/pirate-chain-skips-a-generation-arrr-moves-directly-to-ironwood/pirate-chain-skips-a-generation-arrr-moves-cover.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-meta-row">
+          <time datetime="2026-07-27">July 27, 2026</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>2 min read</span>
+        </div>
+        <h2><a href="/blog/pirate-chain-skips-a-generation-arrr-moves-directly-to-ironwood/">Pirate Chain Skips a Generation: ARRR Moves Directly to Ironwood</a></h2>
+        <p class="blog-card-excerpt">The development team explains why it chose Ironwood for the next network upgrade and how the change fits into the planned dPoW update.</p>
+        <div class="blog-card-footer">
+          <div class="badge-row"><a class="badge" href="/blog/topics/ironwood-and-upgrades/">Ironwood &amp; Upgrades</a><a class="badge" href="/blog/topics/privacy-and-technology/">Privacy &amp; Technology</a></div>
+          <a class="text-link" href="/blog/pirate-chain-skips-a-generation-arrr-moves-directly-to-ironwood/" aria-label="Read Pirate Chain Skips a Generation: ARRR Moves Directly to Ironwood">Read article</a>
+        </div>
+      </div>
+    </article>
+      <article class="blog-card">
+      <a class="blog-card-media" href="/blog/orchard-public-testnet-now-live/" aria-hidden="true" tabindex="-1">
+        <img src="/assets/img/blog/orchard-public-testnet-now-live/orchard-public-testnet-now-live-cover.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-meta-row">
+          <time datetime="2026-02-09">February 9, 2026</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>1 min read</span>
+        </div>
+        <h2><a href="/blog/orchard-public-testnet-now-live/">Orchard Public Testnet Now Live!</a></h2>
+        <p class="blog-card-excerpt">Pirate Chain Orchard Public Testnet is LIVE! Come take part in testing the future of private digital money. Powered by zero-knowledge proofs, Orchard marks a major milestone for Pirate Chain.</p>
+        <div class="blog-card-footer">
+          <div class="badge-row"><a class="badge" href="/blog/topics/ironwood-and-upgrades/">Ironwood &amp; Upgrades</a><a class="badge" href="/blog/topics/privacy-and-technology/">Privacy &amp; Technology</a></div>
+          <a class="text-link" href="/blog/orchard-public-testnet-now-live/" aria-label="Read Orchard Public Testnet Now Live!">Read article</a>
+        </div>
+      </div>
+    </article>
+      <article class="blog-card">
+      <a class="blog-card-media" href="/blog/has-privacy-become-a-luxury/" aria-hidden="true" tabindex="-1">
+        <img src="https://media.piratechain.com/blog/has-privacy-become-a-luxury/has-privacy-become-a-luxury-cover.webp" alt="" width="1024" height="576" loading="lazy" decoding="async">
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-meta-row">
+          <time datetime="2022-09-26">September 26, 2022</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>3 min read</span>
+        </div>
+        <h2><a href="/blog/has-privacy-become-a-luxury/">Has Privacy Become A Luxury?</a></h2>
+        <p class="blog-card-excerpt">Who profits from the details of an online purchase? From data protection laws to payment histories, this essay explores the cost of keeping personal information private.</p>
+        <div class="blog-card-footer">
+          <div class="badge-row"><a class="badge" href="/blog/topics/privacy-and-technology/">Privacy &amp; Technology</a></div>
+          <a class="text-link" href="/blog/has-privacy-become-a-luxury/" aria-label="Read Has Privacy Become A Luxury?">Read article</a>
+        </div>
+      </div>
+    </article>
+      <article class="blog-card">
+      <a class="blog-card-media" href="/blog/treasure-chest-full-node-wallet-encryption-added/" aria-hidden="true" tabindex="-1">
+        <img src="https://media.piratechain.com/blog/treasure-chest-full-node-wallet-encryption-added/treasure-chest-full-node-wallet-encryption-cover.webp" alt="" width="1200" height="670" loading="lazy" decoding="async">
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-meta-row">
+          <time datetime="2021-10-18">October 18, 2021</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>2 min read</span>
+        </div>
+        <h2><a href="/blog/treasure-chest-full-node-wallet-encryption-added/">Treasure Chest Full Node Wallet Encryption Added</a></h2>
+        <p class="blog-card-excerpt">Treasure Chest 5.3.0 added full wallet encryption and let users name their shielded address accounts. The release notes also cover interface changes and bug fixes.</p>
+        <div class="blog-card-footer">
+          <div class="badge-row"><a class="badge" href="/blog/topics/wallets/">Wallets</a><a class="badge" href="/blog/topics/privacy-and-technology/">Privacy &amp; Technology</a></div>
+          <a class="text-link" href="/blog/treasure-chest-full-node-wallet-encryption-added/" aria-label="Read Treasure Chest Full Node Wallet Encryption Added">Read article</a>
+        </div>
+      </div>
+    </article>
+      <article class="blog-card">
+      <a class="blog-card-media" href="/blog/pirate-chain-ngu-technology/" aria-hidden="true" tabindex="-1">
+        <img src="https://media.piratechain.com/blog/pirate-chain-ngu-technology/pirate-chain-ngu-technology-cover.webp" alt="" width="1280" height="789" loading="lazy" decoding="async">
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-meta-row">
+          <time datetime="2021-09-08">September 8, 2021</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>3 min read</span>
+        </div>
+        <h2><a href="/blog/pirate-chain-ngu-technology/">Pirate Chain: NgU technology</a></h2>
+        <p class="blog-card-excerpt">What makes a digital currency scarce? An examination of Pirate Chain’s issuance schedule brings the stock-to-flow model into a discussion of security and fungibility.</p>
+        <div class="blog-card-footer">
+          <div class="badge-row"><a class="badge" href="/blog/topics/security/">Security</a><a class="badge" href="/blog/topics/privacy-and-technology/">Privacy &amp; Technology</a></div>
+          <a class="text-link" href="/blog/pirate-chain-ngu-technology/" aria-label="Read Pirate Chain: NgU technology">Read article</a>
+        </div>
+      </div>
+    </article>
+      <article class="blog-card">
+      <a class="blog-card-media" href="/blog/pirate-chain-celebrates-3-years-of-financial-freedom/" aria-hidden="true" tabindex="-1">
+        <img src="https://media.piratechain.com/blog/pirate-chain-celebrates-3-years-of-financial-freedom/pirate-chain-celebrates-3-years-of-cover.webp" alt="" width="1200" height="670" loading="lazy" decoding="async">
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-meta-row">
+          <time datetime="2021-08-29">August 29, 2021</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>4 min read</span>
+        </div>
+        <h2><a href="/blog/pirate-chain-celebrates-3-years-of-financial-freedom/">Pirate Chain Celebrates 3 Years of Financial Freedom</a></h2>
+        <p class="blog-card-excerpt">On Pirate Chain’s third birthday, Wookie reflects on the community behind the project and what the shift to digital money means for personal privacy.</p>
+        <div class="blog-card-footer">
+          <div class="badge-row"><a class="badge" href="/blog/topics/community-and-events/">Community &amp; Events</a><a class="badge" href="/blog/topics/privacy-and-technology/">Privacy &amp; Technology</a></div>
+          <a class="text-link" href="/blog/pirate-chain-celebrates-3-years-of-financial-freedom/" aria-label="Read Pirate Chain Celebrates 3 Years of Financial Freedom">Read article</a>
+        </div>
+      </div>
+    </article>
+      <article class="blog-card">
+      <a class="blog-card-media" href="/blog/million-zaddr-wallet-support-update-notes-from-jl777/" aria-hidden="true" tabindex="-1">
+        <img src="https://media.piratechain.com/blog/million-zaddr-wallet-support-update-notes-from-jl777/million-zaddr-wallet-support-update-notes-cover.webp" alt="" width="1200" height="670" loading="lazy" decoding="async">
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-meta-row">
+          <time datetime="2021-07-16">July 16, 2021</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>6 min read</span>
+        </div>
+        <h2><a href="/blog/million-zaddr-wallet-support-update-notes-from-jl777/">Million Zaddr Wallet Support Update Notes From JL777</a></h2>
+        <p class="blog-card-excerpt">An exchange may manage far more shielded addresses than a personal wallet. JL777 shares benchmarks for generating addresses and rescanning large wallets.</p>
+        <div class="blog-card-footer">
+          <div class="badge-row"><a class="badge" href="/blog/topics/wallets/">Wallets</a><a class="badge" href="/blog/topics/exchanges-and-swaps/">Exchanges &amp; Swaps</a></div>
+          <a class="text-link" href="/blog/million-zaddr-wallet-support-update-notes-from-jl777/" aria-label="Read Million Zaddr Wallet Support Update Notes From JL777">Read article</a>
+        </div>
+      </div>
+    </article>
+      <article class="blog-card">
+      <a class="blog-card-media" href="/blog/treasure-wallet-mandatory-update/" aria-hidden="true" tabindex="-1">
+        <img src="https://media.piratechain.com/blog/treasure-wallet-mandatory-update/treasure-wallet-mandatory-update-cover.webp" alt="" width="1200" height="670" loading="lazy" decoding="async">
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-meta-row">
+          <time datetime="2021-05-24">May 24, 2021</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>2 min read</span>
+        </div>
+        <h2><a href="/blog/treasure-wallet-mandatory-update/">Mandatory Update For The Treasure Chest Wallet</a></h2>
+        <p class="blog-card-excerpt">Treasure Chest 5.1.1 prepared full nodes for the dPoW Season 5 hard fork. This June 2021 deadline applied to full nodes only.</p>
+        <div class="blog-card-footer">
+          <div class="badge-row"><a class="badge" href="/blog/topics/ironwood-and-upgrades/">Ironwood &amp; Upgrades</a><a class="badge" href="/blog/topics/wallets/">Wallets</a></div>
+          <a class="text-link" href="/blog/treasure-wallet-mandatory-update/" aria-label="Read Mandatory Update For The Treasure Chest Wallet">Read article</a>
+        </div>
+      </div>
+    </article>
+      <article class="blog-card">
+      <a class="blog-card-media" href="/blog/pirate-chain-at-bpsaa-webinar/" aria-hidden="true" tabindex="-1">
+        <img src="https://media.piratechain.com/blog/pirate-chain-at-bpsaa-webinar/pirate-chain-at-bpsaa-webinar-cover.webp" alt="" width="1132" height="632" loading="lazy" decoding="async">
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-meta-row">
+          <time datetime="2021-03-31">March 31, 2021</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>1 min read</span>
+        </div>
+        <h2><a href="/blog/pirate-chain-at-bpsaa-webinar/">Pirate Chain At BPSAA Webinar</a></h2>
+        <p class="blog-card-excerpt">Komodo brought the members of the Blockchain Privacy, Security &amp; Adoption Alliance together for a webinar. Watch the discussion and meet the projects behind the alliance.</p>
+        <div class="blog-card-footer">
+          <div class="badge-row"><a class="badge" href="/blog/topics/security/">Security</a><a class="badge" href="/blog/topics/privacy-and-technology/">Privacy &amp; Technology</a></div>
+          <a class="text-link" href="/blog/pirate-chain-at-bpsaa-webinar/" aria-label="Read Pirate Chain At BPSAA Webinar">Read article</a>
+        </div>
+      </div>
+    </article>
+      <article class="blog-card">
+      <a class="blog-card-media" href="/blog/wall-street-vs-reddit-vs-privacy/" aria-hidden="true" tabindex="-1">
+        <img src="https://media.piratechain.com/blog/wall-street-vs-reddit-vs-privacy/wall-street-vs-reddit-vs-privacy-cover.webp" alt="" width="1200" height="670" loading="lazy" decoding="async">
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-meta-row">
+          <time datetime="2021-03-09">March 9, 2021</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>1 min read</span>
+        </div>
+        <h2><a href="/blog/wall-street-vs-reddit-vs-privacy/">Wall Street Vs. Reddit Vs. Privacy</a></h2>
+        <p class="blog-card-excerpt">Wookie revisits the promise of censorship-resistant money through the lens of the Wall Street and Reddit standoff. What role does privacy play in that promise?</p>
+        <div class="blog-card-footer">
+          <div class="badge-row"><a class="badge" href="/blog/topics/privacy-and-technology/">Privacy &amp; Technology</a></div>
+          <a class="text-link" href="/blog/wall-street-vs-reddit-vs-privacy/" aria-label="Read Wall Street Vs. Reddit Vs. Privacy">Read article</a>
+        </div>
+      </div>
+    </article>
+      <article class="blog-card">
+      <a class="blog-card-media" href="/blog/new-version-of-the-pirate-ocean-wallet-released/" aria-hidden="true" tabindex="-1">
+        <img src="https://media.piratechain.com/blog/new-version-of-the-pirate-ocean-wallet-released/new-version-of-the-pirate-ocean-wallet-cover.webp" alt="" width="1200" height="670" loading="lazy" decoding="async">
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-meta-row">
+          <time datetime="2020-12-17">December 17, 2020</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>2 min read</span>
+        </div>
+        <h2><a href="/blog/new-version-of-the-pirate-ocean-wallet-released/">New Version Of The Pirate Ocean Wallet Released</a></h2>
+        <p class="blog-card-excerpt">Forge’s update added transaction categories and support for watching shielded addresses. Pirate Ocean’s Qt code also moved into the main full node repository.</p>
+        <div class="blog-card-footer">
+          <div class="badge-row"><a class="badge" href="/blog/topics/wallets/">Wallets</a><a class="badge" href="/blog/topics/privacy-and-technology/">Privacy &amp; Technology</a></div>
+          <a class="text-link" href="/blog/new-version-of-the-pirate-ocean-wallet-released/" aria-label="Read New Version Of The Pirate Ocean Wallet Released">Read article</a>
+        </div>
+      </div>
+    </article>
+      <article class="blog-card">
+      <a class="blog-card-media" href="/blog/the-privacy-blockchain-makes-full-node-upgrades/" aria-hidden="true" tabindex="-1">
+        <img src="https://media.piratechain.com/blog/the-privacy-blockchain-makes-full-node-upgrades/the-privacy-blockchain-makes-full-node-cover.webp" alt="" width="1280" height="721" loading="lazy" decoding="async">
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-meta-row">
+          <time datetime="2020-12-03">December 3, 2020</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>1 min read</span>
+        </div>
+        <h2><a href="/blog/the-privacy-blockchain-makes-full-node-upgrades/">The Privacy Blockchain Makes Full Node Upgrades</a></h2>
+        <p class="blog-card-excerpt">New tools let full nodes keep smaller records of archived transactions and use a full viewing key to track both incoming and outgoing payments.</p>
+        <div class="blog-card-footer">
+          <div class="badge-row"><a class="badge" href="/blog/topics/ironwood-and-upgrades/">Ironwood &amp; Upgrades</a><a class="badge" href="/blog/topics/privacy-and-technology/">Privacy &amp; Technology</a></div>
+          <a class="text-link" href="/blog/the-privacy-blockchain-makes-full-node-upgrades/" aria-label="Read The Privacy Blockchain Makes Full Node Upgrades">Read article</a>
+        </div>
+      </div>
+    </article>
+      <article class="blog-card">
+      <a class="blog-card-media" href="/blog/pirate-chain-the-privacy-blockchain-introduces-piratepay/" aria-hidden="true" tabindex="-1">
+        <img src="https://media.piratechain.com/blog/pirate-chain-the-privacy-blockchain-introduces-piratepay/pirate-chain-the-privacy-blockchain-cover.webp" alt="" width="1200" height="628" loading="lazy" decoding="async">
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-meta-row">
+          <time datetime="2020-11-19">November 19, 2020</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>2 min read</span>
+        </div>
+        <h2><a href="/blog/pirate-chain-the-privacy-blockchain-introduces-piratepay/">Pirate Chain, The Privacy Blockchain, Introduces PiratePay</a></h2>
+        <p class="blog-card-excerpt">PiratePay gave merchants a way to accept ARRR directly, convert prices and have their stores update orders automatically as payments arrived.</p>
+        <div class="blog-card-footer">
+          <div class="badge-row"><a class="badge" href="/blog/topics/ecosystem-and-merchants/">Ecosystem &amp; Merchants</a><a class="badge" href="/blog/topics/privacy-and-technology/">Privacy &amp; Technology</a></div>
+          <a class="text-link" href="/blog/pirate-chain-the-privacy-blockchain-introduces-piratepay/" aria-label="Read Pirate Chain, The Privacy Blockchain, Introduces PiratePay">Read article</a>
+        </div>
+      </div>
+    </article>
+      <article class="blog-card">
+      <a class="blog-card-media" href="/blog/one-click-wallet-installation-automation-script/" aria-hidden="true" tabindex="-1">
+        <img src="https://media.piratechain.com/blog/one-click-wallet-installation-automation-script/one-click-wallet-installation-automation-cover.webp" alt="" width="1200" height="670" loading="lazy" decoding="async">
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-meta-row">
+          <time datetime="2020-08-20">August 20, 2020</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>1 min read</span>
+        </div>
+        <h2><a href="/blog/one-click-wallet-installation-automation-script/">One-Click Wallet Installation: Automation Script</a></h2>
+        <p class="blog-card-excerpt">Kaks wrote scripts to automate wallet setup, from downloading blockchain data to launching the wallet. Video tutorials showed the process on Windows and Linux.</p>
+        <div class="blog-card-footer">
+          <div class="badge-row"><a class="badge" href="/blog/topics/wallets/">Wallets</a><a class="badge" href="/blog/topics/privacy-and-technology/">Privacy &amp; Technology</a></div>
+          <a class="text-link" href="/blog/one-click-wallet-installation-automation-script/" aria-label="Read One-Click Wallet Installation: Automation Script">Read article</a>
+        </div>
+      </div>
+    </article>
+      <article class="blog-card">
+      <a class="blog-card-media" href="/blog/pirate-chain-may-update/" aria-hidden="true" tabindex="-1">
+        <img src="https://media.piratechain.com/blog/pirate-chain-may-update/pirate-chain-may-update-cover.webp" alt="" width="1280" height="715" loading="lazy" decoding="async">
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-meta-row">
+          <time datetime="2020-06-12">June 12, 2020</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>11 min read</span>
+        </div>
+        <h2><a href="/blog/pirate-chain-may-update/">Pirate Chain May Update</a></h2>
+        <p class="blog-card-excerpt">In May, Pirate released a mobile wallet for payments between shielded addresses. Contributors also reported on the I2P fundraiser and a point-of-sale system.</p>
+        <div class="blog-card-footer">
+          <div class="badge-row"><a class="badge" href="/blog/topics/wallets/">Wallets</a><a class="badge" href="/blog/topics/privacy-and-technology/">Privacy &amp; Technology</a></div>
+          <a class="text-link" href="/blog/pirate-chain-may-update/" aria-label="Read Pirate Chain May Update">Read article</a>
+        </div>
+      </div>
+    </article>
+      <article class="blog-card">
+      <a class="blog-card-media" href="/blog/watch-our-latest-promo-video/" aria-hidden="true" tabindex="-1">
+        <img src="https://media.piratechain.com/blog/watch-our-latest-promo-video/watch-our-latest-promo-video-cover.webp" alt="" width="1274" height="717" loading="lazy" decoding="async">
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-meta-row">
+          <time datetime="2020-04-25">April 25, 2020</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>1 min read</span>
+        </div>
+        <h2><a href="/blog/watch-our-latest-promo-video/">Watch the latest Pirate Chain promo video</a></h2>
+        <p class="blog-card-excerpt">In just over a minute, the team introduces shielded payments, the idea of an anonymity set and the role of delayed proof of work in protecting Pirate Chain.</p>
+        <div class="blog-card-footer">
+          <div class="badge-row"><a class="badge" href="/blog/topics/privacy-and-technology/">Privacy &amp; Technology</a></div>
+          <a class="text-link" href="/blog/watch-our-latest-promo-video/" aria-label="Read Watch the latest Pirate Chain promo video">Read article</a>
+        </div>
+      </div>
+    </article>
+      <article class="blog-card">
+      <a class="blog-card-media" href="/blog/pirate-chain-february-2020-update/" aria-hidden="true" tabindex="-1">
+        <img src="https://media.piratechain.com/blog/pirate-chain-february-2020-update/pirate-chain-february-2020-update-cover.webp" alt="" width="1280" height="715" loading="lazy" decoding="async">
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-meta-row">
+          <time datetime="2020-03-01">March 1, 2020</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>13 min read</span>
+        </div>
+        <h2><a href="/blog/pirate-chain-february-2020-update/">Pirate Chain February 2020 Update</a></h2>
+        <p class="blog-card-excerpt">At block 777,770, the reward fell from 128 ARRR to 64. February also saw a revised white paper and translations of Pirate’s homepage into 20 languages.</p>
+        <div class="blog-card-footer">
+          <div class="badge-row"><a class="badge" href="/blog/topics/privacy-and-technology/">Privacy &amp; Technology</a></div>
+          <a class="text-link" href="/blog/pirate-chain-february-2020-update/" aria-label="Read Pirate Chain February 2020 Update">Read article</a>
+        </div>
+      </div>
+    </article>
+      <article class="blog-card">
+      <a class="blog-card-media" href="/blog/blockchain-privacy-security-adoption-alliance/" aria-hidden="true" tabindex="-1">
+        <img src="https://media.piratechain.com/blog/blockchain-privacy-security-adoption-alliance/blockchain-privacy-security-adoption-cover.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-meta-row">
+          <time datetime="2020-02-12">February 12, 2020</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>3 min read</span>
+        </div>
+        <h2><a href="/blog/blockchain-privacy-security-adoption-alliance/">The Blockchain Privacy, Security &amp; Adoption Alliance</a></h2>
+        <p class="blog-card-excerpt">Pirate Chain, Turtle Network, Sentinel and Ether-1 formed the BPSAA to share expertise and help their software work together across networks.</p>
+        <div class="blog-card-footer">
+          <div class="badge-row"><a class="badge" href="/blog/topics/security/">Security</a><a class="badge" href="/blog/topics/privacy-and-technology/">Privacy &amp; Technology</a></div>
+          <a class="text-link" href="/blog/blockchain-privacy-security-adoption-alliance/" aria-label="Read The Blockchain Privacy, Security &amp; Adoption Alliance">Read article</a>
+        </div>
+      </div>
+    </article>
+      <article class="blog-card">
+      <a class="blog-card-media" href="/blog/pirate-operating-system-1-0-ghostship-os/" aria-hidden="true" tabindex="-1">
+        <img src="https://media.piratechain.com/blog/pirate-operating-system-1-0-ghostship-os/pirate-operating-system-1-0-ghostship-os-cover.webp" alt="" width="1040" height="555" loading="lazy" decoding="async">
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-meta-row">
+          <time datetime="2019-12-20">December 20, 2019</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>3 min read</span>
+        </div>
+        <h2><a href="/blog/pirate-operating-system-1-0-ghostship-os/">Pirate Operating System 1.0: Ghostship OS</a></h2>
+        <p class="blog-card-excerpt">What happens to privacy outside the wallet? The first release of GhostShip OS used openSUSE as its base and included Tor and support for commercial VPNs.</p>
+        <div class="blog-card-footer">
+          <div class="badge-row"><a class="badge" href="/blog/topics/wallets/">Wallets</a><a class="badge" href="/blog/topics/ecosystem-and-merchants/">Ecosystem &amp; Merchants</a></div>
+          <a class="text-link" href="/blog/pirate-operating-system-1-0-ghostship-os/" aria-label="Read Pirate Operating System 1.0: Ghostship OS">Read article</a>
+        </div>
+      </div>
+    </article>
+      <article class="blog-card">
+      <a class="blog-card-media" href="/blog/pirate-chain-november-update/" aria-hidden="true" tabindex="-1">
+        <img src="https://media.piratechain.com/blog/pirate-chain-november-update/pirate-chain-november-update-cover.webp" alt="" width="1280" height="692" loading="lazy" decoding="async">
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-meta-row">
+          <time datetime="2019-12-09">December 9, 2019</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>5 min read</span>
+        </div>
+        <h2><a href="/blog/pirate-chain-november-update/">Pirate Chain November Update</a></h2>
+        <p class="blog-card-excerpt">At the Pirates Week festival in the Cayman Islands, the team went door to door to ask local merchants about privacy and accepting ARRR at checkout.</p>
+        <div class="blog-card-footer">
+          <div class="badge-row"><a class="badge" href="/blog/topics/wallets/">Wallets</a><a class="badge" href="/blog/topics/ecosystem-and-merchants/">Ecosystem &amp; Merchants</a></div>
+          <a class="text-link" href="/blog/pirate-chain-november-update/" aria-label="Read Pirate Chain November Update">Read article</a>
+        </div>
+      </div>
+    </article>
+      <article class="blog-card">
+      <a class="blog-card-media" href="/blog/pirate-chain-update/" aria-hidden="true" tabindex="-1">
+        <img src="https://media.piratechain.com/blog/pirate-chain-update/pirate-chain-update-cover.webp" alt="" width="1136" height="387" loading="lazy" decoding="async">
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-meta-row">
+          <time datetime="2019-11-12">November 12, 2019</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>10 min read</span>
+        </div>
+        <h2><a href="/blog/pirate-chain-update/">Pirate Chain Update of August-October</a></h2>
+        <p class="blog-card-excerpt">From August through October, contributors explored privacy beyond payments with Pirate OS and a new education channel, alongside work on wallets and zAtomicDex.</p>
+        <div class="blog-card-footer">
+          <div class="badge-row"><a class="badge" href="/blog/topics/wallets/">Wallets</a><a class="badge" href="/blog/topics/exchanges-and-swaps/">Exchanges &amp; Swaps</a></div>
+          <a class="text-link" href="/blog/pirate-chain-update/" aria-label="Read Pirate Chain Update of August-October">Read article</a>
+        </div>
+      </div>
+    </article>
+      <article class="blog-card">
+      <a class="blog-card-media" href="/blog/citex-and-escodex-list-pirate-arrr/" aria-hidden="true" tabindex="-1">
+        <img src="https://media.piratechain.com/blog/citex-and-escodex-list-pirate-arrr/citex-and-escodex-list-pirate-arrr-cover.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-meta-row">
+          <time datetime="2019-04-26">April 26, 2019</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>3 min read</span>
+        </div>
+        <h2><a href="/blog/citex-and-escodex-list-pirate-arrr/">Citex and Escodex list Pirate (ARRR)</a></h2>
+        <p class="blog-card-excerpt">Supporting shielded addresses took extra work for exchanges. In April 2019, Citex integrated ARRR on its own initiative and charged Pirate no listing fee.</p>
+        <div class="blog-card-footer">
+          <div class="badge-row"><a class="badge" href="/blog/topics/exchanges-and-swaps/">Exchanges &amp; Swaps</a><a class="badge" href="/blog/topics/privacy-and-technology/">Privacy &amp; Technology</a></div>
+          <a class="text-link" href="/blog/citex-and-escodex-list-pirate-arrr/" aria-label="Read Citex and Escodex list Pirate (ARRR)">Read article</a>
+        </div>
+      </div>
+    </article>
+      <article class="blog-card">
+      <a class="blog-card-media" href="/blog/notary-node-elections-2019-your-vote-for-pirate/" aria-hidden="true" tabindex="-1">
+        <img src="https://media.piratechain.com/blog/notary-node-elections-2019-your-vote-for-pirate/notary-node-elections-2019-your-vote-for-cover.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-meta-row">
+          <time datetime="2019-04-10">April 10, 2019</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>5 min read</span>
+        </div>
+        <h2><a href="/blog/notary-node-elections-2019-your-vote-for-pirate/">Notary Node Elections 2019 - Your vote for Pirate</a></h2>
+        <p class="blog-card-excerpt">FishyGuts and MrLynch stood for Komodo notary node seats in Europe and North America. MrLynch talks about his reasons for running and his choice of hardware.</p>
+        <div class="blog-card-footer">
+          <div class="badge-row"><a class="badge" href="/blog/topics/mining/">Mining</a><a class="badge" href="/blog/topics/privacy-and-technology/">Privacy &amp; Technology</a></div>
+          <a class="text-link" href="/blog/notary-node-elections-2019-your-vote-for-pirate/" aria-label="Read Notary Node Elections 2019 - Your vote for Pirate">Read article</a>
+        </div>
+      </div>
+    </article>
+      <article class="blog-card">
+      <a class="blog-card-media" href="/blog/full-speed-ahead-the-first-sapling-specific-privacy-chain-is-here/" aria-hidden="true" tabindex="-1">
+        <img src="https://media.piratechain.com/blog/full-speed-ahead-the-first-sapling-specific-privacy-chain-is-here/full-speed-ahead-the-first-sapling-specific-cover.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-meta-row">
+          <time datetime="2018-12-18">December 18, 2018</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>ParrotGotMeEye</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>4 min read</span>
+        </div>
+        <h2><a href="/blog/full-speed-ahead-the-first-sapling-specific-privacy-chain-is-here/">Full Speed Ahead - The First Sapling Specific Privacy Chain is Here</a></h2>
+        <p class="blog-card-excerpt">The move from Sprout to Sapling aimed to speed up shielded payments. This 2018 FAQ explains how holders identified old addresses and moved funds using ZMIGRATE.</p>
+        <div class="blog-card-footer">
+          <div class="badge-row"><a class="badge" href="/blog/topics/ironwood-and-upgrades/">Ironwood &amp; Upgrades</a><a class="badge" href="/blog/topics/privacy-and-technology/">Privacy &amp; Technology</a></div>
+          <a class="text-link" href="/blog/full-speed-ahead-the-first-sapling-specific-privacy-chain-is-here/" aria-label="Read Full Speed Ahead - The First Sapling Specific Privacy Chain is Here">Read article</a>
+        </div>
+      </div>
+    </article>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <img src="/assets/img/pirate-p.svg" alt="" width="28" height="28" loading="lazy">
+            <span>Pirate Chain</span>
+          </a>
+          <p>Open-source, proof-of-work privacy cryptocurrency enforcing mandatory shielded transactions with zk-SNARKs, the Ironwood shielded pool, and dPoW 51% attack protection.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Network</h3>
+          <ul>
+            <li><a href="/technology/">Privacy Architecture</a></li>
+            <li><a href="/ironwood/">Ironwood Upgrade</a></li>
+            <li><a href="/mining/">Mining &amp; Tokenomics</a></li>
+            <li><a href="/faq/">FAQ</a></li>
+            <li><a href="https://explorer.piratechain.com/" target="_blank" rel="noopener noreferrer">Block Explorer</a></li>
+            <li><a href="https://pirate.watch" target="_blank" rel="noopener noreferrer">Network Monitor</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Wallets &amp; Swaps</h3>
+          <ul>
+            <li><a href="/wallets/#stashi">Stashi Wallet</a></li>
+            <li><a href="/wallets/#treasure-chest">Treasure Chest</a></li>
+            <li><a href="/wallets/#cli">Pirate CLI &amp; Paper</a></li>
+            <li><a href="/exchanges/">Buy &amp; Swap ARRR</a></li>
+            <li><a href="/exchanges/#varrr">vARRR Bridge</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Compare &amp; Ecosystem</h3>
+          <ul>
+            <li><a href="/blog/">Blog &amp; Updates</a></li>
+            <li><a href="/comparisons/pirate-chain-vs-monero/">Pirate Chain vs Monero</a></li>
+            <li><a href="/comparisons/pirate-chain-vs-zcash/">Pirate Chain vs Zcash</a></li>
+            <li><a href="/ecosystem/">Merchants &amp; Ecosystem</a></li>
+            <li><a href="/donate/">Donate &amp; Crowdfunding</a></li>
+            <li><a href="https://github.com/PirateNetwork/pirate-docs/blob/master/assets/whitepaper/Pirate_Chain_White_Paper.pdf" target="_blank" rel="noopener noreferrer">Whitepaper (PDF)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Project &amp; Legal</h3>
+          <ul>
+            <li><a href="/about/">About Pirate Chain</a></li>
+            <li><a href="/contact/">Contact &amp; Security</a></li>
+            <li><a href="/brand/">Brand &amp; Press Kit</a></li>
+            <li><a href="/privacy/">Privacy Policy</a></li>
+            <li><a href="/terms/">Terms of Use</a></li>
+            <li><a href="https://github.com/PirateNetwork" target="_blank" rel="noopener noreferrer">GitHub Organization</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-motto">
+          <img src="/assets/img/pirate.svg" alt="" width="24" height="24" loading="lazy">
+          <span>Privacy is a human right. Fair launch since August 29, 2018.</span>
+        </div>
+
+        <div class="footer-credit">Website crafted by <a href="https://techloverhd.com/" target="_blank" rel="nofollow noopener">TechLoverHD</a></div>
+
+        <div class="footer-socials" aria-label="Official community channels">
+          <a href="https://github.com/PirateNetwork" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on GitHub">
+            <img src="/assets/img/icons/github.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="/discord/" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on Discord">
+            <img src="/assets/img/icons/discord.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="https://t.me/piratechain" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on Telegram">
+            <img src="/assets/img/icons/telegram.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="https://x.com/PirateChain" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on X">
+            <img src="/assets/img/icons/x-twitter.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="https://www.youtube.com/@PirateChain" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on YouTube">
+            <img src="/assets/img/icons/youtube-play.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="/assets/js/main.js"></script>
+</body>
+</html>

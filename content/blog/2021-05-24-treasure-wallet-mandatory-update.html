@@ -1,0 +1,72 @@
+---
+{
+  "id": "2021-05-24-treasure-wallet-mandatory-update",
+  "slug": "treasure-wallet-mandatory-update",
+  "title": "Mandatory Update For The Treasure Chest Wallet",
+  "date": "2021-05-24",
+  "author": "KOSIUS",
+  "topics": [
+    "Ironwood & Upgrades",
+    "Wallets",
+    "Privacy & Technology"
+  ],
+  "excerpt": "Treasure Chest 5.1.1 prepared full nodes for the dPoW Season 5 hard fork. This June 2021 deadline applied to full nodes only.",
+  "metaDescription": "Treasure Chest 5.1.1 prepared full nodes for the dPoW Season 5 hard fork. This June 2021 deadline applied to full nodes only.",
+  "cover": "blog/treasure-wallet-mandatory-update/treasure-wallet-mandatory-update-cover.webp",
+  "coverAlt": "Mandatory Update",
+  "source": "wordpress",
+  "archived": true
+}
+---
+<img src="media://blog/treasure-wallet-mandatory-update/mandatory-update.webp" alt="Mandatory Update">
+<p>Please note that there is a mandatory update of the full node Treasure Chest wallet. You have to update your <a href="https://piratechain.com/wallets/#full-node-wallet" rel="noopener noreferrer">Treasure Chest</a> wallet by <strong>June 14th 2021</strong> or risk problems.</p>
+<p>Also note that running this version will trigger a rescan on the first launch. This is Version 5.1.1, Signed Release, part of the dPow Season 5 Hardfork.</p>
+<p>The Lite Wallet and Mobile Wallet users <strong>don't have to update</strong> anything.</p>
+<h3>Bug Fixes:</h3>
+<ul>
+<li>Fixed the date shown on transactions</li>
+<li>Fixed the watch-only status shown on transactions</li>
+<li>Fixed an issue causing inconsistent data being displayed on the receive tab</li>
+<li>Fixed bdb deadlocks</li>
+<li>Fixed building QT on cli builds</li>
+<li>Updated QT download link</li>
+</ul>
+<h3>New Features:</h3>
+<ul>
+<li>Diversified addresses</li>
+<li>Added a new mapAddressTxids to keep track of all wallet addresses and the transactions they were used in.</li>
+<li>Added note value and address to the sapling note data stored on each wallet transaction</li>
+<li>Added support for Atomic Swaps via AtomicDex</li>
+<li>Added ivk and ovk to ArchiveTxPoint to increase rpc speeds</li>
+</ul>
+<p><code>◦ Triggers a wallet rescan</code></p>
+<ul>
+<li>Added block height on Activating best chain UI notifications</li>
+</ul>
+<h3>Feature Revisions:</h3>
+<ul>
+<li>Themes - Added 7 new, removed 1</li>
+<li>Optimized z_listunspent</li>
+<li>Revised z_getnewaddress to return a diversified address</li>
+<li>Added z_getnewaddresskey to return a new address with a new key</li>
+<li>Revised balance inquires to use the newly created value in the sapling note data</li>
+<li>Revised zs_listreceivedbyaddress, zs_listsentbyaddress, zs_listspentbyaddress and getalldata to use the newly created mapAddressTxids, and ArchiveTxPoint ivks and ovks.</li>
+<li>Revised how balances are tracked on the receive tab of the GUI for better response time.</li>
+<li>Disabled sprout address balance/transaction reporting</li>
+<li>Disabled sprout key imported</li>
+<li>Disabled sprout keys being loaded from the wallet.dat file</li>
+<li>Update Berkeley Database to 6.2.32</li>
+<li>Set transaction expiry heights on sweep and consolidation transactions</li>
+<li>Optimized Sweep and Consolidation functions for large quantities of addresses</li>
+<li>Updated gcc@6 to gcc@8 in mac builds instructions</li>
+<li>Added PIRATEversion to getinfo rpc</li>
+<li>Removed pre-Groth sprout keys</li>
+<li>Updated param file download locations</li>
+<li>Updated addnodes</li>
+</ul>
+<h3>Download here:</h3>
+<p><a href="https://piratechain.com/wallets/#full-node-wallet" rel="noopener noreferrer">https://piratechain.com/wallets/#full-node-wallet</a></p>
+<h3>Watch the video:</h3>
+<p class="article-video"><a href="https://www.youtube.com/watch?v=K9cUKo7f3Ks" rel="noopener noreferrer">Official Pirate Chain: How To Update The Treasure Chest Wallet to Version 5.1.1</a></p>
+<figure><a href="https://piratechain.com/wallets/#full-node-wallet" rel="noopener noreferrer"><img src="media://blog/treasure-wallet-mandatory-update/treasure-chest.webp" alt="Treasure Chest"></a></figure>
+<p><br></p>

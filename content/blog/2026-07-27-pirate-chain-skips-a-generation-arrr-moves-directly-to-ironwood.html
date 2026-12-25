@@ -1,0 +1,41 @@
+---
+{
+  "id": "2026-07-27-pirate-chain-skips-a-generation-arrr-moves-directly-to-ironwood",
+  "slug": "pirate-chain-skips-a-generation-arrr-moves-directly-to-ironwood",
+  "title": "Pirate Chain Skips a Generation: ARRR Moves Directly to Ironwood",
+  "date": "2026-07-27",
+  "author": "KOSIUS",
+  "topics": [
+    "Ironwood & Upgrades",
+    "Privacy & Technology"
+  ],
+  "excerpt": "The development team explains why it chose Ironwood for the next network upgrade and how the change fits into the planned dPoW update.",
+  "metaDescription": "The development team explains why it chose Ironwood for the next network upgrade and how the change fits into the planned dPoW update.",
+  "cover": "blog/pirate-chain-skips-a-generation-arrr-moves-directly-to-ironwood/pirate-chain-skips-a-generation-arrr-moves-cover.webp",
+  "coverAlt": "Pirate Chain Skips a Generation: ARRR Moves Directly to Ironwood",
+  "source": "wordpress",
+  "archived": false
+}
+---
+<p>Pirate Chain (ARRR) is bypassing <a href="https://electriccoin.co/blog/technical-explainer-halo-on-zcash/" rel="noopener noreferrer">Orchard</a> entirely and building directly on <a href="https://tachyon.z.cash/blog/detecting-counterfeiting-in-zcash/" rel="noopener noreferrer">Ironwood</a>, Zcash's newest shielded pool, and the first to ship alongside a machine-checked formal verification of its own circuit design. It's an unusual move in crypto: skip a full generation of privacy technology and launch on the version that's already had its hardest problems solved first.</p>
+<img src="media://blog/pirate-chain-skips-a-generation-arrr-moves-directly-to-ironwood/ironwood-protocol-lineage-subset-font.webp" alt="ironwood protocol lineage subset font">
+<h2>Built on the Most Verified Privacy Protocol Available</h2>
+<p>Ironwood replaces the aging trusted-setup model Pirate Chain has relied on since launch. <a href="https://piratechain.com/whitepaper/" rel="noopener noreferrer">Sapling</a>, like most zk-SNARK systems of its era, required a one-time <a href="https://electriccoin.co/blog/technical-explainer-halo-on-zcash/" rel="noopener noreferrer">trusted setup ceremony</a>: a security assumption the network has carried since 2018. Ironwood runs on the Halo2 proving system, which needs no trusted setup at all. That's not an upgrade to the old ceremony; it's the removal of that assumption entirely.</p>
+<p>Ironwood also introduces quantum-recoverability commitments (via <a href="https://zips.z.cash/zip-2005" rel="noopener noreferrer">ZIP 2005</a>), positioning Pirate Chain's shielded pool against threats that don't exist yet, rather than the ones that already do.</p>
+<p>And unlike any previous Pirate Chain upgrade, Ironwood's circuit design is backed by <a href="https://tachyon.z.cash/blog/detecting-counterfeiting-in-zcash/" rel="noopener noreferrer">formal verification</a>: a machine-checked mathematical proof that the implementation matches its specification, line for line.</p>
+<blockquote>&quot;The new Ironwood pool comes with formal verification, achieving a machine-checked mathematical proof that verifies the soundness of the circuit design against its specification. This provides certainty against the existence of unknown counterfeiting bugs.&quot;</blockquote>
+<blockquote><em><strong>- </strong></em><a href="https://piratechain.com/team" rel="noopener noreferrer"><em><strong>Oswald</strong></em></a><em><strong>, Engineering Team, Pirate Chain</strong></em></blockquote>
+<h2>Why Skip Orchard</h2>
+<p>Orchard was Zcash's prior-generation shielded pool. Earlier this year, an <a href="https://shieldedlabs.net/the-orchard-counterfeiting-vulnerability/" rel="noopener noreferrer">independent audit commissioned by Shielded Labs</a> uncovered a flaw in Orchard's proof circuit and the Zcash ecosystem patched it within days. <a href="/blog/pirate-chain-arrr-not-affected-by-critical-zcash-orchard-vulnerability/" rel="noopener noreferrer">Pirate Chain was never exposed</a> because the affected code never existed anywhere in Pirate Chain's codebase, and no ARRR funds were ever at risk.</p>
+<p>Rather than adopt Orchard and inherit a pool that had already needed a patch, Pirate Chain's engineering team waited for the ecosystem's audit and verification process to run its course. Ironwood is the result: the same Halo2 foundation, rebuilt with formal verification and a fresh, independently reviewed circuit.</p>
+<img src="media://blog/pirate-chain-skips-a-generation-arrr-moves-directly-to-ironwood/ironwood-comp-chart-subset-font-final-1.webp" alt="ironwood comp chart subset font final 1">
+<h2>One Hardfork, Two Upgrades</h2>
+<p>Pirate Chain will activate Ironwood and roll out a planned <a href="https://komodoplatform.com/en/docs/start-here/core-technology-discussions/delayed-proof-of-work/" rel="noopener noreferrer">dPoW update</a> in a single combined hardfork, one coordinated network upgrade instead of two separate disruptions. The engineering team is targeting activation in the coming months, with a specific date to follow as testing wraps up.</p>
+<h2>Follow the Build</h2>
+<p><a href="https://github.com/PirateNetwork/pirate" rel="noopener noreferrer">Development is already underway</a>. Updates on Ironwood integration, testnet milestones, and the hardfork date will be posted to the roadmap as they're confirmed. Join the conversation and get updates first in <a href="https://piratechain.com/discord" rel="noopener noreferrer">Pirate Chain's Discord</a>.</p>
+<h2>About Pirate Chain</h2>
+<p>Pirate Chain (ARRR) is a privacy-focused cryptocurrency built on <a href="https://www.investopedia.com/terms/z/zksnark.asp" rel="noopener noreferrer">zk-SNARK technology</a>, offering always-shielded transactions with no optional transparency. Launched in 2018, Pirate Chain is moving to Ironwood to become one of the only privacy coins running a fully trustless, formally verified shielded pool. For more information, visit <a href="https://piratechain.com/" rel="noopener noreferrer">piratechain.com</a>.</p>
+<h2>Media Contact</h2>
+<p><a href="mailto:business@piratechain.com" rel="noopener noreferrer">business@piratechain.com</a></p>
+<h2>Article Credits</h2>
+<p>☑️<a href="https://piratechain.com/team/" rel="noopener noreferrer">Øswald</a> ☑️ <a href="https://x.com/AmyVoluntary" rel="noopener noreferrer">AmyV</a> ☑️ <a href="https://x.com/QuirkyRobots" rel="noopener noreferrer">QuirkyRobots</a></p>

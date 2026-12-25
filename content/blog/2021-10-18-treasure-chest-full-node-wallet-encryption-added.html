@@ -1,0 +1,42 @@
+---
+{
+  "id": "2021-10-18-treasure-chest-full-node-wallet-encryption-added",
+  "slug": "treasure-chest-full-node-wallet-encryption-added",
+  "title": "Treasure Chest Full Node Wallet Encryption Added",
+  "date": "2021-10-18",
+  "author": "KOSIUS",
+  "topics": [
+    "Wallets",
+    "Privacy & Technology"
+  ],
+  "excerpt": "Treasure Chest 5.3.0 added full wallet encryption and let users name their shielded address accounts. The release notes also cover interface changes and bug fixes.",
+  "metaDescription": "Treasure Chest 5.3.0 added full wallet encryption and let users name their shielded address accounts. The release notes also cover interface changes and...",
+  "cover": "blog/treasure-chest-full-node-wallet-encryption-added/treasure-chest-full-node-wallet-encryption-cover.webp",
+  "coverAlt": "Wallet Encryption",
+  "source": "wordpress",
+  "archived": true
+}
+---
+<img src="media://blog/treasure-chest-full-node-wallet-encryption-added/wallet-encryption.webp" alt="Wallet Encryption">
+<p>The Pirate Chain development team led by Forge has been working hard the past 6 months to release the newest version of the <strong>Treasure Chest</strong> full node wallet aka <strong>v.5.3.0</strong>.</p>
+<h3>What's New</h3>
+<p>The full node wallet now has the following features:</p>
+<h4>Full Wallet Encryption</h4>
+<p>Every record stored in the wallet.dat for Pirate Chain can be fully encrypted. The current standard inherited from upstream bitcoin/zcash is to just encrypt the spending keys while using the full viewing key and incoming viewing keys as indexes for various objects. This protects your coins from being spent if your wallet.dat is compromised, but not your privacy.</p>
+<p>While wallet encryption isn't officially supported by zcash, the current implementation would leave enough of the keys exposed so that if an adversary were to get a hold of your wallet they could track all your transactional history. Pirate Chain revised the encryption protocol to encrypt every key, spending or otherwise, every transaction, every piece of metadata. Nothing was left unencrypted that could provide any person or agency information about your ARRR holdings or spending habits.</p>
+<h4>Z-Address Account Naming</h4>
+<p>Z-Address Account Naming has been included in the GUI. So now instead of the type &quot;z-sapling&quot; showing for every z-address, users can replace this with a custom name making it easier to keep track of their holdings. A custom name can be added when creating a new address, or by editing any existing z-address on the receive tab.</p>
+<h3>Other Updates</h3>
+<ul>
+<li>Updated openssl to version 1.1.1k</li>
+<li>Updated to deleteTx to make the wallet less memory-intensive</li>
+<li>Updated to deleteTx to remove deleted transactions from the internal spend maps</li>
+</ul>
+<h3>Bug Fixes</h3>
+<ul>
+<li>Fixed bug that could cause the wallet to crash while loading</li>
+<li>Fixed bug that caused z_sign_offline to fail.</li>
+</ul>
+<p>Note: There will be a Bounty of 500 ARRR for anyone who is able to break the wallet.dat encryption, the bounty will be increased by 100 ARRR weekly.</p>
+<h3>Download link</h3>
+<p><a href="https://piratechain.com/wallets/#full-node-wallet" rel="noopener noreferrer">https://piratechain.com/wallets/#full-node-wallet</a></p>

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pirate Chain October 2026 Ironwood Upgrade & Pool Guide</title>
+  <meta name="description" content="Everything about the Pirate Chain October 2026 Ironwood upgrade: why ARRR skipped Orchard for the Ironwood shielded pool, dPoW updates, and wallet steps.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://piratechain.com/ironwood/">
+  <meta name="theme-color" content="#101111">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pirate Chain">
+  <meta property="og:title" content="Pirate Chain October 2026 Ironwood Upgrade & Pool Guide">
+  <meta property="og:description" content="Everything about the Pirate Chain October 2026 Ironwood upgrade: why ARRR skipped Orchard for the Ironwood shielded pool, dPoW updates, and wallet steps.">
+  <meta property="og:url" content="https://piratechain.com/ironwood/">
+  <meta property="og:image" content="https://piratechain.com/assets/img/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@PirateChain">
+  <meta name="twitter:title" content="Pirate Chain October 2026 Ironwood Upgrade & Pool Guide">
+  <meta name="twitter:description" content="Everything about the Pirate Chain October 2026 Ironwood upgrade: why ARRR skipped Orchard for the Ironwood shielded pool, dPoW updates, and wallet steps.">
+  <meta name="twitter:image" content="https://piratechain.com/assets/img/og-default.png">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/pirate-favicon.svg">
+  <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/ibm-plex-mono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://piratechain.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ironwood Upgrade",
+          "item": "https://piratechain.com/ironwood/"
+        }
+      ]
+    },
+    {
+      "@type": "TechArticle",
+      "headline": "Pirate Chain October 2026 Ironwood Upgrade Guide",
+      "description": "Technical guide to the October 3, 2026 Pirate Chain Ironwood shielded pool upgrade, why ARRR skipped Orchard, dPoW improvements, and Sapling migration.",
+      "author": {
+        "@type": "Organization",
+        "name": "Pirate Chain"
+      },
+      "datePublished": "2026-10-03",
+      "dateModified": "2026-12-09",
+      "mainEntityOfPage": "https://piratechain.com/ironwood/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why did Pirate Chain skip Orchard and move directly to Ironwood?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Skipping Orchard allowed Pirate Chain engineers to avoid maintaining an intermediate legacy pool and move directly to the modern Ironwood shielded pool alongside a coordinated dPoW consensus update on October 3, 2026."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are my existing Sapling zs1 ARRR coins safe after Ironwood?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Existing Sapling pool funds remain spendable and under your control. Upgrading to Stashi Wallet or Treasure Chest v6+ lets you migrate your balance into a native Ironwood pirate1 address on your own schedule."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/" aria-label="Pirate Chain home">
+        <img src="/assets/img/pirate-p.svg" alt="" width="28" height="28">
+        <span>Pirate Chain</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="/wallets/">Wallets</a>
+        <a href="/technology/">Technology</a>
+        <a href="/exchanges/">Buy & Swap</a>
+        <a href="/mining/">Mining</a>
+        <a href="/ironwood/" aria-current="page">Ironwood</a>
+        <a href="/ecosystem/">Ecosystem</a>
+        <a href="/blog/">Blog</a>
+        <a href="/donate/">Donate</a>
+      </nav>
+
+      <div class="header-cta">
+        <a class="button button-gold button-sm" href="/wallets/">Get Wallet</a>
+      </div>
+
+      <details class="mobile-nav">
+        <summary aria-label="Toggle navigation menu">
+          <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </summary>
+        <nav class="mobile-nav-panel" aria-label="Mobile navigation">
+          <a href="/wallets/">Wallets</a>
+          <a href="/technology/">Technology</a>
+          <a href="/exchanges/">Buy & Swap</a>
+          <a href="/mining/">Mining</a>
+          <a href="/ironwood/" aria-current="page">Ironwood</a>
+          <a href="/ecosystem/">Ecosystem</a>
+          <a href="/blog/">Blog</a>
+          <a href="/donate/">Donate</a>
+          <div class="mobile-nav-divider" aria-hidden="true"></div>
+          <a href="/comparisons/pirate-chain-vs-monero/">ARRR vs Monero</a>
+          <a href="/comparisons/pirate-chain-vs-zcash/">ARRR vs Zcash</a>
+          <a class="button button-gold button-sm" href="/wallets/">Download Wallet</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+  <section class="page-hero">
+    <div class="shell">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Ironwood Upgrade</span>
+      </nav>
+      <span class="kicker">Protocol Milestone: October 3, 2026</span>
+      <h1>Pirate Chain October 2026 Ironwood Upgrade</h1>
+      <p class="lead">On October 3, 2026, Pirate Chain activated the Ironwood shielded pool and a coordinated Delayed Proof of Work (dPoW) upgrade in one clean hardfork, skipping Orchard completely.</p>
+      <div class="page-hero-meta">
+        <span class="badge badge-ok">Activated October 3, 2026</span>
+        <span class="badge badge-gold">Native pirate1... Shielded Addresses</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="why-ironwood-title">
+    <div class="shell stack-lg">
+      <div class="section-head">
+        <div class="section-head-copy">
+          <span class="kicker">Architecture Decision</span>
+          <h2 id="why-ironwood-title">Why Pirate Chain Skipped Orchard for Ironwood</h2>
+        </div>
+        <p>Every extra shielded pool splits the anonymity set and multiplies consensus maintenance. Jumping directly to Ironwood kept the protocol clean and unified.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <img class="card-icon" src="/assets/img/pools/ironwood.svg" alt="Ironwood shielded pool icon" width="44" height="44" loading="lazy">
+          <h3>Single Modern Upgrade Path</h3>
+          <p>Instead of pushing wallets, exchanges, and mining pools through two separate transitions (Sapling to Orchard, then Orchard to Ironwood), Pirate Chain standardized directly on the Ironwood shielded pool in one coordinated release.</p>
+        </article>
+
+        <article class="card">
+          <img class="card-icon" src="/assets/img/icons/dpow-gold.svg" alt="Delayed Proof of Work consensus icon" width="44" height="44" loading="lazy">
+          <h3>Unified dPoW Consensus Update</h3>
+          <p>Shipping the planned Komodo dPoW notarization upgrades in the same October 3, 2026 hardfork cut coordination friction for node operators and hardened 51% attack protection across the entire chain.</p>
+        </article>
+
+        <article class="card">
+          <img class="card-icon" src="/assets/img/stashi/stashi-gold-mark.svg" alt="Stashi Wallet Supernova Sync icon" width="44" height="44" loading="lazy">
+          <h3>Built for Supernova Sync</h3>
+          <p>Ironwood pairs directly with Stashi Wallet's Supernova Sync engine and hardened lightwallet server privacy, delivering fast mobile and desktop syncing without leaking transaction metadata.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-alt" aria-labelledby="holders-title">
+    <div class="shell stack-lg">
+      <div class="section-head">
+        <div class="section-head-copy">
+          <span class="kicker">Holder Checklist</span>
+          <h2 id="holders-title">What Sapling Holders Need to Know</h2>
+        </div>
+        <p>Your legacy <code>zs1...</code> funds are safe and spendable. Follow four clear steps to migrate on your own schedule.</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <h3>Safe Upgrade Steps</h3>
+          <ol>
+            <li><strong>Back up before upgrading:</strong> Verify your 24-word seed phrase or encrypted <code>wallet.dat</code> offline before installing any update.</li>
+            <li><strong>Install verified Ironwood software:</strong> Download the latest <a href="/wallets/#stashi">Stashi Wallet</a> or <a href="/wallets/#treasure-chest">Treasure Chest v6+</a> and verify SHA-256 checksums and GPG signatures.</li>
+            <li><strong>Legacy Pirate Wallet Lite users:</strong> If restoring an older light wallet seed, run <a href="/wallets/#recovery">Pirate Wallet Lite Recovery</a> offline to extract keys cleanly.</li>
+            <li><strong>Move to a <code>pirate1...</code> address:</strong> Send your Sapling balance to your new Ironwood address inside your upgraded wallet to join the active Ironwood anonymity set.</li>
+          </ol>
+        </article>
+
+        <article class="card">
+          <h3>Key Operational Notes</h3>
+          <ul>
+            <li><strong>No forced panic deadline:</strong> Existing Sapling outputs remain valid under consensus while the ecosystem transitions to Ironwood.</li>
+            <li><strong>Watch for fake migration portals:</strong> Pirate Chain never asks you to enter a seed phrase on a website or connect a browser extension to "claim" Ironwood coins.</li>
+            <li><strong>Pools &amp; merchants:</strong> Mining pools and Pirate BTCPay servers running <code>pirate</code> v6+ support Ironwood payouts natively.</li>
+          </ul>
+          <div class="card-actions">
+            <a class="button button-gold button-sm" href="/wallets/">Download Ironwood-Ready Wallets</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <img src="/assets/img/pirate-p.svg" alt="" width="28" height="28" loading="lazy">
+            <span>Pirate Chain</span>
+          </a>
+          <p>Open-source, proof-of-work privacy cryptocurrency enforcing mandatory shielded transactions with zk-SNARKs, the Ironwood shielded pool, and dPoW 51% attack protection.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Network</h3>
+          <ul>
+            <li><a href="/technology/">Privacy Architecture</a></li>
+            <li><a href="/ironwood/">Ironwood Upgrade</a></li>
+            <li><a href="/mining/">Mining &amp; Tokenomics</a></li>
+            <li><a href="/faq/">FAQ</a></li>
+            <li><a href="https://explorer.piratechain.com/" target="_blank" rel="noopener noreferrer">Block Explorer</a></li>
+            <li><a href="https://pirate.watch" target="_blank" rel="noopener noreferrer">Network Monitor</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Wallets &amp; Swaps</h3>
+          <ul>
+            <li><a href="/wallets/#stashi">Stashi Wallet</a></li>
+            <li><a href="/wallets/#treasure-chest">Treasure Chest</a></li>
+            <li><a href="/wallets/#cli">Pirate CLI &amp; Paper</a></li>
+            <li><a href="/exchanges/">Buy &amp; Swap ARRR</a></li>
+            <li><a href="/exchanges/#varrr">vARRR Bridge</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Compare &amp; Ecosystem</h3>
+          <ul>
+            <li><a href="/blog/">Blog &amp; Updates</a></li>
+            <li><a href="/comparisons/pirate-chain-vs-monero/">Pirate Chain vs Monero</a></li>
+            <li><a href="/comparisons/pirate-chain-vs-zcash/">Pirate Chain vs Zcash</a></li>
+            <li><a href="/ecosystem/">Merchants &amp; Ecosystem</a></li>
+            <li><a href="/donate/">Donate &amp; Crowdfunding</a></li>
+            <li><a href="https://github.com/PirateNetwork/pirate-docs/blob/master/assets/whitepaper/Pirate_Chain_White_Paper.pdf" target="_blank" rel="noopener noreferrer">Whitepaper (PDF)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Project &amp; Legal</h3>
+          <ul>
+            <li><a href="/about/">About Pirate Chain</a></li>
+            <li><a href="/contact/">Contact &amp; Security</a></li>
+            <li><a href="/brand/">Brand &amp; Press Kit</a></li>
+            <li><a href="/privacy/">Privacy Policy</a></li>
+            <li><a href="/terms/">Terms of Use</a></li>
+            <li><a href="https://github.com/PirateNetwork" target="_blank" rel="noopener noreferrer">GitHub Organization</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-motto">
+          <img src="/assets/img/pirate.svg" alt="" width="24" height="24" loading="lazy">
+          <span>Privacy is a human right. Fair launch since August 29, 2018.</span>
+        </div>
+
+        <div class="footer-credit">Website crafted by <a href="https://techloverhd.com/" target="_blank" rel="nofollow noopener">TechLoverHD</a></div>
+
+        <div class="footer-socials" aria-label="Official community channels">
+          <a href="https://github.com/PirateNetwork" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on GitHub">
+            <img src="/assets/img/icons/github.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="/discord/" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on Discord">
+            <img src="/assets/img/icons/discord.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="https://t.me/piratechain" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on Telegram">
+            <img src="/assets/img/icons/telegram.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="https://x.com/PirateChain" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on X">
+            <img src="/assets/img/icons/x-twitter.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="https://www.youtube.com/@PirateChain" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on YouTube">
+            <img src="/assets/img/icons/youtube-play.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="/assets/js/main.js"></script>
+</body>
+</html>

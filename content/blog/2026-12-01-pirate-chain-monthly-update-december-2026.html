@@ -1,0 +1,98 @@
+---
+{
+  "id": "2026-12-01-pirate-chain-monthly-update-december-2026",
+  "slug": "pirate-chain-monthly-update-december-2026",
+  "title": "Pirate Chain Monthly Update | December 2026",
+  "date": "2026-12-01",
+  "author": "Waylan Krysler",
+  "topics": [
+    "Monthly Updates",
+    "Security",
+    "Ironwood & Upgrades"
+  ],
+  "excerpt": "November was a month of recovery, progress and continued development. Following the October exploit, the Pirate Chain network has resumed normal operations, Ironwood is officially live on Edge Wallet with Supernova Sync integration, and we joined several discussions covering financial privacy and the future of Pirate Chain.",
+  "metaDescription": "November was a month of recovery, progress and continued development. Following the October exploit, the Pirate Chain network has resumed normal...",
+  "cover": "blog/pirate-chain-monthly-update-december-2026/pirate-chain-monthly-update-december-2026-cover.webp",
+  "coverAlt": "Pirate Chain Monthly Update | December 2026",
+  "source": "medium",
+  "mediumUrl": "https://medium.com/piratechain/pirate-chain-monthly-update-december-2026-fa14d49fe7dc",
+  "archived": false
+}
+---
+<p>We are also introducing a new format for our community calls starting in December.</p>
+<h2>Exploit Follow-Up: Where Things Stand</h2>
+<p>On 14 October, two vulnerabilities in Pirate Chain’s consensus code were exploited, resulting in the unauthorized creation of approximately 39.8 million ARRR in a block that should not have been accepted by the network. A comprehensive <a href="https://medium.com/piratechain/consensus-exploit-of-14-october-2026-chain-restart-and-what-it-means-for-holders-2eb534e45146" rel="noopener noreferrer">technical postmortem</a> has since been published, and we covered the incident in last month’s update.</p>
+<ul>
+<li><strong>No user funds were directly stolen through the exploit.</strong> The attacker created new coins. No wallets were drained, and the branch with the minted coins was discarded, so the ARRR supply is intact.</li>
+<li><strong>The impact on transaction activity was limited.</strong> The exploit was spotted within hours, and an announcement went out quickly asking everyone to pause activity. Only approximately 60 transactions occurred during that period, most of which appear to have been users migrating their own funds from Sapling to Ironwood. After the rollback, those coins were simply back in their Sapling addresses.</li>
+<li><strong>The recovery was a coordinated effort.</strong> Developers, node operators, exchanges, mining pools and community members supported the update and the restoration of network operations.</li>
+<li><strong>The exploit was unrelated to the underlying privacy cryptography.</strong> Newly mined ARRR goes to transparent addresses before being shielded, which is how the supply is audited. This transparent layer helped make the unauthorized issuance detectable.</li>
+</ul>
+<p>Based on the information available to us, we have not received reports of users suffering financial losses as a result of the rollback. Nevertheless, anyone who conducted transactions during the affected period is encouraged to verify their balances and transaction history.</p>
+<p>We recognize the seriousness of this incident and the importance of continued security reviews, testing and improvements to the protocol. While no software is immune to vulnerabilities, transparency, accountability and an effective response are essential to maintaining trust.</p>
+<p>We would like to thank the developers, network participants and wider community for their patience, cooperation and support throughout the recovery process.</p>
+<p><strong>What you need to do</strong></p>
+<ul>
+<li><strong>Treasure Chest full node users:</strong> Update to <strong>6.0.14 or newer. </strong>Full nodes upgrading from version 6.0.9 or earlier will automatically perform a one-time blockchain reindex. Allow this process to complete without interruption.</li>
+<li><strong>Stashi and third-party light wallet users:</strong> Ensure that you are running the latest available version of your wallet.</li>
+<li><strong>Users who made a transaction between 14 and 19 October:</strong> Verify your transaction history and balances. If you notice any discrepancies, reach out through our official Discord or Telegram channels.</li>
+</ul>
+<p>The latest wallet releases are available at <a href="https://piratechain.com/wallets" rel="noopener noreferrer">piratechain.com/wallets</a>.</p>
+<h2>Ironwood Is Live on Edge Wallet</h2>
+<p>Ironwood is now officially supported by <a href="https://edge.app/" rel="noopener noreferrer">Edge Wallet</a> on iOS and Android, following the launch of Edge’s updated Pirate Chain integration. Oswald and the development team have also built a new SDK for Edge that incorporates the same Supernova Sync engine powering Stashi, Pirate Chain’s dedicated light wallet. The integration delivers significantly improved synchronization performance and a smoother overall wallet experience, making ARRR more accessible to mobile users. If you have previously used Pirate Chain on Edge, now is a great time to explore the improved experience.</p>
+<p>How to migrate your funds to Ironwood on Edge</p>
+<ol>
+<li>Open Edge and go to your wallets page.</li>
+<li>Scroll to the bottom, tap <strong>Add Wallet</strong>, search for ARRR and enable Pirate Chain. The new wallet will have an Ironwood address beginning with pirate1, rather than the zs1 prefix used by Sapling addresses.</li>
+<li>Verify your new receiving address and send your ARRR from your existing Pirate Chain wallet to the new Ironwood wallet.</li>
+</ol>
+<p><strong>Back up the new seed phrase.</strong> While your Edge account credentials allow you to access your wallets through Edge, maintaining an independent backup of your wallet’s recovery phrase provides an additional recovery option through compatible wallet software.</p>
+<p>Keep your recovery phrase offline, store it securely and never share it with anyone, including individuals claiming to provide technical support.</p>
+<p>Android users who prefer to avoid traditional app stores can download the official APK directly from <a href="https://edge.app/?utm_source=chatgpt.com" rel="noopener noreferrer">edge.app</a>, where available. If you get stuck, Edge’s in-app support is excellent, and you can always ask in our Discord or Telegram as well.</p>
+<p>Stashi has also been available for approximately two months. If you have not yet explored Pirate Chain’s dedicated light wallet and its Supernova Sync capabilities, visit <a href="https://piratechain.com/wallets" rel="noopener noreferrer">piratechain.com/wallets</a>.</p>
+<h2>DaJohns on The Sal and Mark Show</h2>
+<p>On Wednesday, 28 October, DaJohns joined Sal the Agorist and Mark Edge on <em>The Sal and Mark Show</em>, streamed from <a href="https://x.com/SallyMayweather" rel="noopener noreferrer">Sal’s X account</a>.</p>
+<p>The discussion covered the October exploit, Pirate Chain’s response, financial privacy and broader developments within the cryptocurrency ecosystem.</p>
+<p>Paul Puey, CEO of Edge Wallet, also joined the conversation and shared positive feedback on how Pirate Chain handled the incident.</p>
+<p>Those who missed the live discussion can find the replay on Sal’s X account. And, in keeping with the Halloween spirit, DaJohns even featured a set of Pirate Chain-themed jack-o’-lanterns in the background.</p>
+<p class="article-video"><a href="https://www.youtube.com/watch?v=hkxv4CaX7CE" rel="noopener noreferrer">Pirate Chain and Edge Wallet discussion</a></p>
+<h2>X Space with Paul from Edge</h2>
+<p>On 9 November, we hosted an X Space on the official <a href="https://x.com/PirateChain" rel="noopener noreferrer">Pirate Chain X account</a> with Paul from Edge Wallet. The conversation covered Pirate Chain, Ironwood and Supernova Sync. Paul shared his impressions of the improved synchronization performance in the new Edge SDK. If you missed it live, the <a href="https://x.com/PirateChain/status/2122404514603184192" rel="noopener noreferrer">recording</a> is still available on our <a href="https://x.com/PirateChain/status/2122404514603184192" rel="noopener noreferrer">X account</a>.</p>
+<h2>MEXC Listing Update</h2>
+<p>In November, MEXC announced its decision to delist ARRR, with the delisting taking effect on 26 November 2026. Users have until <strong>26 December 2026</strong> to withdraw their ARRR from the exchange. We encourage affected users to review the exchange’s <a href="https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-november-2026-17827791539508" rel="noopener noreferrer">official announcement</a> and withdraw their funds before the deadline.</p>
+<p>Pirate Chain remains an independent, decentralized network. Decisions made by individual centralized exchanges do not determine the operation, development or direction of the protocol.</p>
+<p>We continue to focus on strengthening the Pirate Chain ecosystem, expanding accessibility and advancing financial privacy.</p>
+<p>As always, we encourage users to maintain control of their own funds through self-custodial wallets.</p>
+<h2>Community Calls Are Going Monthly and Moving to X</h2>
+<p>For years, Pirate Chain has held weekly community calls on Discord. Starting in December, community calls will take place on <strong>the second Sunday of each month at 1 PM Eastern Time on X.</strong></p>
+<p>The change will allow contributors to dedicate more time to educational content, wallet tutorials, presentations and other initiatives supporting the continued growth of the Pirate Chain ecosystem.</p>
+<p>Hosting community calls on X will also make these discussions more accessible to the broader cryptocurrency community, including individuals who do not regularly use Discord. The first monthly community call in the new format will take place on <strong>Sunday, 13 December, at 1 PM Eastern Time (18:00 UTC).</strong></p>
+<p>The Discord voice channel will remain available, and community members are encouraged to continue organizing their own independent discussions. Contributors may also join these conversations whenever available.</p>
+<p>As a decentralized, community-driven project, Pirate Chain encourages open participation, independent initiatives and continued engagement across its community channels.</p>
+<h2>Cybersecurity in the Age of AI</h2>
+<p>Cybersecurity challenges continue to affect organizations across the cryptocurrency industry and beyond.</p>
+<p>The recent <a href="https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response/" rel="noopener noreferrer">Binance security breach</a>, one of the largest cryptocurrency thefts in history, and <a href="https://www.reuters.com/world/uk/uk-finds-fix-fridge-freezer-vulnerability-after-european-hacks-2026-11-20/" rel="noopener noreferrer">cyberattacks targeting refrigeration systems across Europe</a> highlight the growing importance of digital security across an increasingly interconnected world.</p>
+<p>Artificial intelligence is also changing the cybersecurity landscape. While AI-assisted tools can accelerate the discovery of software vulnerabilities, they can also strengthen security research, code auditing, testing and threat detection.</p>
+<p>These developments reinforce the importance of continuous security improvements, responsible vulnerability disclosure and transparent responses to security incidents. There are two fundamental principles worth emphasizing:</p>
+<ul>
+<li><strong>Not your keys, not your coins.</strong> Centralized exchanges introduce counterparty risk. Whenever possible, maintain control of your own funds by using a self-custodial wallet.</li>
+<li><strong>Data that isn’t collected can’t be exposed in a database breach.</strong> Organizations should minimize the collection and retention of personal information, reducing unnecessary exposure to data breaches and misuse.</li>
+</ul>
+<p>This is exactly why financial privacy matters.</p>
+<h2>Community Crowdfunding</h2>
+<p>Pirate Chain is a decentralized, community-funded project with no initial coin offering (ICO), premine, developer tax or venture capital funding.</p>
+<p>Its development and ecosystem growth rely on the contributions of community members, developers and volunteers who dedicate their time, expertise and resources to advancing financial privacy.</p>
+<p>Research, development, infrastructure, security improvements and ecosystem initiatives all require funding.</p>
+<p>New crowdfunding campaigns will be announced soon at <a href="https://piratechain.com/crowdfunding/" rel="noopener noreferrer">piratechain.com/crowdfunding</a>. In the meantime, we encourage community members to support the general fund. Every contribution, regardless of size, makes a difference.</p>
+<h2>November Monthly Update Meeting Recording</h2>
+<p class="article-video"><a href="https://www.youtube.com/watch?v=OFYmnjjRvu0" rel="noopener noreferrer">November 2026 monthly update meeting</a></p>
+<h2>In Closing</h2>
+<p>The holiday season is a busy time for business, which makes it a great time to put ARRR to use. If you run a business or a side hustle, start accepting Pirate Chain. If you’re shopping, support the merchants who accept it.</p>
+<p>Real-world adoption is built through everyday use, independent initiatives and a community that believes in the importance of financial privacy.</p>
+<p>The events of October reinforced the importance of collaboration, transparency, security and resilience within a decentralized ecosystem.</p>
+<p>As we approach 2027, our focus remains on continued development, strengthening the network, improving accessibility and advancing Pirate Chain’s fundamental mission: financial privacy for everyone.</p>
+<p>Thank you to everyone who continues to contribute to, support and use Pirate Chain.</p>
+<h2>Stay Connected</h2>
+<p>Monthly updates take place on the first Monday of each month. The next one is on <strong>Monday, 7 December, at 3 PM Eastern (20:00 UTC).</strong></p>
+<p>Community calls are now monthly, on the second Sunday of each month at 1 PM Eastern on X. The first one is on <strong>Sunday, 13 December, at 1 PM Eastern (18:00 UTC).</strong></p>
+<p>Find all our links at <a href="https://piratechain.com/" rel="noopener noreferrer">piratechain.com</a>, and join us on <a href="https://piratechain.com/discord" rel="noopener noreferrer">Discord</a> and Telegram.</p>

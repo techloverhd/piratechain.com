@@ -1,0 +1,4422 @@
+{
+  "mediaBaseUrl": "https://media.piratechain.com",
+  "images": {
+    "blog/a-lite-wallet-update-to-watch-out-for/a-lite-wallet-update-to-watch-out-for-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/a-lite-wallet-update-to-watch-out-for/pirate.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/action-required-update-your-pirate-chain-wallet-before-the-september-19-deadline/action-required-update-your-pirate-chain-cover.webp": {
+      "width": 1280,
+      "height": 715,
+      "local": true
+    },
+    "blog/anarchapulco-in-pictures/acapulco-2021.webp": {
+      "width": 1024,
+      "height": 702,
+      "local": false
+    },
+    "blog/anarchapulco-in-pictures/anarchapulco-in-pictures-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/anarchapulco-in-pictures/anarchapulco-mexico.webp": {
+      "width": 1024,
+      "height": 768,
+      "local": false
+    },
+    "blog/anarchapulco-in-pictures/anarchapulco-pirate-logo.webp": {
+      "width": 1024,
+      "height": 768,
+      "local": false
+    },
+    "blog/anarchapulco-in-pictures/anarchapulco-pirates.webp": {
+      "width": 1024,
+      "height": 768,
+      "local": false
+    },
+    "blog/anarchapulco-in-pictures/anarchapulco-presentation.webp": {
+      "width": 1024,
+      "height": 768,
+      "local": false
+    },
+    "blog/anarchapulco-in-pictures/anarchapulco-roundtable.webp": {
+      "width": 1280,
+      "height": 2469,
+      "local": false
+    },
+    "blog/anarchapulco-in-pictures/lootz-and-co-at-acapulco-mexico.webp": {
+      "width": 1280,
+      "height": 1707,
+      "local": false
+    },
+    "blog/anarchapulco-in-pictures/pirate-chain-ad.webp": {
+      "width": 1024,
+      "height": 768,
+      "local": false
+    },
+    "blog/anarchapulco-in-pictures/pirate-chain-booth-anarchapulco.webp": {
+      "width": 1024,
+      "height": 768,
+      "local": false
+    },
+    "blog/anarchapulco-in-pictures/pirates-at-acapulco-mexico.webp": {
+      "width": 1280,
+      "height": 1707,
+      "local": false
+    },
+    "blog/anarchapulco-in-pictures/pirates-in-mexico.webp": {
+      "width": 1024,
+      "height": 768,
+      "local": false
+    },
+    "blog/anarchapulco-in-pictures/privacy-by-default.webp": {
+      "width": 1280,
+      "height": 1707,
+      "local": false
+    },
+    "blog/anarchapulco-in-pictures/welcome-to-anarchapulco.webp": {
+      "width": 1024,
+      "height": 768,
+      "local": false
+    },
+    "blog/arrr-trading-update-january-2020/arrr-trading-update-january-2020-cover.webp": {
+      "width": 1020,
+      "height": 462,
+      "local": false
+    },
+    "blog/bitcoin-vs-pirate-chain-the-ultimate-fight-for-financial-freedom/bitcoin-vs-pirate-chain-the-ultimate-fight-cover.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/blockchain-privacy-security-adoption-alliance/blockchain-privacy-security-adoption-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": false
+    },
+    "blog/changelly-exchange-fundraising-initiative/arrr-donations.webp": {
+      "width": 1280,
+      "height": 1280,
+      "local": false
+    },
+    "blog/changelly-exchange-fundraising-initiative/changelly-exchange-fundraising-initiative-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": false
+    },
+    "blog/changelly-exchange-fundraising-initiative/changelly.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/changelly-exchange-listing-is-live/changelly-exchange-listing-is-live-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/changelly-exchange-listing-is-live/changelly.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/changelly-exchange-listing-is-live/pirate-chain.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/citex-and-escodex-list-pirate-arrr/citex-and-escodex-list-pirate-arrr-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": false
+    },
+    "blog/code-security-review-pirate-wallet/code-security-review-pirate-wallet-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/code-security-review-pirate-wallet/security-code-audit-arrr.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/community-update-komodo-acquisition/community-update-komodo-acquisition-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": false
+    },
+    "blog/consensus-exploit-of-14-october-2026-chain-restart-and-what-it-means-for-holders/consensus-exploit-of-14-october-2026-chain-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": true
+    },
+    "blog/crypto-vigilante-at-the-weekly-pirate-chain-meeting/crypto-vigilante-at-the-weekly-pirate-chain-cover.webp": {
+      "width": 1280,
+      "height": 721,
+      "local": false
+    },
+    "blog/crypto-vigilante-at-the-weekly-pirate-chain-meeting/crypto-vigilante.webp": {
+      "width": 1200,
+      "height": 335,
+      "local": false
+    },
+    "blog/follow-us-on-social-media/follow-us-on-social-media-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/follow-us-on-social-media/pirate.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/full-speed-ahead-the-first-sapling-specific-privacy-chain-is-here/full-speed-ahead-the-first-sapling-specific-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": false
+    },
+    "blog/full-speed-ahead-the-first-sapling-specific-privacy-chain-is-here/pirate-ship-on-sea-with-logo.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/hard-soft-junk-currencies-whats-the-difference/hard-soft-junk-currencies-whats-the-01.webp": {
+      "width": 1024,
+      "height": 675,
+      "local": false
+    },
+    "blog/hard-soft-junk-currencies-whats-the-difference/hard-soft-junk-currencies-whats-the-cover.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/has-privacy-become-a-luxury/has-privacy-become-a-luxury-cover.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/has-privacy-become-a-luxury/photo-2022-09-19-01-23-01-1.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/duress.webp": {
+      "width": 1024,
+      "height": 657,
+      "local": false
+    },
+    "blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/hello-stashi-the-new-unified-harness-with-cover.webp": {
+      "width": 1200,
+      "height": 675,
+      "local": true
+    },
+    "blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/netp.webp": {
+      "width": 1024,
+      "height": 451,
+      "local": false
+    },
+    "blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/seed.webp": {
+      "width": 1024,
+      "height": 509,
+      "local": false
+    },
+    "blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/stashi-harness.webp": {
+      "width": 1024,
+      "height": 657,
+      "local": false
+    },
+    "blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/stashi-userguide.webp": {
+      "width": 1024,
+      "height": 655,
+      "local": false
+    },
+    "blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/supernova.webp": {
+      "width": 1024,
+      "height": 114,
+      "local": false
+    },
+    "blog/komodo-joins-pirate-chain-in-the-bpsaa/atomic-dex.webp": {
+      "width": 1280,
+      "height": 637,
+      "local": false
+    },
+    "blog/komodo-joins-pirate-chain-in-the-bpsaa/komodo-joins-pirate-chain-in-the-bpsaa-cover.webp": {
+      "width": 1200,
+      "height": 628,
+      "local": false
+    },
+    "blog/komodo-joins-pirate-chain-in-the-bpsaa/vyyfiyx58po.webp": {
+      "width": 1280,
+      "height": 719,
+      "local": false
+    },
+    "blog/miami-crypto-experience-in-pictures/miami-conference-1.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/miami-crypto-experience-in-pictures/miami-conference.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/miami-crypto-experience-in-pictures/miami-convention.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/miami-crypto-experience-in-pictures/miami-crypto-2021-scaled.webp": {
+      "width": 1280,
+      "height": 854,
+      "local": false
+    },
+    "blog/miami-crypto-experience-in-pictures/miami-crypto-conference.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/miami-crypto-experience-in-pictures/miami-crypto-experience-in-pictures-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/miami-crypto-experience-in-pictures/miami-crypto-experience-panel.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/miami-crypto-experience-in-pictures/miami-crypto-experience.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/miami-crypto-experience-in-pictures/miami-crypto-ladies.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/miami-crypto-experience-in-pictures/miami-crypto-pirates.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/miami-crypto-experience-in-pictures/miami-crypto-pirates1.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/miami-crypto-experience-in-pictures/miami-crypto-scaled.webp": {
+      "width": 1280,
+      "height": 854,
+      "local": false
+    },
+    "blog/miami-crypto-experience-in-pictures/miami-cryptocurrency-conference.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/miami-crypto-experience-in-pictures/miami-florida-2021.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/miami-crypto-experience-in-pictures/miami-yacht-marina.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/miami-crypto-experience-in-pictures/paper-copy-6-1.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/miami-crypto-experience-in-pictures/pirate-chain-booth-miami.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/miami-crypto-experience-in-pictures/pirates-in-miami.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/miami-crypto-experience-in-pictures/rafael-crypto-vigilante.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/miami-crypto-experience-in-pictures/the-miami-crypto-crew.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/miami-crypto-experience-in-pictures/the-miami-crypto-experience-team.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/miami-crypto-experience-in-pictures/the-miami-crypto-experience.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/miami-crypto-experience-in-pictures/the-miami-crypto-team-booth.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/million-zaddr-wallet-support-update-notes-from-jl777/jl777-article.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/million-zaddr-wallet-support-update-notes-from-jl777/jl777.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/million-zaddr-wallet-support-update-notes-from-jl777/million-zaddr-wallet-support-update-notes-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/million-zaddr-wallet-support-update-notes-from-jl777/pirate-jl777.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/mining-arrr-with-a-computer-genius/arrr.webp": {
+      "width": 300,
+      "height": 183,
+      "local": false
+    },
+    "blog/mining-arrr-with-a-computer-genius/blog-mining-arrr.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/mining-arrr-with-a-computer-genius/mining-arrr-with-a-computer-genius-cover.webp": {
+      "width": 1200,
+      "height": 675,
+      "local": false
+    },
+    "blog/mining-arrr-with-a-computer-genius/pirate-chain-computergenie.webp": {
+      "width": 1280,
+      "height": 1280,
+      "local": false
+    },
+    "blog/new-core-developer-joins-pirate-chain/bp-copy-2.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/new-core-developer-joins-pirate-chain/new-core-developer-joins-pirate-chain-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": false
+    },
+    "blog/new-exchange-listing-digifinex-global/digifinex-2.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/new-exchange-listing-digifinex-global/digifinex-exchange.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/new-exchange-listing-digifinex-global/digifinex.webp": {
+      "width": 1280,
+      "height": 1076,
+      "local": false
+    },
+    "blog/new-exchange-listing-digifinex-global/new-exchange-listing-digifinex-global-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/new-exchange-listing-gate-io/gate-io-exchange.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/new-exchange-listing-gate-io/gate-io.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/new-exchange-listing-gate-io/new-exchange-listing-gate-io-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/new-exchange-listing-kucoin/kucoin-ann.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/new-exchange-listing-kucoin/kucoin-exchange.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/new-exchange-listing-kucoin/new-exchange-listing-kucoin-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": false
+    },
+    "blog/new-exchange-listing-trading-competition/bp-copy-2.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/new-exchange-listing-trading-competition/new-exchange-listing-trading-competition-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": false
+    },
+    "blog/new-exchange-listing-trading-competition/polarity-cryptocurrency-exchange.webp": {
+      "width": 1280,
+      "height": 1280,
+      "local": false
+    },
+    "blog/new-version-of-the-pirate-ocean-wallet-released/bp-copy-6.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/new-version-of-the-pirate-ocean-wallet-released/new-version-of-the-pirate-ocean-wallet-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/new-version-of-the-pirate-ocean-wallet-released/pirate-chain-arrr-wallet.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/notary-node-elections-2019-your-vote-for-pirate/notary-node-elections-2019-your-vote-for-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": false
+    },
+    "blog/notary-node-elections-2019-your-vote-for-pirate/notary-node-monthly-accounts.webp": {
+      "width": 1280,
+      "height": 1503,
+      "local": false
+    },
+    "blog/notary-node-elections-2019-your-vote-for-pirate/pirate-notary-node-elections-2019.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/official-music-theme-remix-competition/emoji-burning-money.webp": {
+      "width": 128,
+      "height": 128,
+      "local": false
+    },
+    "blog/official-music-theme-remix-competition/emoji-piratex.webp": {
+      "width": 128,
+      "height": 128,
+      "local": false
+    },
+    "blog/official-music-theme-remix-competition/emoji-skull-1.webp": {
+      "width": 128,
+      "height": 128,
+      "local": false
+    },
+    "blog/official-music-theme-remix-competition/music-competition.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/official-music-theme-remix-competition/official-music-theme-remix-competition-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": false
+    },
+    "blog/official-music-theme-remix-competition/pirate-chain-official-music-theme-the-privacy.webp": {
+      "width": 300,
+      "height": 169,
+      "local": false
+    },
+    "blog/one-click-wallet-installation-automation-script/blockchain.webp": {
+      "width": 512,
+      "height": 512,
+      "local": false
+    },
+    "blog/one-click-wallet-installation-automation-script/emoji-pirate-galleon.webp": {
+      "width": 128,
+      "height": 128,
+      "local": false
+    },
+    "blog/one-click-wallet-installation-automation-script/emoji-treasure.webp": {
+      "width": 117,
+      "height": 128,
+      "local": false
+    },
+    "blog/one-click-wallet-installation-automation-script/one-click-wallet-installation-automation-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/one-click-wallet-installation-automation-script/pirate-chain-wallets-for-arrr.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/orchard-public-testnet-now-live/orchard-public-testnet-now-live-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": true
+    },
+    "blog/pirate-at-anarchapulco-2021/fundraiser.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/pirate-at-anarchapulco-2021/pirate-at-anarchapulco-2021-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/pirate-at-anarchapulco-2021/pirate-events-mexico-anarchapulco-2021.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/pirate-chain-april-update/dex-video-large.webp": {
+      "width": 1024,
+      "height": 528,
+      "local": false
+    },
+    "blog/pirate-chain-april-update/i2pfundraiser.webp": {
+      "width": 1280,
+      "height": 960,
+      "local": false
+    },
+    "blog/pirate-chain-april-update/mobilewallet-screenshot.webp": {
+      "width": 1280,
+      "height": 2256,
+      "local": false
+    },
+    "blog/pirate-chain-april-update/pirate-april.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/pirate-chain-april-update/pirate-chain-april-update-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/pirate-chain-april-update/screen-shot-2020-05-01-at-12-04-53-am.webp": {
+      "width": 1024,
+      "height": 575,
+      "local": false
+    },
+    "blog/pirate-chain-april-update/screen-shot-2020-05-01-at-12-07-18-am.webp": {
+      "width": 1024,
+      "height": 575,
+      "local": false
+    },
+    "blog/pirate-chain-april-update/screen-shot-2020-05-01-at-12-16-16-am.webp": {
+      "width": 1024,
+      "height": 297,
+      "local": false
+    },
+    "blog/pirate-chain-april-update/screen-shot-2020-05-04-at-1-04-56-am.webp": {
+      "width": 1024,
+      "height": 684,
+      "local": false
+    },
+    "blog/pirate-chain-april-update/screen-shot-2020-05-05-at-5-25-18-pm.webp": {
+      "width": 1024,
+      "height": 617,
+      "local": false
+    },
+    "blog/pirate-chain-april-update/screen-shot-2020-05-05-at-5-25-29-pm.webp": {
+      "width": 1024,
+      "height": 617,
+      "local": false
+    },
+    "blog/pirate-chain-april-update/tnarrr.webp": {
+      "width": 1024,
+      "height": 406,
+      "local": false
+    },
+    "blog/pirate-chain-arrr-not-affected-by-critical-zcash-orchard-vulnerability/pirate-chain-arrr-not-affected-by-critical-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": true
+    },
+    "blog/pirate-chain-at-bpsaa-webinar/pirate-chain-at-bpsaa-webinar-cover.webp": {
+      "width": 1132,
+      "height": 632,
+      "local": false
+    },
+    "blog/pirate-chain-at-bpsaa-webinar/pirate-webinar.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/pirate-chain-at-porcfest-2021/how-i-became-a-pirate.webp": {
+      "width": 1024,
+      "height": 534,
+      "local": false
+    },
+    "blog/pirate-chain-at-porcfest-2021/pics-1.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/pirate-chain-at-porcfest-2021/pics-13.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/pirate-chain-at-porcfest-2021/pics-15.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/pirate-chain-at-porcfest-2021/pics-16.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/pirate-chain-at-porcfest-2021/pics-2.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/pirate-chain-at-porcfest-2021/pics-4.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/pirate-chain-at-porcfest-2021/pics-5.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/pirate-chain-at-porcfest-2021/pics-6.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/pirate-chain-at-porcfest-2021/pics-7.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/pirate-chain-at-porcfest-2021/pics-8.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/pirate-chain-at-porcfest-2021/pics-9.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/pirate-chain-at-porcfest-2021/pirate-chain-at-porcfest-2021-cover.webp": {
+      "width": 1280,
+      "height": 668,
+      "local": false
+    },
+    "blog/pirate-chain-at-porcfest-2021/porcfest-pirate-captain.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/pirate-chain-at-the-freedom-fest-2021-event/pirate-chain-at-the-freedom-fest-2021-event-cover.webp": {
+      "width": 1280,
+      "height": 721,
+      "local": false
+    },
+    "blog/pirate-chain-at-the-freedom-fest-2021-event/pirate.webp": {
+      "width": 1024,
+      "height": 614,
+      "local": false
+    },
+    "blog/pirate-chain-celebrates-3-years-of-financial-freedom/3-years-of-arrr.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/pirate-chain-celebrates-3-years-of-financial-freedom/arrr.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-celebrates-3-years-of-financial-freedom/pirate-chain-birthday.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/pirate-chain-celebrates-3-years-of-financial-freedom/pirate-chain-celebrates-3-years-of-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/pirate-chain-celebrates-3-years-of-financial-freedom/pirate-chain-flag.webp": {
+      "width": 1024,
+      "height": 614,
+      "local": false
+    },
+    "blog/pirate-chain-december-update/big-pirate-ship-final.webp": {
+      "width": 1280,
+      "height": 1920,
+      "local": false
+    },
+    "blog/pirate-chain-december-update/blockchainstuff.webp": {
+      "width": 1024,
+      "height": 363,
+      "local": false
+    },
+    "blog/pirate-chain-december-update/bosak.webp": {
+      "width": 1024,
+      "height": 519,
+      "local": false
+    },
+    "blog/pirate-chain-december-update/crypcy.webp": {
+      "width": 1280,
+      "height": 492,
+      "local": false
+    },
+    "blog/pirate-chain-december-update/crypto-rich-mcafee.webp": {
+      "width": 1024,
+      "height": 542,
+      "local": false
+    },
+    "blog/pirate-chain-december-update/crypto-rich-wieprz-part1.webp": {
+      "width": 1024,
+      "height": 560,
+      "local": false
+    },
+    "blog/pirate-chain-december-update/crypto-rich-wieprz-part2.webp": {
+      "width": 1024,
+      "height": 560,
+      "local": false
+    },
+    "blog/pirate-chain-december-update/cryptorich-big-things-to-come.webp": {
+      "width": 1024,
+      "height": 516,
+      "local": false
+    },
+    "blog/pirate-chain-december-update/cyphermerchant.webp": {
+      "width": 1280,
+      "height": 1216,
+      "local": false
+    },
+    "blog/pirate-chain-december-update/ghostshiposv2.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-december-update/halving.webp": {
+      "width": 1024,
+      "height": 427,
+      "local": false
+    },
+    "blog/pirate-chain-december-update/mosin.webp": {
+      "width": 1024,
+      "height": 503,
+      "local": false
+    },
+    "blog/pirate-chain-december-update/pirate-chain-december-update-cover.webp": {
+      "width": 1280,
+      "height": 534,
+      "local": false
+    },
+    "blog/pirate-chain-december-update/piratechainneedsyou.webp": {
+      "width": 300,
+      "height": 300,
+      "local": false
+    },
+    "blog/pirate-chain-december-update/proofofreviewtable.webp": {
+      "width": 1024,
+      "height": 667,
+      "local": false
+    },
+    "blog/pirate-chain-december-update/proofofreviewtweet-e1577835807533.webp": {
+      "width": 1280,
+      "height": 698,
+      "local": false
+    },
+    "blog/pirate-chain-december-update/screen-shot-2019-12-31-at-5-42-11-pm.webp": {
+      "width": 917,
+      "height": 1024,
+      "local": false
+    },
+    "blog/pirate-chain-december-update/wendy.webp": {
+      "width": 1024,
+      "height": 532,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/ancientpathnaturals.webp": {
+      "width": 1280,
+      "height": 1386,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/ancientpathnaturals2.webp": {
+      "width": 1024,
+      "height": 294,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/bitcoindotcom-listing.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/bitcoinmeister.webp": {
+      "width": 1280,
+      "height": 1412,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/bitcoinmeister2.webp": {
+      "width": 1024,
+      "height": 543,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/bitcoinmeister3.webp": {
+      "width": 1024,
+      "height": 388,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/bpsaa-1.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/bpsaa-2-2.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/closed-2.webp": {
+      "width": 480,
+      "height": 270,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/coinfest.webp": {
+      "width": 1024,
+      "height": 584,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/halving-of-mining-rewards.webp": {
+      "width": 1062,
+      "height": 598,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/lotpot.webp": {
+      "width": 1280,
+      "height": 1430,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/mobile-lite-wallet.webp": {
+      "width": 455,
+      "height": 1024,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/pirate-chain-february-2020-update-01.webp": {
+      "width": 300,
+      "height": 145,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/pirate-chain-february-2020-update-cover.webp": {
+      "width": 1280,
+      "height": 715,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/screen-shot-2020-02-15-at-2-30-34-am.webp": {
+      "width": 1024,
+      "height": 466,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/screen-shot-2020-02-15-at-2-35-28-am.webp": {
+      "width": 1024,
+      "height": 466,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/screen-shot-2020-02-16-at-1-35-27-pm.webp": {
+      "width": 1024,
+      "height": 466,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/screen-shot-2020-02-19-at-5-42-32-pm.webp": {
+      "width": 1280,
+      "height": 1156,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/screen-shot-2020-02-28-at-10-23-22-am.webp": {
+      "width": 1280,
+      "height": 298,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/screen-shot-2020-02-29-at-2-24-25-pm-1.webp": {
+      "width": 144,
+      "height": 300,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/screen-shot-2020-02-29-at-2-24-25-pm.webp": {
+      "width": 137,
+      "height": 300,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/sentinel-homepage.webp": {
+      "width": 1024,
+      "height": 541,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/trim.webp": {
+      "width": 576,
+      "height": 321,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/turtle.webp": {
+      "width": 1280,
+      "height": 1588,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/turtle1.webp": {
+      "width": 1024,
+      "height": 596,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/turtle2.webp": {
+      "width": 1024,
+      "height": 596,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/verus1.webp": {
+      "width": 1024,
+      "height": 681,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/verus2.webp": {
+      "width": 1024,
+      "height": 678,
+      "local": false
+    },
+    "blog/pirate-chain-february-2020-update/vpscoins.webp": {
+      "width": 1280,
+      "height": 1386,
+      "local": false
+    },
+    "blog/pirate-chain-issues-version-5-9-3-signed-release-fixes-medium-security-issues/pirate-chain-issues-version-5-9-3-signed-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": true
+    },
+    "blog/pirate-chain-january-update/bpsaa.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/pirate-chain-january-update/coinfest.webp": {
+      "width": 1024,
+      "height": 584,
+      "local": false
+    },
+    "blog/pirate-chain-january-update/consensus2020.webp": {
+      "width": 1024,
+      "height": 568,
+      "local": false
+    },
+    "blog/pirate-chain-january-update/exchange-safetrade-ann.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-january-update/mercatox.webp": {
+      "width": 1024,
+      "height": 227,
+      "local": false
+    },
+    "blog/pirate-chain-january-update/mobile-lite-wallet.webp": {
+      "width": 455,
+      "height": 1024,
+      "local": false
+    },
+    "blog/pirate-chain-january-update/pirate-chain-january-update-cover.webp": {
+      "width": 1127,
+      "height": 720,
+      "local": false
+    },
+    "blog/pirate-chain-january-update/pwf2.webp": {
+      "width": 1280,
+      "height": 302,
+      "local": false
+    },
+    "blog/pirate-chain-january-update/roadmap.webp": {
+      "width": 1024,
+      "height": 1018,
+      "local": false
+    },
+    "blog/pirate-chain-january-update/screen-shot-2020-02-09-at-11-41-19-am.webp": {
+      "width": 1024,
+      "height": 801,
+      "local": false
+    },
+    "blog/pirate-chain-january-update/screen-shot-2020-02-09-at-2-13-40-pm.webp": {
+      "width": 1024,
+      "height": 648,
+      "local": false
+    },
+    "blog/pirate-chain-january-update/screen-shot-2020-02-10-at-4-02-19-pm.webp": {
+      "width": 1280,
+      "height": 455,
+      "local": false
+    },
+    "blog/pirate-chain-january-update/sentinel.webp": {
+      "width": 1024,
+      "height": 546,
+      "local": false
+    },
+    "blog/pirate-chain-january-update/wechat-ama.webp": {
+      "width": 1280,
+      "height": 2246,
+      "local": false
+    },
+    "blog/pirate-chain-july-update-2/edm62unx0aebqelpart1.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-july-update-2/edomn2axoauditx.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-july-update-2/image-for-an-open-letter-to-coin-center-1.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/pirate-chain-july-update-2/ios-wallet-ann.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-july-update-2/pirate-chain-july-update-2-cover.webp": {
+      "width": 1280,
+      "height": 671,
+      "local": false
+    },
+    "blog/pirate-chain-july-update-2/pirate-ecommerce.webp": {
+      "width": 1280,
+      "height": 1280,
+      "local": false
+    },
+    "blog/pirate-chain-july-update-2/pirate-mm.webp": {
+      "width": 1280,
+      "height": 878,
+      "local": false
+    },
+    "blog/pirate-chain-july-update-2/screen-shot-2020-07-25-at-11-23-15-am.webp": {
+      "width": 1280,
+      "height": 613,
+      "local": false
+    },
+    "blog/pirate-chain-july-update-2/screen-shot-2020-08-05-at-5-51-32-pm.webp": {
+      "width": 1024,
+      "height": 548,
+      "local": false
+    },
+    "blog/pirate-chain-july-update-2/shurli.webp": {
+      "width": 1024,
+      "height": 545,
+      "local": false
+    },
+    "blog/pirate-chain-july-update/monerokon19.webp": {
+      "width": 1024,
+      "height": 632,
+      "local": false
+    },
+    "blog/pirate-chain-july-update/pirate-chain-july-update-cover.webp": {
+      "width": 1200,
+      "height": 400,
+      "local": false
+    },
+    "blog/pirate-chain-july-update/pirate-chain.webp": {
+      "width": 1024,
+      "height": 512,
+      "local": false
+    },
+    "blog/pirate-chain-july-update/piratechest.webp": {
+      "width": 1024,
+      "height": 777,
+      "local": false
+    },
+    "blog/pirate-chain-july-update/piratesweek.webp": {
+      "width": 1024,
+      "height": 1024,
+      "local": false
+    },
+    "blog/pirate-chain-july-update/screen-shot-2019-08-03-at-4-15-40-pm.webp": {
+      "width": 300,
+      "height": 119,
+      "local": false
+    },
+    "blog/pirate-chain-july-update/screen-shot-2019-08-07-at-6-57-56-pm.webp": {
+      "width": 1024,
+      "height": 622,
+      "local": false
+    },
+    "blog/pirate-chain-july-update/screen-shot-2019-08-08-at-3-26-50-pm.webp": {
+      "width": 1024,
+      "height": 734,
+      "local": false
+    },
+    "blog/pirate-chain-july-update/takebackprivacy.webp": {
+      "width": 226,
+      "height": 300,
+      "local": false
+    },
+    "blog/pirate-chain-july-update/telegram-e1565295941716.webp": {
+      "width": 1280,
+      "height": 2403,
+      "local": false
+    },
+    "blog/pirate-chain-july-update/xmr-telegram-e1565289714727.webp": {
+      "width": 236,
+      "height": 300,
+      "local": false
+    },
+    "blog/pirate-chain-july-update/zaddex.webp": {
+      "width": 1024,
+      "height": 700,
+      "local": false
+    },
+    "blog/pirate-chain-july-update/zcash-tweets-full-e1565290111217.webp": {
+      "width": 521,
+      "height": 1024,
+      "local": false
+    },
+    "blog/pirate-chain-june-update/agorist.webp": {
+      "width": 1280,
+      "height": 697,
+      "local": false
+    },
+    "blog/pirate-chain-june-update/dreamtim-10.webp": {
+      "width": 1024,
+      "height": 536,
+      "local": false
+    },
+    "blog/pirate-chain-june-update/fundraising.webp": {
+      "width": 1280,
+      "height": 960,
+      "local": false
+    },
+    "blog/pirate-chain-june-update/pirate-chain-june-update-cover.webp": {
+      "width": 1280,
+      "height": 671,
+      "local": false
+    },
+    "blog/pirate-chain-june-update/rowenta1-2.webp": {
+      "width": 1024,
+      "height": 599,
+      "local": false
+    },
+    "blog/pirate-chain-june-update/rowenta1.webp": {
+      "width": 1035,
+      "height": 605,
+      "local": false
+    },
+    "blog/pirate-chain-june-update/screen-shot-2020-06-17-at-6-00-15-pm.webp": {
+      "width": 1280,
+      "height": 797,
+      "local": false
+    },
+    "blog/pirate-chain-june-update/screen-shot-2020-07-01-at-8-14-22-am.webp": {
+      "width": 492,
+      "height": 1024,
+      "local": false
+    },
+    "blog/pirate-chain-june-update/screen-shot-2020-07-04-at-5-21-10-pm.webp": {
+      "width": 1024,
+      "height": 467,
+      "local": false
+    },
+    "blog/pirate-chain-june-update/screen-shot-2020-07-08-at-2-28-59-pm.webp": {
+      "width": 1280,
+      "height": 713,
+      "local": false
+    },
+    "blog/pirate-chain-june-update/unknown.webp": {
+      "width": 1280,
+      "height": 480,
+      "local": false
+    },
+    "blog/pirate-chain-march-update/bpsaa2.webp": {
+      "width": 300,
+      "height": 169,
+      "local": false
+    },
+    "blog/pirate-chain-march-update/brobrowniz-art-of-the-month.webp": {
+      "width": 1024,
+      "height": 546,
+      "local": false
+    },
+    "blog/pirate-chain-march-update/dex-video-large.webp": {
+      "width": 1024,
+      "height": 528,
+      "local": false
+    },
+    "blog/pirate-chain-march-update/ghostshiposv2.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-march-update/mobilewallet.webp": {
+      "width": 1280,
+      "height": 2655,
+      "local": false
+    },
+    "blog/pirate-chain-march-update/pirate-chain-march-update-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/pirate-chain-march-update/screen-shot-2020-03-30-at-11-57-38-pm.webp": {
+      "width": 1024,
+      "height": 590,
+      "local": false
+    },
+    "blog/pirate-chain-march-update/screen-shot-2020-03-31-at-11-18-10-pm.webp": {
+      "width": 1280,
+      "height": 716,
+      "local": false
+    },
+    "blog/pirate-chain-march-update/screen-shot-2020-03-31-at-12-00-07-am.webp": {
+      "width": 1280,
+      "height": 109,
+      "local": false
+    },
+    "blog/pirate-chain-march-update/screen-shot-2020-03-31-at-12-03-46-am.webp": {
+      "width": 1024,
+      "height": 920,
+      "local": false
+    },
+    "blog/pirate-chain-march-update/screen-shot-2020-03-31-at-12-05-05-am.webp": {
+      "width": 733,
+      "height": 1024,
+      "local": false
+    },
+    "blog/pirate-chain-march-update/screen-shot-2020-04-02-at-11-21-32-am.webp": {
+      "width": 1280,
+      "height": 603,
+      "local": false
+    },
+    "blog/pirate-chain-march-update/screen-shot-2020-04-02-at-12-01-07-pm.webp": {
+      "width": 1280,
+      "height": 674,
+      "local": false
+    },
+    "blog/pirate-chain-march-update/screen-shot-2020-04-02-at-12-26-18-pm.webp": {
+      "width": 1280,
+      "height": 822,
+      "local": false
+    },
+    "blog/pirate-chain-march-update/screen-shot-2020-04-02-at-12-30-00-pm.webp": {
+      "width": 1024,
+      "height": 592,
+      "local": false
+    },
+    "blog/pirate-chain-march-update/screen-shot-2020-04-02-at-12-53-18-pm.webp": {
+      "width": 1280,
+      "height": 725,
+      "local": false
+    },
+    "blog/pirate-chain-march-update/screen-shot-2020-04-02-at-3-34-10-pm.webp": {
+      "width": 1280,
+      "height": 1342,
+      "local": false
+    },
+    "blog/pirate-chain-march-update/screen-shot-2020-04-02-at-3-34-38-pm.webp": {
+      "width": 1024,
+      "height": 601,
+      "local": false
+    },
+    "blog/pirate-chain-march-update/sentinel.webp": {
+      "width": 1024,
+      "height": 546,
+      "local": false
+    },
+    "blog/pirate-chain-march-update/tnarrr.webp": {
+      "width": 1280,
+      "height": 508,
+      "local": false
+    },
+    "blog/pirate-chain-march-update/unknown-1.webp": {
+      "width": 1024,
+      "height": 384,
+      "local": false
+    },
+    "blog/pirate-chain-may-update/bpsaa-2-2.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": false
+    },
+    "blog/pirate-chain-may-update/bpsaa-h-c.webp": {
+      "width": 1280,
+      "height": 416,
+      "local": false
+    },
+    "blog/pirate-chain-may-update/ergo.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/pirate-chain-may-update/fundraising.webp": {
+      "width": 1280,
+      "height": 960,
+      "local": false
+    },
+    "blog/pirate-chain-may-update/gainsama.webp": {
+      "width": 1280,
+      "height": 721,
+      "local": false
+    },
+    "blog/pirate-chain-may-update/gameofbitcoinsama.webp": {
+      "width": 1024,
+      "height": 512,
+      "local": false
+    },
+    "blog/pirate-chain-may-update/mobile-wallet-android.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-may-update/pirate-chain-may-update-cover.webp": {
+      "width": 1280,
+      "height": 715,
+      "local": false
+    },
+    "blog/pirate-chain-may-update/posts-bittube-33838-1589112550619.webp": {
+      "width": 1280,
+      "height": 721,
+      "local": false
+    },
+    "blog/pirate-chain-may-update/privacy-security-pirate-chain.webp": {
+      "width": 1010,
+      "height": 268,
+      "local": false
+    },
+    "blog/pirate-chain-may-update/screen-shot-2020-06-06-at-8-52-19-am.webp": {
+      "width": 1024,
+      "height": 582,
+      "local": false
+    },
+    "blog/pirate-chain-may-update/screen-shot-2020-06-09-at-10-41-41-pm.webp": {
+      "width": 1024,
+      "height": 489,
+      "local": false
+    },
+    "blog/pirate-chain-miami-meet-up/pirate-chain-miami-meet-up-cover.webp": {
+      "width": 1280,
+      "height": 721,
+      "local": false
+    },
+    "blog/pirate-chain-miami-meet-up/pirate-chain-miami.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-news-february-2024-highlights/1500x500.webp": {
+      "width": 1024,
+      "height": 341,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-news-february-2024-highlights/a-pirate-villa-off-the-grid-in-paradise.webp": {
+      "width": 568,
+      "height": 320,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-news-february-2024-highlights/anarcho6.webp": {
+      "width": 1024,
+      "height": 768,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-news-february-2024-highlights/pirate-chain-at-anarchapulco-2024-banner.webp": {
+      "width": 547,
+      "height": 250,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-news-february-2024-highlights/pirate-chain-at-defcon-banner.webp": {
+      "width": 700,
+      "height": 178,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-news-february-2024-highlights/pirate-chain-hard-wallet-screenshot.webp": {
+      "width": 1006,
+      "height": 707,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-news-february-2024-highlights/pirate-chain-monthly-news-february-2024-cover.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-news-february-2024-highlights/private-street-website-screenshot.webp": {
+      "width": 1024,
+      "height": 708,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-news-january-2026/pirate-chain-monthly-news-january-2026-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": true
+    },
+    "blog/pirate-chain-monthly-update-april-2025/pirate-chain-monthly-update-april-2025-cover.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-update-april-2026/pirate-chain-community.webp": {
+      "width": 300,
+      "height": 300,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-update-april-2026/pirate-chain-monthly-update-april-2026-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": true
+    },
+    "blog/pirate-chain-monthly-update-august-2025/pirate-chain-monthly-update-august-2025-cover.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-update-december-2025/pirate-chain-monthly-update-december-2025-cover.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-update-december-2026/pirate-chain-monthly-update-december-2026-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": true
+    },
+    "blog/pirate-chain-monthly-update-february-2025/pirate-chain-monthly-update-february-2025-01.webp": {
+      "width": 1000,
+      "height": 750,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-update-february-2025/pirate-chain-monthly-update-february-2025-cover.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-update-february-2026/pirate-chain-monthly-update-february-2026-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": true
+    },
+    "blog/pirate-chain-monthly-update-july-2025/pirate-chain-monthly-update-july-2025-cover.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-update-july-2026/pirate-chain-monthly-update-july-2026-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": true
+    },
+    "blog/pirate-chain-monthly-update-july-2026/zcash-goes-from-sprout-sapling-and-orchard-to.webp": {
+      "width": 1024,
+      "height": 371,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-update-june-2025/pirate-chain-monthly-update-june-2025-cover.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-update-june-2026/pirate-chain-monthly-update-june-2026-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": true
+    },
+    "blog/pirate-chain-monthly-update-march-2025/non-kyc-io-highlighted-assets-arrr.webp": {
+      "width": 1000,
+      "height": 737,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-update-march-2025/pirate-chain-monthly-update-march-2025-01.webp": {
+      "width": 557,
+      "height": 199,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-update-march-2025/pirate-chain-monthly-update-march-2025-cover.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-update-march-2026/pirate-chain-monthly-update-march-2026-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": true
+    },
+    "blog/pirate-chain-monthly-update-may-2025/pirate-chain-monthly-update-may-2025-cover.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-update-may-2026/pirate-chain-community.webp": {
+      "width": 300,
+      "height": 300,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-update-may-2026/pirate-chain-monthly-update-may-2026-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": true
+    },
+    "blog/pirate-chain-monthly-update-november-2025/pirate-chain-monthly-update-november-2025-cover.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-update-november-2026/pirate-chain-monthly-update-november-2026-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": true
+    },
+    "blog/pirate-chain-monthly-update-october-2025/pirate-chain-monthly-update-october-2025-cover.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-update-october-2026/pirate-chain-monthly-update-october-2026-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": true
+    },
+    "blog/pirate-chain-monthly-update-october-2026/zcash-goes-from-sprout-sapling-and-orchard-to.webp": {
+      "width": 1024,
+      "height": 371,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-update-september-2025/pie-chart-showing-arrr-at-40-32.webp": {
+      "width": 800,
+      "height": 450,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-update-september-2025/pirate-chain-monthly-update-september-2025-cover.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-update-september-2025/the-crypto-vigilante-summit-what-matters-most-in.webp": {
+      "width": 1024,
+      "height": 532,
+      "local": false
+    },
+    "blog/pirate-chain-monthly-update-september-2026/pirate-chain-monthly-update-september-2026-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": true
+    },
+    "blog/pirate-chain-monthly-update-september-2026/zcash-goes-from-sprout-sapling-and-orchard-to.webp": {
+      "width": 1024,
+      "height": 371,
+      "local": false
+    },
+    "blog/pirate-chain-news-april-2024-key-insights/pirate-chain-news-april-2024-key-insights-cover.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-news-april-2024-key-insights/pirate-chain-news-console-showing-pirate-address.webp": {
+      "width": 800,
+      "height": 198,
+      "local": false
+    },
+    "blog/pirate-chain-news-april-2024-key-insights/pirate-chain-news-privacy-is-power-book-cover.webp": {
+      "width": 689,
+      "height": 532,
+      "local": false
+    },
+    "blog/pirate-chain-news-august-2024-key-insights/cm24pcsf3.webp": {
+      "width": 800,
+      "height": 559,
+      "local": false
+    },
+    "blog/pirate-chain-news-august-2024-key-insights/fhcs2.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-news-august-2024-key-insights/lp24.webp": {
+      "width": 700,
+      "height": 429,
+      "local": false
+    },
+    "blog/pirate-chain-news-august-2024-key-insights/pirate-chain-news-august-2024-key-insights-01.webp": {
+      "width": 592,
+      "height": 777,
+      "local": false
+    },
+    "blog/pirate-chain-news-august-2024-key-insights/pirate-chain-news-august-2024-key-insights-cover.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-news-january-2025-key-insights/counterparty.webp": {
+      "width": 1000,
+      "height": 644,
+      "local": false
+    },
+    "blog/pirate-chain-news-january-2025-key-insights/new-project-2.webp": {
+      "width": 593,
+      "height": 547,
+      "local": false
+    },
+    "blog/pirate-chain-news-january-2025-key-insights/pirate-chain-news-january-2025-key-insights-cover.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-news-july-2024-key-insights/copamonero241.webp": {
+      "width": 1000,
+      "height": 563,
+      "local": false
+    },
+    "blog/pirate-chain-news-july-2024-key-insights/dajohns-talking-about-pirate.webp": {
+      "width": 700,
+      "height": 525,
+      "local": false
+    },
+    "blog/pirate-chain-news-july-2024-key-insights/defcon-banner.webp": {
+      "width": 700,
+      "height": 178,
+      "local": false
+    },
+    "blog/pirate-chain-news-july-2024-key-insights/meile-dvpn-banner-1.webp": {
+      "width": 652,
+      "height": 189,
+      "local": false
+    },
+    "blog/pirate-chain-news-july-2024-key-insights/monerotopia24-banner.webp": {
+      "width": 818,
+      "height": 310,
+      "local": false
+    },
+    "blog/pirate-chain-news-july-2024-key-insights/nullparty.webp": {
+      "width": 720,
+      "height": 528,
+      "local": false
+    },
+    "blog/pirate-chain-news-july-2024-key-insights/pirate-chain-news-july-2024-key-insights-cover.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-news-june-2024-key-insights/atlantic-fleet-image.webp": {
+      "width": 809,
+      "height": 312,
+      "local": false
+    },
+    "blog/pirate-chain-news-june-2024-key-insights/essential-oil-wizardry-listing-on-arrrmada-image.webp": {
+      "width": 1024,
+      "height": 406,
+      "local": false
+    },
+    "blog/pirate-chain-news-june-2024-key-insights/pcdcr2.webp": {
+      "width": 1025,
+      "height": 653,
+      "local": false
+    },
+    "blog/pirate-chain-news-june-2024-key-insights/pirate-chain-at-defcon-image.webp": {
+      "width": 700,
+      "height": 178,
+      "local": false
+    },
+    "blog/pirate-chain-news-june-2024-key-insights/pirate-chain-at-nonsensus-image.webp": {
+      "width": 1024,
+      "height": 341,
+      "local": false
+    },
+    "blog/pirate-chain-news-june-2024-key-insights/pirate-chain-news-june-2024-key-insights-cover.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-news-june-2024-key-insights/pirate-chain-sponsors-monerotopia-2024-image.webp": {
+      "width": 800,
+      "height": 267,
+      "local": false
+    },
+    "blog/pirate-chain-news-march-2024/arrrmada-listing-brew-burgers.webp": {
+      "width": 1024,
+      "height": 652,
+      "local": false
+    },
+    "blog/pirate-chain-news-march-2024/barrrter-shop-item.webp": {
+      "width": 1018,
+      "height": 602,
+      "local": false
+    },
+    "blog/pirate-chain-news-march-2024/defcon-event-banner-2.webp": {
+      "width": 800,
+      "height": 266,
+      "local": false
+    },
+    "blog/pirate-chain-news-march-2024/defcon-event-banner.webp": {
+      "width": 700,
+      "height": 178,
+      "local": false
+    },
+    "blog/pirate-chain-news-march-2024/pirate-chain-community-image.webp": {
+      "width": 666,
+      "height": 478,
+      "local": false
+    },
+    "blog/pirate-chain-news-march-2024/pirate-chain-discord-community.webp": {
+      "width": 1024,
+      "height": 460,
+      "local": false
+    },
+    "blog/pirate-chain-news-march-2024/pirate-chain-hard-wallet.webp": {
+      "width": 1006,
+      "height": 707,
+      "local": false
+    },
+    "blog/pirate-chain-news-march-2024/pirate-chain-news-march-2024-cover.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-news-march-2024/pirate-chain-news-pirate-chain-decentralized.webp": {
+      "width": 1000,
+      "height": 543,
+      "local": false
+    },
+    "blog/pirate-chain-news-march-2024/pirate-chain-news-trustless-implementation-tweet.webp": {
+      "width": 838,
+      "height": 472,
+      "local": false
+    },
+    "blog/pirate-chain-news-march-2024/varrr-image.webp": {
+      "width": 605,
+      "height": 345,
+      "local": false
+    },
+    "blog/pirate-chain-news-may-2024/monezon-1bc5de6baf092cbca41500a1dfc84f3c.webp": {
+      "width": 1280,
+      "height": 334,
+      "local": false
+    },
+    "blog/pirate-chain-news-may-2024/pirate-chain-news-become-ungovernable-logo.webp": {
+      "width": 1001,
+      "height": 497,
+      "local": false
+    },
+    "blog/pirate-chain-news-may-2024/pirate-chain-news-crypto-miners-for-sale.webp": {
+      "width": 850,
+      "height": 450,
+      "local": false
+    },
+    "blog/pirate-chain-news-may-2024/pirate-chain-news-defcon-logo.webp": {
+      "width": 700,
+      "height": 178,
+      "local": false
+    },
+    "blog/pirate-chain-news-may-2024/pirate-chain-news-enemies-of-the-state-logo.webp": {
+      "width": 779,
+      "height": 347,
+      "local": false
+    },
+    "blog/pirate-chain-news-may-2024/pirate-chain-news-fluffy-pony-monezon-comment.webp": {
+      "width": 898,
+      "height": 720,
+      "local": false
+    },
+    "blog/pirate-chain-news-may-2024/pirate-chain-news-may-2024-cover.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-news-may-2024/pirate-chain-news-nonsensus-logo.webp": {
+      "width": 1024,
+      "height": 341,
+      "local": false
+    },
+    "blog/pirate-chain-news-october-2024-key-insights/monerotopia1.webp": {
+      "width": 1000,
+      "height": 750,
+      "local": false
+    },
+    "blog/pirate-chain-news-october-2024-key-insights/monerotopia2.webp": {
+      "width": 768,
+      "height": 1024,
+      "local": false
+    },
+    "blog/pirate-chain-news-october-2024-key-insights/monerotopia24-banner.webp": {
+      "width": 818,
+      "height": 310,
+      "local": false
+    },
+    "blog/pirate-chain-news-october-2024-key-insights/pirate-chain-news-october-2024-key-insights-cover.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-news-september-2024-key-insights/arrr-halving-image.webp": {
+      "width": 718,
+      "height": 404,
+      "local": false
+    },
+    "blog/pirate-chain-news-september-2024-key-insights/pirate-chain-news-september-2024-key-cover.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2020-edition/edm62unx0aebqelpart1.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2020-edition/edomn2axoauditx.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2020-edition/komodo-ann.webp": {
+      "width": 300,
+      "height": 167,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2020-edition/pirate-chain-newsletter-august-2020-edition-cover.webp": {
+      "width": 1280,
+      "height": 671,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2020-edition/pirate-chain-wallets-for-arrr.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2020-edition/posts-bittube-33838-1598515363438.webp": {
+      "width": 1280,
+      "height": 721,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2020-edition/screen-shot-2020-08-30-at-2-38-27-pm.webp": {
+      "width": 1280,
+      "height": 1714,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2020-edition/screen-shot-2020-08-31-at-2-37-21-pm.webp": {
+      "width": 1024,
+      "height": 389,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2020-edition/screen-shot-2020-08-31-at-2-37-35-pm.webp": {
+      "width": 1024,
+      "height": 476,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2020-edition/screen-shot-2020-09-16-at-10-22-56-pm.webp": {
+      "width": 1280,
+      "height": 670,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2020-edition/screen-shot-2020-09-17-at-12-22-16-am.webp": {
+      "width": 1280,
+      "height": 1328,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2020-edition/screen-shot-2020-09-18-at-10-57-13-pm.webp": {
+      "width": 1024,
+      "height": 41,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2020-edition/screen-shot-2020-09-18-at-10-58-00-pm.webp": {
+      "width": 1024,
+      "height": 484,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2022-edition/arrr-currency-1.webp": {
+      "width": 1280,
+      "height": 550,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2022-edition/arrrmada-com-6.webp": {
+      "width": 255,
+      "height": 53,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2022-edition/atomicdex-pic.webp": {
+      "width": 1280,
+      "height": 384,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2022-edition/august-monthly-update-2022-post-1.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2022-edition/barrrter-1.webp": {
+      "width": 1280,
+      "height": 1280,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2022-edition/coming-contest-2022-1.webp": {
+      "width": 1280,
+      "height": 1065,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2022-edition/crowetic-from-qortal-4.webp": {
+      "width": 764,
+      "height": 508,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2022-edition/final-words-7.webp": {
+      "width": 587,
+      "height": 587,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2022-edition/jackary-from-vyfinance-3.webp": {
+      "width": 242,
+      "height": 367,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2022-edition/lootz-event-pirate-in-the-park-1.webp": {
+      "width": 1280,
+      "height": 1706,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2022-edition/pirate-chain-newsletter-august-2022-edition-cover.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2022-edition/plcl-1.webp": {
+      "width": 1280,
+      "height": 237,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2022-edition/polycryptoblog-from-atomicdex-2.webp": {
+      "width": 320,
+      "height": 409,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2022-edition/qortal-x-pirate-1.webp": {
+      "width": 1280,
+      "height": 854,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2022-edition/rafael-laverde-from-the-crypto-vigilante-5.webp": {
+      "width": 487,
+      "height": 186,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2022-edition/social-media-1.webp": {
+      "width": 375,
+      "height": 504,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-august-2022-edition/stealthex-pic.webp": {
+      "width": 1280,
+      "height": 364,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-december-2020-edition/2021-roadmap-ann.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-december-2020-edition/bp-copy-5-5.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-december-2020-edition/bp-copy-9-12.webp": {
+      "width": 1280,
+      "height": 717,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-december-2020-edition/burstbpsaa.webp": {
+      "width": 1024,
+      "height": 577,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-december-2020-edition/burstbpsaa2.webp": {
+      "width": 1280,
+      "height": 723,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-december-2020-edition/emoji-burning-money.webp": {
+      "width": 128,
+      "height": 128,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-december-2020-edition/emoji-pirate-galleon.webp": {
+      "width": 128,
+      "height": 128,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-december-2020-edition/emoji-pirate-p.webp": {
+      "width": 122,
+      "height": 128,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-december-2020-edition/pirate-chain-newsletter-december-2020-01.webp": {
+      "width": 1280,
+      "height": 1280,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-december-2020-edition/pirate-chain-newsletter-december-2020-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-december-2020-edition/pirate-side-chat.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-december-2020-edition/piratepay-gateway.webp": {
+      "width": 1024,
+      "height": 536,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-december-2020-edition/roadmap.webp": {
+      "width": 1024,
+      "height": 782,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-december-2020-edition/screen-shot-2020-11-07-at-7-29-00-pm.webp": {
+      "width": 1280,
+      "height": 1336,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-december-2020-edition/screen-shot-2020-11-23-at-11-59-01-pm.webp": {
+      "width": 1024,
+      "height": 76,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-december-2020-edition/screen-shot-2020-12-02-at-5-48-32-pm.webp": {
+      "width": 1280,
+      "height": 669,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-december-2020-edition/screen-shot-2020-12-26-at-9-09-31-am.webp": {
+      "width": 1024,
+      "height": 247,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-edition-013/btccompanies.webp": {
+      "width": 1024,
+      "height": 521,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-edition-013/dreamtim-14.webp": {
+      "width": 1280,
+      "height": 671,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-edition-013/photo-1597781914467-a5b93258e748.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-edition-013/pirate-chain-newsletter-edition-013-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-edition-013/screen-shot-2020-09-06-at-9-52-21-pm.webp": {
+      "width": 1024,
+      "height": 802,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-edition-013/screen-shot-2020-10-20-at-10-50-57-pm.webp": {
+      "width": 1024,
+      "height": 555,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-edition-013/screen-shot-2020-10-20-at-11-02-51-pm.webp": {
+      "width": 1024,
+      "height": 472,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-edition-013/screen-shot-2020-10-22-at-10-47-47-pm.webp": {
+      "width": 845,
+      "height": 1024,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-edition-013/shurli.webp": {
+      "width": 1280,
+      "height": 682,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-edition-013/zeroverse.webp": {
+      "width": 498,
+      "height": 1024,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-edition-013/zeroverse2.webp": {
+      "width": 1280,
+      "height": 2633,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-november-2020-edition/agnfab.webp": {
+      "width": 1024,
+      "height": 630,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-november-2020-edition/btdex.webp": {
+      "width": 1024,
+      "height": 606,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-november-2020-edition/forge.webp": {
+      "width": 1280,
+      "height": 1161,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-november-2020-edition/philarrr.webp": {
+      "width": 1280,
+      "height": 1568,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-november-2020-edition/pirate-chain-newsletter-november-2020-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-november-2020-edition/screen-shot-2020-10-20-at-10-50-57-pm.webp": {
+      "width": 1024,
+      "height": 555,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-november-2020-edition/screen-shot-2020-11-23-at-10-11-51-pm.webp": {
+      "width": 1024,
+      "height": 627,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-november-2020-edition/screen-shot-2020-11-23-at-11-17-32-pm.webp": {
+      "width": 1024,
+      "height": 957,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-november-2020-edition/screen-shot-2020-11-23-at-11-35-37-pm.webp": {
+      "width": 1280,
+      "height": 893,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-november-2020-edition/screen-shot-2020-11-23-at-11-58-49-pm.webp": {
+      "width": 1024,
+      "height": 233,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-november-2020-edition/screen-shot-2020-11-23-at-11-59-01-pm.webp": {
+      "width": 1024,
+      "height": 76,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-november-2020-edition/screen-shot-2020-11-23-at-7-33-16-pm.webp": {
+      "width": 1024,
+      "height": 496,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-november-2020-edition/screen-shot-2020-11-23-at-9-22-56-pm.webp": {
+      "width": 1024,
+      "height": 565,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-november-2020-edition/screen-shot-2020-11-23-at-9-40-46-pm.webp": {
+      "width": 1024,
+      "height": 410,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-november-2020-edition/screen-shot-2020-11-23-at-9-41-00-pm.webp": {
+      "width": 1280,
+      "height": 800,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-november-2020-edition/screen-shot-2020-11-24-at-12-14-41-am.webp": {
+      "width": 1280,
+      "height": 1619,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-november-2020-edition/seethewizard1.webp": {
+      "width": 1280,
+      "height": 1568,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-november-2020-edition/seethewizard2.webp": {
+      "width": 287,
+      "height": 300,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-november-2020-edition/seethewizard3.webp": {
+      "width": 292,
+      "height": 300,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-november-2020-edition/seethewizard4.webp": {
+      "width": 1280,
+      "height": 1568,
+      "local": false
+    },
+    "blog/pirate-chain-newsletter-november-2020-edition/seethewizard5.webp": {
+      "width": 300,
+      "height": 300,
+      "local": false
+    },
+    "blog/pirate-chain-ngu-technology/bitcoin-chart.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/pirate-chain-ngu-technology/github.webp": {
+      "width": 1024,
+      "height": 320,
+      "local": false
+    },
+    "blog/pirate-chain-ngu-technology/halvening-image.webp": {
+      "width": 1024,
+      "height": 764,
+      "local": false
+    },
+    "blog/pirate-chain-ngu-technology/halving.webp": {
+      "width": 1024,
+      "height": 630,
+      "local": false
+    },
+    "blog/pirate-chain-ngu-technology/pirate-chain-ngu-technology-cover.webp": {
+      "width": 1280,
+      "height": 789,
+      "local": false
+    },
+    "blog/pirate-chain-ngu-technology/stock-to-flow-ratio.webp": {
+      "width": 1024,
+      "height": 507,
+      "local": false
+    },
+    "blog/pirate-chain-november-update/ghostshipos-image.webp": {
+      "width": 1280,
+      "height": 722,
+      "local": false
+    },
+    "blog/pirate-chain-november-update/photobooth1.webp": {
+      "width": 1280,
+      "height": 1709,
+      "local": false
+    },
+    "blog/pirate-chain-november-update/pirate-chain-november-update-cover.webp": {
+      "width": 1280,
+      "height": 692,
+      "local": false
+    },
+    "blog/pirate-chain-november-update/pirate-chain-november.webp": {
+      "width": 1024,
+      "height": 1024,
+      "local": false
+    },
+    "blog/pirate-chain-november-update/pwf-group.webp": {
+      "width": 1280,
+      "height": 721,
+      "local": false
+    },
+    "blog/pirate-chain-november-update/pwf-photo.webp": {
+      "width": 1280,
+      "height": 1280,
+      "local": false
+    },
+    "blog/pirate-chain-november-update/screen-shot-2019-12-07-at-3-40-10-pm.webp": {
+      "width": 1024,
+      "height": 553,
+      "local": false
+    },
+    "blog/pirate-chain-november-update/screen-shot-2019-12-08-at-12-06-04-am.webp": {
+      "width": 1024,
+      "height": 163,
+      "local": false
+    },
+    "blog/pirate-chain-november-update/screen-shot-2019-12-08-at-12-06-37-am.webp": {
+      "width": 1280,
+      "height": 1160,
+      "local": false
+    },
+    "blog/pirate-chain-november-update/tom-wechat.webp": {
+      "width": 232,
+      "height": 300,
+      "local": false
+    },
+    "blog/pirate-chain-quarterly-report-q1-2026/pirate-chain-quarterly-report-q1-2026-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": true
+    },
+    "blog/pirate-chain-skips-a-generation-arrr-moves-directly-to-ironwood/ironwood-comp-chart-subset-font-final-1.webp": {
+      "width": 1280,
+      "height": 858,
+      "local": false
+    },
+    "blog/pirate-chain-skips-a-generation-arrr-moves-directly-to-ironwood/ironwood-protocol-lineage-subset-font.webp": {
+      "width": 1280,
+      "height": 350,
+      "local": false
+    },
+    "blog/pirate-chain-skips-a-generation-arrr-moves-directly-to-ironwood/pirate-chain-skips-a-generation-arrr-moves-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": true
+    },
+    "blog/pirate-chain-the-privacy-blockchain-introduces-piratepay/pirate-chain-the-privacy-blockchain-cover.webp": {
+      "width": 1200,
+      "height": 628,
+      "local": false
+    },
+    "blog/pirate-chain-the-privacy-blockchain-introduces-piratepay/pirate-pay-ecommerce-solution-for-websites.webp": {
+      "width": 1280,
+      "height": 667,
+      "local": false
+    },
+    "blog/pirate-chain-undergoes-qa-testing-and-security-review/audit-results.webp": {
+      "width": 1280,
+      "height": 651,
+      "local": false
+    },
+    "blog/pirate-chain-undergoes-qa-testing-and-security-review/cyber-unit-technologies.webp": {
+      "width": 1024,
+      "height": 107,
+      "local": false
+    },
+    "blog/pirate-chain-undergoes-qa-testing-and-security-review/pirate-chain-undergoes-qa-testing-and-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/pirate-chain-undergoes-qa-testing-and-security-review/security-review.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/pirate-chain-update/atomicdex-e1573566142139.webp": {
+      "width": 1280,
+      "height": 644,
+      "local": false
+    },
+    "blog/pirate-chain-update/birthday2.webp": {
+      "width": 300,
+      "height": 225,
+      "local": false
+    },
+    "blog/pirate-chain-update/birthday3.webp": {
+      "width": 300,
+      "height": 228,
+      "local": false
+    },
+    "blog/pirate-chain-update/casino-screenshot.webp": {
+      "width": 1280,
+      "height": 1493,
+      "local": false
+    },
+    "blog/pirate-chain-update/ghostshipos-image.webp": {
+      "width": 1280,
+      "height": 722,
+      "local": false
+    },
+    "blog/pirate-chain-update/jl-zatomicdex-screenshot.webp": {
+      "width": 1024,
+      "height": 349,
+      "local": false
+    },
+    "blog/pirate-chain-update/mjay-art-of-the-month-2.webp": {
+      "width": 1280,
+      "height": 1134,
+      "local": false
+    },
+    "blog/pirate-chain-update/mjay-art-of-the-month.webp": {
+      "width": 300,
+      "height": 266,
+      "local": false
+    },
+    "blog/pirate-chain-update/pirate-banner2.webp": {
+      "width": 1280,
+      "height": 1152,
+      "local": false
+    },
+    "blog/pirate-chain-update/pirate-chain-update-cover.webp": {
+      "width": 1136,
+      "height": 387,
+      "local": false
+    },
+    "blog/pirate-chain-update/pwf-photobooth.webp": {
+      "width": 1280,
+      "height": 1153,
+      "local": false
+    },
+    "blog/pirate-chain-update/screen-shot-2019-11-11-at-5-48-44-pm.webp": {
+      "width": 1280,
+      "height": 795,
+      "local": false
+    },
+    "blog/pirate-chain-update/screen-shot-2019-11-11-at-5-52-35-pm.webp": {
+      "width": 1280,
+      "height": 973,
+      "local": false
+    },
+    "blog/pirate-chain-update/screen-shot-2019-11-11-at-5-53-58-pm.webp": {
+      "width": 1280,
+      "height": 1287,
+      "local": false
+    },
+    "blog/pirate-chain-update/screen-shot-2019-11-11-at-8-49-25-pm.webp": {
+      "width": 1024,
+      "height": 974,
+      "local": false
+    },
+    "blog/pirate-chain-update/tortuga.webp": {
+      "width": 237,
+      "height": 300,
+      "local": false
+    },
+    "blog/pirate-life-now-includes-a-casino/category-jolly-roger-wikimedia-commons.webp": {
+      "width": 250,
+      "height": 167,
+      "local": false
+    },
+    "blog/pirate-life-now-includes-a-casino/pirate-life-casino.webp": {
+      "width": 1024,
+      "height": 569,
+      "local": false
+    },
+    "blog/pirate-life-now-includes-a-casino/pirate-life-now-includes-a-casino-01.webp": {
+      "width": 1024,
+      "height": 1024,
+      "local": false
+    },
+    "blog/pirate-life-now-includes-a-casino/pirate-life-now-includes-a-casino-cover.webp": {
+      "width": 1200,
+      "height": 667,
+      "local": false
+    },
+    "blog/pirate-operating-system-1-0-ghostship-os/pirate-chain-ghostship-os.webp": {
+      "width": 1024,
+      "height": 546,
+      "local": false
+    },
+    "blog/pirate-operating-system-1-0-ghostship-os/pirate-operating-system-1-0-ghostship-os-cover.webp": {
+      "width": 1040,
+      "height": 555,
+      "local": false
+    },
+    "blog/piratechain-may-update-2019/arrr-usd-pairs-on-graviex-net.webp": {
+      "width": 718,
+      "height": 51,
+      "local": false
+    },
+    "blog/piratechain-may-update-2019/as-the-top-producing-test-net-notary-node-mrlynch.webp": {
+      "width": 1245,
+      "height": 832,
+      "local": false
+    },
+    "blog/piratechain-may-update-2019/dukeleto-the-captain-we-needed-but-never-knew.webp": {
+      "width": 808,
+      "height": 678,
+      "local": false
+    },
+    "blog/piratechain-may-update-2019/fun-fact-ptyx-is-why-fishyguts-became-enamored.webp": {
+      "width": 1264,
+      "height": 578,
+      "local": false
+    },
+    "blog/piratechain-may-update-2019/in-closing-16.webp": {
+      "width": 1280,
+      "height": 1196,
+      "local": false
+    },
+    "blog/piratechain-may-update-2019/integration-development-3.webp": {
+      "width": 453,
+      "height": 948,
+      "local": false
+    },
+    "blog/piratechain-may-update-2019/memo-fields-being-used-for-something-get-right.webp": {
+      "width": 835,
+      "height": 349,
+      "local": false
+    },
+    "blog/piratechain-may-update-2019/notary-rewards-funding-proposition-from-our.webp": {
+      "width": 762,
+      "height": 874,
+      "local": false
+    },
+    "blog/piratechain-may-update-2019/pirate-broke-into-the-top-200-within-the-first.webp": {
+      "width": 717,
+      "height": 473,
+      "local": false
+    },
+    "blog/piratechain-may-update-2019/pirate-may-update.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/piratechain-may-update-2019/pirate-paid-duke-leto-a-bounty-for-this-merged.webp": {
+      "width": 747,
+      "height": 487,
+      "local": false
+    },
+    "blog/piratechain-may-update-2019/piratechain-may-update-2019-cover.webp": {
+      "width": 1200,
+      "height": 400,
+      "local": false
+    },
+    "blog/piratechain-may-update-2019/starchain-capital-investment-portfolio-example.webp": {
+      "width": 773,
+      "height": 601,
+      "local": false
+    },
+    "blog/piratechain-may-update-2019/thank-you-mrlynch-our-newest-full-time-developer.webp": {
+      "width": 884,
+      "height": 398,
+      "local": false
+    },
+    "blog/piratechain-may-update-2019/the-very-last-256-block-reward-7-transactions-in.webp": {
+      "width": 750,
+      "height": 1091,
+      "local": false
+    },
+    "blog/piratechain-may-update-2019/these-items-are-general-core-community-items.webp": {
+      "width": 828,
+      "height": 2560,
+      "local": false
+    },
+    "blog/piratechain-may-update-2019/this-market-cap-figure-was-after-a-20-pullback.webp": {
+      "width": 1032,
+      "height": 702,
+      "local": false
+    },
+    "blog/piratechain-may-update-2019/this-offer-is-still-live-if-anyone-wants-to-try.webp": {
+      "width": 706,
+      "height": 838,
+      "local": false
+    },
+    "blog/supporting-the-play-for-good-charity-event/supporting-the-play-for-good-charity-event-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/the-bpsaa-introduces-new-member/ergo.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/the-bpsaa-introduces-new-member/the-bpsaa-introduces-new-member-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/the-most-anonymous-cryptocurrency-listed-on-the-safe-trade-exchange/safe-trade-exchange.webp": {
+      "width": 1024,
+      "height": 567,
+      "local": false
+    },
+    "blog/the-most-anonymous-cryptocurrency-listed-on-the-safe-trade-exchange/the-most-anonymous-cryptocurrency-listed-on-cover.webp": {
+      "width": 1186,
+      "height": 657,
+      "local": false
+    },
+    "blog/the-pirate-chain-halvening/screen-shot-2020-02-16-at-11-08-21-pm.webp": {
+      "width": 1024,
+      "height": 705,
+      "local": false
+    },
+    "blog/the-pirate-chain-halvening/the-pirate-chain-halvening-cover.webp": {
+      "width": 1080,
+      "height": 608,
+      "local": false
+    },
+    "blog/the-pirate-chain-pgp-public-key/pirate.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/the-pirate-chain-pgp-public-key/the-pirate-chain-pgp-public-key-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/the-pirate-post-april-2021-edition/live.webp": {
+      "width": 300,
+      "height": 169,
+      "local": false
+    },
+    "blog/the-pirate-post-april-2021-edition/pirate-events-mexico-anarchapulco-2021.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/the-pirate-post-april-2021-edition/pirate-side-chat.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/the-pirate-post-april-2021-edition/saplinganonsetplotleftcircle.webp": {
+      "width": 1024,
+      "height": 735,
+      "local": false
+    },
+    "blog/the-pirate-post-april-2021-edition/saplinganonsetplotrightcircle.webp": {
+      "width": 1024,
+      "height": 735,
+      "local": false
+    },
+    "blog/the-pirate-post-april-2021-edition/screen-shot-2020-11-23-at-11-59-01-pm.webp": {
+      "width": 1024,
+      "height": 76,
+      "local": false
+    },
+    "blog/the-pirate-post-april-2021-edition/screen-shot-2021-04-17-at-10-22-18-pm.webp": {
+      "width": 1024,
+      "height": 754,
+      "local": false
+    },
+    "blog/the-pirate-post-april-2021-edition/screen-shot-2021-04-17-at-10-51-15-pm.webp": {
+      "width": 1024,
+      "height": 604,
+      "local": false
+    },
+    "blog/the-pirate-post-april-2021-edition/screen-shot-2021-04-18-at-12-21-01-am.webp": {
+      "width": 1024,
+      "height": 590,
+      "local": false
+    },
+    "blog/the-pirate-post-april-2021-edition/screen-shot-2021-04-18-at-12-23-27-am.webp": {
+      "width": 1024,
+      "height": 584,
+      "local": false
+    },
+    "blog/the-pirate-post-april-2021-edition/screen-shot-2021-04-18-at-12-34-26-am.webp": {
+      "width": 1024,
+      "height": 584,
+      "local": false
+    },
+    "blog/the-pirate-post-april-2021-edition/screen-shot-2021-04-21-at-11-24-28-pm.webp": {
+      "width": 1024,
+      "height": 263,
+      "local": false
+    },
+    "blog/the-pirate-post-april-2021-edition/the-pirate-post-april-2021-edition-cover.webp": {
+      "width": 1280,
+      "height": 721,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/950august.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/certificate-drone-397.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/certificate-drone-412.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/certificate-drone-453.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/certificate-drone-462.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/certificate-drone-506.webp": {
+      "width": 1280,
+      "height": 1920,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/certificate-drone-508.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/cyber-unit-tech.webp": {
+      "width": 1024,
+      "height": 286,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/emoji-burning-money.webp": {
+      "width": 128,
+      "height": 128,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/emoji-pirate-galleon.webp": {
+      "width": 128,
+      "height": 128,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/emoji-piratechain.webp": {
+      "width": 128,
+      "height": 128,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/emoji-piratex.webp": {
+      "width": 128,
+      "height": 128,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/emoji-skull-2.webp": {
+      "width": 128,
+      "height": 128,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/live.webp": {
+      "width": 300,
+      "height": 169,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/pirate-side-chat.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/screen-shot-2020-11-23-at-11-59-01-pm.webp": {
+      "width": 1024,
+      "height": 76,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/screen-shot-2021-07-27-at-6-49-59-pm.webp": {
+      "width": 1024,
+      "height": 584,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/screen-shot-2021-08-08-at-12-17-27-am.webp": {
+      "width": 1024,
+      "height": 481,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/screen-shot-2021-08-08-at-12-18-39-am.webp": {
+      "width": 1024,
+      "height": 501,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/screen-shot-2021-08-09-at-9-14-58-pm-1.webp": {
+      "width": 1024,
+      "height": 492,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/screen-shot-2021-08-22-at-10-34-59-pm-2.webp": {
+      "width": 1058,
+      "height": 264,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/screen-shot-2021-08-22-at-10-34-59-pm.webp": {
+      "width": 1280,
+      "height": 320,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/the-pirate-post-august-2021-edition-01.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/the-pirate-post-august-2021-edition-02.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/the-pirate-post-august-2021-edition-03.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/the-pirate-post-august-2021-edition-04.webp": {
+      "width": 1280,
+      "height": 1920,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/the-pirate-post-august-2021-edition-05.webp": {
+      "width": 1146,
+      "height": 597,
+      "local": false
+    },
+    "blog/the-pirate-post-august-2021-edition/the-pirate-post-august-2021-edition-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/bittube-33838-1610733422461.webp": {
+      "width": 1280,
+      "height": 719,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/bittube-33838-1611327110933.webp": {
+      "width": 1280,
+      "height": 714,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/bp-copy-17.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/bp-copy-9-1.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/euhuuttwqaafwp3.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/live.webp": {
+      "width": 1018,
+      "height": 573,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/mayhem-marketing-pirate.webp": {
+      "width": 1280,
+      "height": 611,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/pirate-health-care.webp": {
+      "width": 1280,
+      "height": 1310,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/pirate-side-chat.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/screen-shot-2020-11-23-at-11-59-01-pm.webp": {
+      "width": 1024,
+      "height": 76,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/screen-shot-2021-01-03-at-4-20-52-pm.webp": {
+      "width": 1024,
+      "height": 560,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/screen-shot-2021-01-03-at-4-20-57-pm.webp": {
+      "width": 1024,
+      "height": 560,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/screen-shot-2021-01-03-at-4-21-02-pm.webp": {
+      "width": 1024,
+      "height": 560,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/screen-shot-2021-01-20-at-7-52-00-pm.webp": {
+      "width": 1024,
+      "height": 530,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/screen-shot-2021-01-23-at-10-28-34-pm.webp": {
+      "width": 1024,
+      "height": 618,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/screen-shot-2021-02-24-at-6-11-34-pm.webp": {
+      "width": 1024,
+      "height": 604,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/screen-shot-2021-02-28-at-1-20-45-pm.webp": {
+      "width": 1024,
+      "height": 542,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/screen-shot-2021-02-28-at-1-41-29-pm.webp": {
+      "width": 1024,
+      "height": 672,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/screen-shot-2021-02-28-at-1-42-20-pm.webp": {
+      "width": 1024,
+      "height": 413,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/screen-shot-2021-02-28-at-1-42-29-pm.webp": {
+      "width": 1024,
+      "height": 616,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/screen-shot-2021-02-28-at-1-46-29-pm.webp": {
+      "width": 1024,
+      "height": 669,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/screen-shot-2021-02-28-at-1-48-33-pm.webp": {
+      "width": 1024,
+      "height": 618,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/screen-shot-2021-02-28-at-11-03-31-am.webp": {
+      "width": 1024,
+      "height": 571,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/screen-shot-2021-02-28-at-12-01-50-pm.webp": {
+      "width": 1280,
+      "height": 1794,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/screen-shot-2021-02-28-at-12-14-27-am.webp": {
+      "width": 1024,
+      "height": 372,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/screen-shot-2021-02-28-at-12-47-33-pm.webp": {
+      "width": 1005,
+      "height": 599,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/screen-shot-2021-02-28-at-12-48-15-pm.webp": {
+      "width": 1005,
+      "height": 478,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/screen-shot-2021-02-28-at-2-05-48-pm.webp": {
+      "width": 1024,
+      "height": 260,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/the-pirate-post-february-2021-edition-01.webp": {
+      "width": 1280,
+      "height": 613,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/the-pirate-post-february-2021-edition-cover.webp": {
+      "width": 1071,
+      "height": 598,
+      "local": false
+    },
+    "blog/the-pirate-post-february-2021-edition/treasure-chest-crypto-wallet.webp": {
+      "width": 1024,
+      "height": 341,
+      "local": false
+    },
+    "blog/the-pirate-post-january-2021-edition/btdex-private-pirate.webp": {
+      "width": 1280,
+      "height": 960,
+      "local": false
+    },
+    "blog/the-pirate-post-january-2021-edition/cryptorich.webp": {
+      "width": 1024,
+      "height": 311,
+      "local": false
+    },
+    "blog/the-pirate-post-january-2021-edition/dragonbpsaa.webp": {
+      "width": 1019,
+      "height": 569,
+      "local": false
+    },
+    "blog/the-pirate-post-january-2021-edition/emoji-pirate.webp": {
+      "width": 128,
+      "height": 128,
+      "local": false
+    },
+    "blog/the-pirate-post-january-2021-edition/ept5me4xiai4uu.webp": {
+      "width": 1024,
+      "height": 580,
+      "local": false
+    },
+    "blog/the-pirate-post-january-2021-edition/epudgx0xyaicp91.webp": {
+      "width": 1024,
+      "height": 577,
+      "local": false
+    },
+    "blog/the-pirate-post-january-2021-edition/halvingblock.webp": {
+      "width": 1024,
+      "height": 304,
+      "local": false
+    },
+    "blog/the-pirate-post-january-2021-edition/incognito.webp": {
+      "width": 1280,
+      "height": 1280,
+      "local": false
+    },
+    "blog/the-pirate-post-january-2021-edition/pirate-side-chat.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/the-pirate-post-january-2021-edition/piratepaybanner.webp": {
+      "width": 1024,
+      "height": 536,
+      "local": false
+    },
+    "blog/the-pirate-post-january-2021-edition/privacysidechatqortal.webp": {
+      "width": 250,
+      "height": 300,
+      "local": false
+    },
+    "blog/the-pirate-post-january-2021-edition/screen-shot-2020-11-23-at-11-59-01-pm.webp": {
+      "width": 1024,
+      "height": 76,
+      "local": false
+    },
+    "blog/the-pirate-post-january-2021-edition/screen-shot-2020-12-15-at-9-55-34-pm.webp": {
+      "width": 1024,
+      "height": 412,
+      "local": false
+    },
+    "blog/the-pirate-post-january-2021-edition/screen-shot-2021-01-03-at-3-59-47-pm.webp": {
+      "width": 1024,
+      "height": 653,
+      "local": false
+    },
+    "blog/the-pirate-post-january-2021-edition/screen-shot-2021-01-18-at-3-03-22-pm.webp": {
+      "width": 1280,
+      "height": 308,
+      "local": false
+    },
+    "blog/the-pirate-post-january-2021-edition/the-pirate-post-january-2021-edition-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/the-pirate-post-july-2021-edition/emoji-burning-money.webp": {
+      "width": 128,
+      "height": 128,
+      "local": false
+    },
+    "blog/the-pirate-post-july-2021-edition/emoji-pirate-galleon.webp": {
+      "width": 128,
+      "height": 128,
+      "local": false
+    },
+    "blog/the-pirate-post-july-2021-edition/emoji-pirate-p.webp": {
+      "width": 122,
+      "height": 128,
+      "local": false
+    },
+    "blog/the-pirate-post-july-2021-edition/emoji-piratechain.webp": {
+      "width": 128,
+      "height": 128,
+      "local": false
+    },
+    "blog/the-pirate-post-july-2021-edition/emoji-piratex.webp": {
+      "width": 128,
+      "height": 128,
+      "local": false
+    },
+    "blog/the-pirate-post-july-2021-edition/emoji-skull-2.webp": {
+      "width": 128,
+      "height": 128,
+      "local": false
+    },
+    "blog/the-pirate-post-july-2021-edition/kucoin-ann.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/the-pirate-post-july-2021-edition/live.webp": {
+      "width": 300,
+      "height": 169,
+      "local": false
+    },
+    "blog/the-pirate-post-july-2021-edition/pics-1.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/the-pirate-post-july-2021-edition/pics-11.webp": {
+      "width": 1069,
+      "height": 597,
+      "local": false
+    },
+    "blog/the-pirate-post-july-2021-edition/pics-12.webp": {
+      "width": 1069,
+      "height": 597,
+      "local": false
+    },
+    "blog/the-pirate-post-july-2021-edition/pics-9.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/the-pirate-post-july-2021-edition/pics.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/the-pirate-post-july-2021-edition/pirate-side-chat.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/the-pirate-post-july-2021-edition/porupirate.webp": {
+      "width": 512,
+      "height": 597,
+      "local": false
+    },
+    "blog/the-pirate-post-july-2021-edition/screen-shot-2020-11-23-at-11-59-01-pm.webp": {
+      "width": 1024,
+      "height": 76,
+      "local": false
+    },
+    "blog/the-pirate-post-july-2021-edition/screen-shot-2021-05-30-at-2-27-47-pm.webp": {
+      "width": 1024,
+      "height": 659,
+      "local": false
+    },
+    "blog/the-pirate-post-july-2021-edition/screen-shot-2021-07-09-at-11-35-40-pm.webp": {
+      "width": 300,
+      "height": 171,
+      "local": false
+    },
+    "blog/the-pirate-post-july-2021-edition/screen-shot-2021-07-27-at-6-49-59-pm.webp": {
+      "width": 1024,
+      "height": 584,
+      "local": false
+    },
+    "blog/the-pirate-post-july-2021-edition/screen-shot-2021-08-04-at-4-40-44-pm.webp": {
+      "width": 1280,
+      "height": 259,
+      "local": false
+    },
+    "blog/the-pirate-post-july-2021-edition/showntell.webp": {
+      "width": 896,
+      "height": 597,
+      "local": false
+    },
+    "blog/the-pirate-post-july-2021-edition/the-gate-io-launch.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/the-pirate-post-july-2021-edition/the-pirate-post-july-2021-edition-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/the-pirate-post-june-2021-edition/3te35hth7d871.webp": {
+      "width": 960,
+      "height": 720,
+      "local": false
+    },
+    "blog/the-pirate-post-june-2021-edition/digifinex-exchange.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/the-pirate-post-june-2021-edition/e5ihadbwyai-lkn.webp": {
+      "width": 1024,
+      "height": 615,
+      "local": false
+    },
+    "blog/the-pirate-post-june-2021-edition/emoji-burning-money.webp": {
+      "width": 128,
+      "height": 128,
+      "local": false
+    },
+    "blog/the-pirate-post-june-2021-edition/emoji-pirate-galleon.webp": {
+      "width": 128,
+      "height": 128,
+      "local": false
+    },
+    "blog/the-pirate-post-june-2021-edition/emoji-piratechain.webp": {
+      "width": 128,
+      "height": 128,
+      "local": false
+    },
+    "blog/the-pirate-post-june-2021-edition/emoji-piratex.webp": {
+      "width": 128,
+      "height": 128,
+      "local": false
+    },
+    "blog/the-pirate-post-june-2021-edition/emoji-skull-2.webp": {
+      "width": 128,
+      "height": 128,
+      "local": false
+    },
+    "blog/the-pirate-post-june-2021-edition/image-1024x495-1.webp": {
+      "width": 1024,
+      "height": 495,
+      "local": false
+    },
+    "blog/the-pirate-post-june-2021-edition/june-1.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/the-pirate-post-june-2021-edition/live.webp": {
+      "width": 300,
+      "height": 169,
+      "local": false
+    },
+    "blog/the-pirate-post-june-2021-edition/music-competition.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/the-pirate-post-june-2021-edition/pirate-chain-booth-miami.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/the-pirate-post-june-2021-edition/pirate-side-chat.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/the-pirate-post-june-2021-edition/screen-shot-2020-11-23-at-11-59-01-pm.webp": {
+      "width": 1024,
+      "height": 76,
+      "local": false
+    },
+    "blog/the-pirate-post-june-2021-edition/screen-shot-2021-05-30-at-2-24-37-pm.webp": {
+      "width": 1280,
+      "height": 1280,
+      "local": false
+    },
+    "blog/the-pirate-post-june-2021-edition/screen-shot-2021-05-30-at-2-24-44-pm.webp": {
+      "width": 1280,
+      "height": 1280,
+      "local": false
+    },
+    "blog/the-pirate-post-june-2021-edition/screen-shot-2021-05-30-at-2-24-50-pm.webp": {
+      "width": 1280,
+      "height": 1280,
+      "local": false
+    },
+    "blog/the-pirate-post-june-2021-edition/screen-shot-2021-05-30-at-2-24-57-pm.webp": {
+      "width": 1280,
+      "height": 1280,
+      "local": false
+    },
+    "blog/the-pirate-post-june-2021-edition/screen-shot-2021-06-03-at-3-40-36-pm.webp": {
+      "width": 1280,
+      "height": 752,
+      "local": false
+    },
+    "blog/the-pirate-post-june-2021-edition/screen-shot-2021-06-30-at-9-10-42-am.webp": {
+      "width": 1024,
+      "height": 504,
+      "local": false
+    },
+    "blog/the-pirate-post-june-2021-edition/screen-shot-2021-06-30-at-9-11-59-am.webp": {
+      "width": 1046,
+      "height": 254,
+      "local": false
+    },
+    "blog/the-pirate-post-june-2021-edition/the-pirate-post-june-2021-edition-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/the-pirate-post-june-2021-edition/unknown.webp": {
+      "width": 973,
+      "height": 216,
+      "local": false
+    },
+    "blog/the-pirate-post-march-2021-edition/btdex-private-pirate-1.webp": {
+      "width": 1280,
+      "height": 960,
+      "local": false
+    },
+    "blog/the-pirate-post-march-2021-edition/ergo.webp": {
+      "width": 1280,
+      "height": 722,
+      "local": false
+    },
+    "blog/the-pirate-post-march-2021-edition/euhuuttwqaafwp3.webp": {
+      "width": 1280,
+      "height": 722,
+      "local": false
+    },
+    "blog/the-pirate-post-march-2021-edition/gardenstatecrypto.webp": {
+      "width": 300,
+      "height": 225,
+      "local": false
+    },
+    "blog/the-pirate-post-march-2021-edition/gardenstatecrypto2.webp": {
+      "width": 1024,
+      "height": 476,
+      "local": false
+    },
+    "blog/the-pirate-post-march-2021-edition/pirate-events-mexico-anarchapulco-2021-2.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/the-pirate-post-march-2021-edition/pirate-events-mexico-anarchapulco-2021.webp": {
+      "width": 300,
+      "height": 168,
+      "local": false
+    },
+    "blog/the-pirate-post-march-2021-edition/pirate-side-chat.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/the-pirate-post-march-2021-edition/screen-shot-2020-11-23-at-11-59-01-pm.webp": {
+      "width": 1024,
+      "height": 76,
+      "local": false
+    },
+    "blog/the-pirate-post-march-2021-edition/screen-shot-2021-03-17-at-9-58-08-pm.webp": {
+      "width": 1024,
+      "height": 594,
+      "local": false
+    },
+    "blog/the-pirate-post-march-2021-edition/screen-shot-2021-03-18-at-10-12-57-pm.webp": {
+      "width": 1024,
+      "height": 576,
+      "local": false
+    },
+    "blog/the-pirate-post-march-2021-edition/screen-shot-2021-03-18-at-11-04-40-pm.webp": {
+      "width": 1024,
+      "height": 251,
+      "local": false
+    },
+    "blog/the-pirate-post-march-2021-edition/the-pirate-post-march-2021-edition-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/the-pirate-post-may-2021-edition/emoji-pirate-p.webp": {
+      "width": 122,
+      "height": 128,
+      "local": false
+    },
+    "blog/the-pirate-post-may-2021-edition/emoji-piratechain.webp": {
+      "width": 128,
+      "height": 128,
+      "local": false
+    },
+    "blog/the-pirate-post-may-2021-edition/emoji-piratesmile.webp": {
+      "width": 128,
+      "height": 128,
+      "local": false
+    },
+    "blog/the-pirate-post-may-2021-edition/emoji-piratex.webp": {
+      "width": 128,
+      "height": 128,
+      "local": false
+    },
+    "blog/the-pirate-post-may-2021-edition/emoji-treasure.webp": {
+      "width": 117,
+      "height": 128,
+      "local": false
+    },
+    "blog/the-pirate-post-may-2021-edition/kosius.webp": {
+      "width": 1280,
+      "height": 1280,
+      "local": false
+    },
+    "blog/the-pirate-post-may-2021-edition/live.webp": {
+      "width": 300,
+      "height": 169,
+      "local": false
+    },
+    "blog/the-pirate-post-may-2021-edition/mandatory-update.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/the-pirate-post-may-2021-edition/paper-copy-3.webp": {
+      "width": 1280,
+      "height": 715,
+      "local": false
+    },
+    "blog/the-pirate-post-may-2021-edition/pirate-side-chat.webp": {
+      "width": 1024,
+      "height": 683,
+      "local": false
+    },
+    "blog/the-pirate-post-may-2021-edition/screen-shot-2020-11-23-at-11-59-01-pm.webp": {
+      "width": 1024,
+      "height": 76,
+      "local": false
+    },
+    "blog/the-pirate-post-may-2021-edition/screen-shot-2021-04-16-at-3-36-42-pm.webp": {
+      "width": 1024,
+      "height": 1009,
+      "local": false
+    },
+    "blog/the-pirate-post-may-2021-edition/screen-shot-2021-05-30-at-3-50-56-pm.webp": {
+      "width": 1024,
+      "height": 526,
+      "local": false
+    },
+    "blog/the-pirate-post-may-2021-edition/screen-shot-2021-05-30-at-3-51-11-pm.webp": {
+      "width": 1024,
+      "height": 559,
+      "local": false
+    },
+    "blog/the-pirate-post-may-2021-edition/screen-shot-2021-05-30-at-5-45-17-pm.webp": {
+      "width": 1048,
+      "height": 250,
+      "local": false
+    },
+    "blog/the-pirate-post-may-2021-edition/the-pirate-post-may-2021-edition-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/the-pirate-post-may-2021-edition/treasure-chest-wallet.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/the-pirate-post-may-2021-edition/unknown-1.webp": {
+      "width": 1280,
+      "height": 480,
+      "local": false
+    },
+    "blog/the-price-of-centralization-why-pirate-chain-is-building-beyond-centralized-exchanges/donation-addresses-5.webp": {
+      "width": 1280,
+      "height": 531,
+      "local": false
+    },
+    "blog/the-price-of-centralization-why-pirate-chain-is-building-beyond-centralized-exchanges/frost-and-the-decentralized-exchange-ecosystem-2.webp": {
+      "width": 1280,
+      "height": 740,
+      "local": false
+    },
+    "blog/the-price-of-centralization-why-pirate-chain-is-building-beyond-centralized-exchanges/frost-and-the-decentralized-exchange-ecosystem.webp": {
+      "width": 1280,
+      "height": 660,
+      "local": false
+    },
+    "blog/the-price-of-centralization-why-pirate-chain-is-building-beyond-centralized-exchanges/the-price-of-centralization-why-pirate-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": true
+    },
+    "blog/the-price-of-centralization-why-pirate-chain-is-building-beyond-centralized-exchanges/the-true-cost-of-centralized-exchange-listings-2.webp": {
+      "width": 1280,
+      "height": 580,
+      "local": false
+    },
+    "blog/the-privacy-blockchain-makes-full-node-upgrades/full-blockchain-node-upgrades.webp": {
+      "width": 1280,
+      "height": 721,
+      "local": false
+    },
+    "blog/the-privacy-blockchain-makes-full-node-upgrades/the-privacy-blockchain-makes-full-node-cover.webp": {
+      "width": 1280,
+      "height": 721,
+      "local": false
+    },
+    "blog/top-pirate-chain-articles-in-the-media/bp-copy-2.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/top-pirate-chain-articles-in-the-media/top-pirate-chain-articles-in-the-media-cover.webp": {
+      "width": 1280,
+      "height": 720,
+      "local": false
+    },
+    "blog/treasure-chest-full-node-wallet-encryption-added/treasure-chest-full-node-wallet-encryption-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/treasure-chest-full-node-wallet-encryption-added/wallet-encryption.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/treasure-chest-the-new-full-node-wallet/treasure-chest-cryptocurrency-wallet.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/treasure-chest-the-new-full-node-wallet/treasure-chest-the-new-full-node-wallet-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/treasure-wallet-mandatory-update/mandatory-update.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/treasure-wallet-mandatory-update/treasure-chest.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/treasure-wallet-mandatory-update/treasure-wallet-mandatory-update-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/wall-street-vs-reddit-vs-privacy/hakernoon-article.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/wall-street-vs-reddit-vs-privacy/pirate.webp": {
+      "width": 1024,
+      "height": 572,
+      "local": false
+    },
+    "blog/wall-street-vs-reddit-vs-privacy/wall-street-vs-reddit-vs-privacy-cover.webp": {
+      "width": 1200,
+      "height": 670,
+      "local": false
+    },
+    "blog/watch-our-latest-promo-video/watch-our-latest-promo-video-cover.webp": {
+      "width": 1274,
+      "height": 717,
+      "local": false
+    }
+  },
+  "youtube": {
+    "_bbsbWaaluo": {
+      "file": "youtube/do-not-miss-out-why-pirate-chain-arrrr-will-_bbsbWaaluo.webp",
+      "width": 640,
+      "height": 480
+    },
+    "_pUH8lnkey0": {
+      "file": "youtube/pirate-chain-new-coin-developer-interview-_pUH8lnkey0.webp",
+      "width": 640,
+      "height": 480
+    },
+    "-5OszMmQO3w": {
+      "file": "youtube/monthly-update-november-2025-pirate-chain--5OszMmQO3w.webp",
+      "width": 640,
+      "height": 480
+    },
+    "-Cnv07S-Zeg": {
+      "file": "youtube/pirate-chain-arrr-100-thinking-about-price--Cnv07S-Zeg.webp",
+      "width": 480,
+      "height": 360
+    },
+    "0xdX9QqZHj8": {
+      "file": "youtube/dan-delaforce-pirate-chain-official-theme-0xdX9QqZHj8.webp",
+      "width": 640,
+      "height": 480
+    },
+    "0xvxraSjn8U": {
+      "file": "youtube/the-weekly-chat-with-danish-chaudhry-ceo-of-0xvxraSjn8U.webp",
+      "width": 640,
+      "height": 480
+    },
+    "1DwQHlzt9fU": {
+      "file": "youtube/the-trezor-of-privacy-coins-with-mullroy-1DwQHlzt9fU.webp",
+      "width": 640,
+      "height": 480
+    },
+    "1UulUxan-uA": {
+      "file": "youtube/crypto-vigilante-in-the-weekly-pirate-chain-1UulUxan-uA.webp",
+      "width": 640,
+      "height": 480
+    },
+    "279QzgHU-wk": {
+      "file": "youtube/official-pirate-chain-lite-wallet-user-279QzgHU-wk.webp",
+      "width": 640,
+      "height": 480
+    },
+    "2mvwUuwxzKQ": {
+      "file": "youtube/btdex-in-the-weekly-pirate-chain-meet-up-2mvwUuwxzKQ.webp",
+      "width": 640,
+      "height": 480
+    },
+    "2ymfxwEIb5E": {
+      "file": "youtube/pirate-chain-update-nov-2024-interview-with-2ymfxwEIb5E.webp",
+      "width": 640,
+      "height": 480
+    },
+    "3YolhUuonzA": {
+      "file": "youtube/scott-sparks-pirate-chain-official-music-3YolhUuonzA.webp",
+      "width": 640,
+      "height": 480
+    },
+    "4a_wavVy7mY": {
+      "file": "youtube/noc-official-pirate-chain-music-theme-the-4a_wavVy7mY.webp",
+      "width": 640,
+      "height": 480
+    },
+    "4MQrxh8nuYw": {
+      "file": "youtube/everything-you-need-to-know-about-pirate-4MQrxh8nuYw.webp",
+      "width": 640,
+      "height": 480
+    },
+    "4Oqu7OiP1LA": {
+      "file": "youtube/phillycryptojawn-4Oqu7OiP1LA.webp",
+      "width": 640,
+      "height": 480
+    },
+    "54gsWgiq6lA": {
+      "file": "youtube/warning-how-to-buy-pirate-chain-arrr-token-54gsWgiq6lA.webp",
+      "width": 640,
+      "height": 480
+    },
+    "59DDJhDQAjw": {
+      "file": "youtube/monthly-project-update-february-2024-pirate-59DDJhDQAjw.webp",
+      "width": 640,
+      "height": 480
+    },
+    "5JopGQkMpwY": {
+      "file": "youtube/two-pirates-go-arrr-5JopGQkMpwY.webp",
+      "width": 640,
+      "height": 480
+    },
+    "5lkaOfqIYPM": {
+      "file": "youtube/20210410-dollarvigilante-jeff-pirate-chain-5lkaOfqIYPM.webp",
+      "width": 640,
+      "height": 480
+    },
+    "5Uibm3BBCUg": {
+      "file": "youtube/how-lootz-became-a-pirate-5Uibm3BBCUg.webp",
+      "width": 640,
+      "height": 480
+    },
+    "5vLT6zW053U": {
+      "file": "youtube/pirate-chain-arrr-the-ultimate-privacy-5vLT6zW053U.webp",
+      "width": 640,
+      "height": 480
+    },
+    "6pLxxrJJT80": {
+      "file": "youtube/zcash-x-pirate-chain-x-spaces-6pLxxrJJT80.webp",
+      "width": 640,
+      "height": 480
+    },
+    "6Q-2--pUA6Q": {
+      "file": "youtube/monthly-project-update-march-2024-pirate-6Q-2--pUA6Q.webp",
+      "width": 640,
+      "height": 480
+    },
+    "6s5V90yEu4U": {
+      "file": "youtube/privacy-chats-piratechain-s-draeth-breaks-6s5V90yEu4U.webp",
+      "width": 640,
+      "height": 480
+    },
+    "7vuwr50b6Pw": {
+      "file": "youtube/the-state-of-monero-7vuwr50b6Pw.webp",
+      "width": 640,
+      "height": 480
+    },
+    "8JTmHQSg_mU": {
+      "file": "youtube/monthly-update-october-2025-pirate-chain-8JTmHQSg_mU.webp",
+      "width": 640,
+      "height": 480
+    },
+    "8VQVT178MVg": {
+      "file": "youtube/pirate-chain-arrr-community-podcast-july-8VQVT178MVg.webp",
+      "width": 640,
+      "height": 480
+    },
+    "8W--RHGnYIc": {
+      "file": "youtube/ross-ulbricht-s-moving-talk-8W--RHGnYIc.webp",
+      "width": 640,
+      "height": 480
+    },
+    "9blhcvEqQMk": {
+      "file": "youtube/jeff-berwick-shout-out-at-anarchapulco-9blhcvEqQMk.webp",
+      "width": 640,
+      "height": 480
+    },
+    "9KJ3489Af-o": {
+      "file": "youtube/this-ship-has-sailed-arrr-9KJ3489Af-o.webp",
+      "width": 640,
+      "height": 480
+    },
+    "9ME1hd1pV3Q": {
+      "file": "youtube/bitcoin-ethereum-cryptos-and-the-politics-9ME1hd1pV3Q.webp",
+      "width": 480,
+      "height": 360
+    },
+    "ADQKh8f4MJY": {
+      "file": "youtube/ama-with-the-shark-cruisers-ADQKh8f4MJY.webp",
+      "width": 640,
+      "height": 480
+    },
+    "AUCPtofHCCU": {
+      "file": "youtube/monthly-update-march-2025-pirate-chain-arrr-AUCPtofHCCU.webp",
+      "width": 640,
+      "height": 480
+    },
+    "bETFfOi4gyg": {
+      "file": "youtube/pirate-chain-podcast-june-2026-ft-core-dev-bETFfOi4gyg.webp",
+      "width": 640,
+      "height": 480
+    },
+    "Bsxg4QO015M": {
+      "file": "youtube/get-started-with-cryptocurrency-arrr-the-Bsxg4QO015M.webp",
+      "width": 640,
+      "height": 480
+    },
+    "BU5foC58IP0": {
+      "file": "youtube/why-isn-t-bitcoin-private-arrr-monero-vs-BU5foC58IP0.webp",
+      "width": 640,
+      "height": 480
+    },
+    "bV5CZ61Z8r4": {
+      "file": "youtube/lets-talk-about-burst-7-new-dapp-bV5CZ61Z8r4.webp",
+      "width": 640,
+      "height": 480
+    },
+    "BVIrxGPNSCE": {
+      "file": "youtube/what-is-pirate-chain-BVIrxGPNSCE.webp",
+      "width": 480,
+      "height": 360
+    },
+    "By5sOd4Y5EE": {
+      "file": "youtube/monthly-update-february-2026-pirate-chain-By5sOd4Y5EE.webp",
+      "width": 640,
+      "height": 480
+    },
+    "bYNVoKEWUtw": {
+      "file": "youtube/monthly-update-feb-2025-pirate-chain-arrr-bYNVoKEWUtw.webp",
+      "width": 640,
+      "height": 480
+    },
+    "C06UDWYBhu8": {
+      "file": "youtube/monthly-update-august-2025-pirate-chain-arrr-C06UDWYBhu8.webp",
+      "width": 640,
+      "height": 480
+    },
+    "CCS_I2qjOzU": {
+      "file": "youtube/monthly-project-update-september-2024-CCS_I2qjOzU.webp",
+      "width": 640,
+      "height": 480
+    },
+    "CDX2jrwsC1E": {
+      "file": "youtube/unmatched-privacy-security-in-crypto-pirate-CDX2jrwsC1E.webp",
+      "width": 640,
+      "height": 480
+    },
+    "CmC015bmZaU": {
+      "file": "youtube/monthly-project-update-august-2024-pirate-CmC015bmZaU.webp",
+      "width": 640,
+      "height": 480
+    },
+    "Cp9iPxB5gg0": {
+      "file": "youtube/cryptocurrency-wallet-automation-for-linux-Cp9iPxB5gg0.webp",
+      "width": 640,
+      "height": 480
+    },
+    "D-RKqpYzcAA": {
+      "file": "youtube/how-to-export-keys-on-ghostship-os-pirate-D-RKqpYzcAA.webp",
+      "width": 640,
+      "height": 480
+    },
+    "D0fipQIzRWI": {
+      "file": "youtube/top-privacy-crypto-update-feb-2021-D0fipQIzRWI.webp",
+      "width": 640,
+      "height": 480
+    },
+    "DaO-hbnWu4I": {
+      "file": "youtube/shurli-subatomic-swaps-dexp2p-komodo-DaO-hbnWu4I.webp",
+      "width": 640,
+      "height": 480
+    },
+    "DFa3nJvFHPs": {
+      "file": "youtube/pirate-chain-price-analysis-with-the-DFa3nJvFHPs.webp",
+      "width": 640,
+      "height": 480
+    },
+    "djbMv82GPO8": {
+      "file": "youtube/the-monthly-project-update-usa-pirate-chain-djbMv82GPO8.webp",
+      "width": 640,
+      "height": 480
+    },
+    "dODglDeb6Sg": {
+      "file": "youtube/sn808-official-pirate-chain-music-theme-the-dODglDeb6Sg.webp",
+      "width": 640,
+      "height": 480
+    },
+    "E_8KrY8F5ew": {
+      "file": "youtube/pirate-chain-podcast-with-the-captain-600-E_8KrY8F5ew.webp",
+      "width": 640,
+      "height": 480
+    },
+    "E7cM4zZG1fE": {
+      "file": "youtube/the-counterparty-conference-day-1-E7cM4zZG1fE.webp",
+      "width": 640,
+      "height": 480
+    },
+    "EKcs6v5tE-8": {
+      "file": "youtube/the-privacy-shanty-EKcs6v5tE-8.webp",
+      "width": 640,
+      "height": 480
+    },
+    "eSF-hXWA-hI": {
+      "file": "youtube/dan-delaforce-pirate-chain-music-theme-by-eSF-hXWA-hI.webp",
+      "width": 640,
+      "height": 480
+    },
+    "eTI-yul8-Pg": {
+      "file": "youtube/october-2026-monthly-update-meeting-eTI-yul8-Pg.webp",
+      "width": 640,
+      "height": 480
+    },
+    "f0D9MicQeNA": {
+      "file": "youtube/january-6th-f0D9MicQeNA.webp",
+      "width": 640,
+      "height": 480
+    },
+    "FlftnXB6apY": {
+      "file": "youtube/how-to-run-the-wallet-from-a-different-FlftnXB6apY.webp",
+      "width": 640,
+      "height": 480
+    },
+    "fOGdb1CTu5c": {
+      "file": "youtube/computer-scientist-explains-one-concept-in-fOGdb1CTu5c.webp",
+      "width": 640,
+      "height": 480
+    },
+    "fvAN9DS3bkE": {
+      "file": "youtube/september-2026-monthly-update-pirate-chain-fvAN9DS3bkE.webp",
+      "width": 640,
+      "height": 480
+    },
+    "FzMSmGLBfbw": {
+      "file": "youtube/the-most-private-anonymous-messaging-pirate-FzMSmGLBfbw.webp",
+      "width": 480,
+      "height": 360
+    },
+    "G-dRe-4iPks": {
+      "file": "youtube/skull-island-2-0-pirate-chain-mobile-wallet-G-dRe-4iPks.webp",
+      "width": 640,
+      "height": 480
+    },
+    "gPmvZHOIciY": {
+      "file": "youtube/get-bitcoin-for-less-electroneum-ethereum-gPmvZHOIciY.webp",
+      "width": 640,
+      "height": 480
+    },
+    "GWpnbTKEnYs": {
+      "file": "youtube/financial-privacy-today-is-freedom-tomorrow-GWpnbTKEnYs.webp",
+      "width": 640,
+      "height": 480
+    },
+    "H0XtWv4Zohk": {
+      "file": "youtube/cryptocurrency-wallet-automation-for-H0XtWv4Zohk.webp",
+      "width": 640,
+      "height": 480
+    },
+    "h450fh7qvks": {
+      "file": "youtube/enemies-of-the-state-live-on-youtube-h450fh7qvks.webp",
+      "width": 640,
+      "height": 480
+    },
+    "H7d3Wg6l_NI": {
+      "file": "youtube/pirate-chain-video-H7d3Wg6l_NI.webp",
+      "width": 640,
+      "height": 480
+    },
+    "hF65Qq7eixc": {
+      "file": "youtube/maffmatix-official-pirate-chain-music-theme-hF65Qq7eixc.webp",
+      "width": 640,
+      "height": 480
+    },
+    "hhK791dvwao": {
+      "file": "youtube/the-monthly-project-april-update-13-00-est-hhK791dvwao.webp",
+      "width": 640,
+      "height": 480
+    },
+    "hJ7OYGc9_Lk": {
+      "file": "youtube/how-to-mine-piratechain-with-gpu-s-pirate-hJ7OYGc9_Lk.webp",
+      "width": 640,
+      "height": 480
+    },
+    "hkxv4CaX7CE": {
+      "file": "youtube/pirate-chain-and-edge-wallet-discussion-hkxv4CaX7CE.webp",
+      "width": 640,
+      "height": 480
+    },
+    "hQ3CaXYVbeY": {
+      "file": "youtube/pirate-chain-arrr-usd-cryptocurrency-hQ3CaXYVbeY.webp",
+      "width": 640,
+      "height": 480
+    },
+    "hSbhNlQ1ON4": {
+      "file": "youtube/monerotopia-guest-segment-hSbhNlQ1ON4.webp",
+      "width": 640,
+      "height": 480
+    },
+    "I1qxFKVzNzQ": {
+      "file": "youtube/bpsaa-webinar-blockchain-privacy-security-I1qxFKVzNzQ.webp",
+      "width": 640,
+      "height": 480
+    },
+    "i6aaar1uDVM": {
+      "file": "youtube/monero-pirate-chain-the-ultimate-shields-i6aaar1uDVM.webp",
+      "width": 640,
+      "height": 480
+    },
+    "i9RNdNLZRTg": {
+      "file": "youtube/20210423-dollarvigilante-jeff-about-pirate-i9RNdNLZRTg.webp",
+      "width": 640,
+      "height": 480
+    },
+    "IB8oFcwkYnM": {
+      "file": "youtube/anarchopulco-in-the-weekly-pirate-chain-IB8oFcwkYnM.webp",
+      "width": 640,
+      "height": 480
+    },
+    "IkGyFNC7wWU": {
+      "file": "youtube/sn808-official-pirate-chain-music-theme-the-IkGyFNC7wWU.webp",
+      "width": 640,
+      "height": 480
+    },
+    "Iq3pS17Vp50": {
+      "file": "youtube/monthly-update-june-2025-pirate-chain-arrr-Iq3pS17Vp50.webp",
+      "width": 640,
+      "height": 480
+    },
+    "IWyykzLttxY": {
+      "file": "youtube/phillycryptojawn-IWyykzLttxY.webp",
+      "width": 640,
+      "height": 480
+    },
+    "IxsB_zmt0Ag": {
+      "file": "youtube/how-to-buy-pirate-chain-the-most-private-IxsB_zmt0Ag.webp",
+      "width": 640,
+      "height": 480
+    },
+    "iyQ6zxMBPpg": {
+      "file": "youtube/pirate-chain-price-prediction-moon-pirate-iyQ6zxMBPpg.webp",
+      "width": 640,
+      "height": 480
+    },
+    "izeVJzuqLXI": {
+      "file": "youtube/the-weekly-meeting-q-a-with-the-community-izeVJzuqLXI.webp",
+      "width": 640,
+      "height": 480
+    },
+    "JwSQzk-7Al0": {
+      "file": "youtube/monthly-update-july-2025-pirate-chain-arrr-JwSQzk-7Al0.webp",
+      "width": 640,
+      "height": 480
+    },
+    "K9cUKo7f3Ks": {
+      "file": "youtube/official-pirate-chain-how-to-update-the-K9cUKo7f3Ks.webp",
+      "width": 640,
+      "height": 480
+    },
+    "KaSw2tFs49U": {
+      "file": "youtube/pirate-chain-an-update-with-the-captain-of-KaSw2tFs49U.webp",
+      "width": 480,
+      "height": 360
+    },
+    "kbECMNp8R1k": {
+      "file": "youtube/event-4-privacy-coins-technology-firo-kbECMNp8R1k.webp",
+      "width": 640,
+      "height": 480
+    },
+    "KjMbGGM9AvE": {
+      "file": "youtube/monthly-update-december-2025-pirate-chain-KjMbGGM9AvE.webp",
+      "width": 640,
+      "height": 480
+    },
+    "KQD5fAN9ruc": {
+      "file": "youtube/pirate-chain-100x-moonshot-pirate-chain-KQD5fAN9ruc.webp",
+      "width": 480,
+      "height": 360
+    },
+    "lD7kKpW12CA": {
+      "file": "youtube/monthly-project-update-june-2024-pirate-lD7kKpW12CA.webp",
+      "width": 640,
+      "height": 480
+    },
+    "LfPq3rjJ5vo": {
+      "file": "youtube/the-weekly-chat-with-eryka-gemma-pirate-LfPq3rjJ5vo.webp",
+      "width": 640,
+      "height": 480
+    },
+    "lg7iDAe9NMA": {
+      "file": "youtube/the-weekly-chat-pirate-chain-arrr-privacy-lg7iDAe9NMA.webp",
+      "width": 640,
+      "height": 480
+    },
+    "Ls_uR6fZgXU": {
+      "file": "youtube/latoken-bef-demo-pitching-session-wednesday-Ls_uR6fZgXU.webp",
+      "width": 640,
+      "height": 480
+    },
+    "ltL2Jbu3oAk": {
+      "file": "youtube/cia-bitcoin-crypto-report-puts-government-ltL2Jbu3oAk.webp",
+      "width": 640,
+      "height": 480
+    },
+    "LuJ62Bw1nu0": {
+      "file": "youtube/6-altcoins-that-will-1000x-in-2020-crypto-LuJ62Bw1nu0.webp",
+      "width": 640,
+      "height": 480
+    },
+    "ly5lCrVQyUE": {
+      "file": "youtube/episode-114-pirate-chain-my-unauthorized-ly5lCrVQyUE.webp",
+      "width": 640,
+      "height": 480
+    },
+    "M_ii77dBTxU": {
+      "file": "youtube/how-to-use-the-ghostship-installer-pirate-M_ii77dBTxU.webp",
+      "width": 640,
+      "height": 480
+    },
+    "m3g_oyN4Gzc": {
+      "file": "youtube/pirate-chain-video-m3g_oyN4Gzc.webp",
+      "width": 640,
+      "height": 480
+    },
+    "mMkPeOz4XVo": {
+      "file": "youtube/pirate-chain-monthly-project-update-mMkPeOz4XVo.webp",
+      "width": 640,
+      "height": 480
+    },
+    "MmVR4QtjrU4": {
+      "file": "youtube/how-to-import-and-export-the-private-keys-MmVR4QtjrU4.webp",
+      "width": 640,
+      "height": 480
+    },
+    "MtzaTq1tFKs": {
+      "file": "youtube/blue-alpine-live-coin-analyse-pirate-chain-MtzaTq1tFKs.webp",
+      "width": 640,
+      "height": 480
+    },
+    "mYFI5Zu5aAg": {
+      "file": "youtube/the-monthly-project-updates-meeting-mYFI5Zu5aAg.webp",
+      "width": 640,
+      "height": 480
+    },
+    "N-af6di4TcM": {
+      "file": "youtube/pirate-chain-open-source-privacy-security-N-af6di4TcM.webp",
+      "width": 640,
+      "height": 480
+    },
+    "njrf7dyGV98": {
+      "file": "youtube/the-most-private-crypto-of-all-interview-njrf7dyGV98.webp",
+      "width": 480,
+      "height": 360
+    },
+    "NnZGwLJTRx8": {
+      "file": "youtube/chatter-from-splinterlands-NnZGwLJTRx8.webp",
+      "width": 640,
+      "height": 480
+    },
+    "NRSQljsQz1s": {
+      "file": "youtube/crypto-report-featuring-arrr-zcash-dash-and-NRSQljsQz1s.webp",
+      "width": 640,
+      "height": 480
+    },
+    "nY3BXP4_Fg0": {
+      "file": "youtube/best-privacy-crypto-gets-wrapped-pirate-nY3BXP4_Fg0.webp",
+      "width": 640,
+      "height": 480
+    },
+    "NYmX_zdNeSc": {
+      "file": "youtube/top-3-crypto-projects-you-ve-never-heard-of-NYmX_zdNeSc.webp",
+      "width": 640,
+      "height": 480
+    },
+    "OFYmnjjRvu0": {
+      "file": "youtube/november-2026-monthly-update-meeting-OFYmnjjRvu0.webp",
+      "width": 640,
+      "height": 480
+    },
+    "Oobisq1ZyxM": {
+      "file": "youtube/august-2026-monthly-update-pirate-chain-arrr-Oobisq1ZyxM.webp",
+      "width": 640,
+      "height": 480
+    },
+    "Ordm2qLsv8Q": {
+      "file": "youtube/how-to-run-pirateocean-on-linux-mint-pirate-Ordm2qLsv8Q.webp",
+      "width": 640,
+      "height": 480
+    },
+    "oSMSAmXcSOg": {
+      "file": "youtube/the-weekly-meeting-w-shapeshift-pirate-oSMSAmXcSOg.webp",
+      "width": 640,
+      "height": 480
+    },
+    "OV7EGiUHDN4": {
+      "file": "youtube/the-weekly-chat-pirate-chain-arrr-privacy-OV7EGiUHDN4.webp",
+      "width": 640,
+      "height": 480
+    },
+    "PMF2E0DKWLk": {
+      "file": "youtube/the-miami-crypto-experience-weekly-chat-PMF2E0DKWLk.webp",
+      "width": 640,
+      "height": 480
+    },
+    "pN0Jo3Sty4A": {
+      "file": "youtube/pirate-chain-video-pN0Jo3Sty4A.webp",
+      "width": 640,
+      "height": 480
+    },
+    "Q7RprNRICuM": {
+      "file": "youtube/desert-island-joe-Q7RprNRICuM.webp",
+      "width": 640,
+      "height": 480
+    },
+    "qfG6pxx8W2s": {
+      "file": "youtube/monthly-update-may-2025-pirate-chain-arrr-qfG6pxx8W2s.webp",
+      "width": 640,
+      "height": 480
+    },
+    "qgyTNVm00lA": {
+      "file": "youtube/porcupine-report-64-crypto-freedom-at-the-qgyTNVm00lA.webp",
+      "width": 640,
+      "height": 480
+    },
+    "qL2LfVRl3J0": {
+      "file": "youtube/raoul-pal-the-bitcoin-life-raft-qL2LfVRl3J0.webp",
+      "width": 640,
+      "height": 480
+    },
+    "qT52R2avXMw": {
+      "file": "youtube/the-monthly-project-february-update-pirate-qT52R2avXMw.webp",
+      "width": 640,
+      "height": 480
+    },
+    "qtt02R8Xwfw": {
+      "file": "youtube/komodo-dragonchain-pirate-chain-ergo-and-qtt02R8Xwfw.webp",
+      "width": 640,
+      "height": 480
+    },
+    "R2rlCl5iP2c": {
+      "file": "youtube/private-money-just-got-fast-inside-pirate-R2rlCl5iP2c.webp",
+      "width": 640,
+      "height": 480
+    },
+    "R73hNV_DgzQ": {
+      "file": "youtube/panel-alongside-other-privacy-projects-R73hNV_DgzQ.webp",
+      "width": 640,
+      "height": 480
+    },
+    "rajQWICWEaU": {
+      "file": "youtube/treasure-chest-wallet-user-guide-pirate-rajQWICWEaU.webp",
+      "width": 640,
+      "height": 480
+    },
+    "RGplTBYULyE": {
+      "file": "youtube/anarchapulco-in-pictures-pirate-chain-arrr-RGplTBYULyE.webp",
+      "width": 640,
+      "height": 480
+    },
+    "RhRWM1WW6ak": {
+      "file": "youtube/pirate-chain-official-music-theme-the-RhRWM1WW6ak.webp",
+      "width": 640,
+      "height": 480
+    },
+    "rUH_h6--LJk": {
+      "file": "youtube/monthly-project-update-may-2024-pirate-rUH_h6--LJk.webp",
+      "width": 640,
+      "height": 480
+    },
+    "RZ7SBZWyphs": {
+      "file": "youtube/the-weekly-chat-with-lootz-pirate-chain-RZ7SBZWyphs.webp",
+      "width": 640,
+      "height": 480
+    },
+    "S6HWu58KZ8k": {
+      "file": "youtube/the-weekly-chat-ama-with-captain-draeth-S6HWu58KZ8k.webp",
+      "width": 640,
+      "height": 480
+    },
+    "sbgWguEi8lE": {
+      "file": "youtube/how-to-send-a-tx-on-pirateos-pirate-chain-sbgWguEi8lE.webp",
+      "width": 640,
+      "height": 480
+    },
+    "si5XEoBrRnc": {
+      "file": "youtube/arrr-the-ocean-bitmap-the-land-si5XEoBrRnc.webp",
+      "width": 640,
+      "height": 480
+    },
+    "SIsBwgML9Q0": {
+      "file": "youtube/pirate-chain-video-SIsBwgML9Q0.webp",
+      "width": 640,
+      "height": 480
+    },
+    "SRs9BHvlwMA": {
+      "file": "youtube/crypto-as-private-as-cash-chance-to-win-SRs9BHvlwMA.webp",
+      "width": 640,
+      "height": 480
+    },
+    "sSZMeiJ8NgA": {
+      "file": "youtube/bitcoin-ethereum-cryptos-and-the-politics-sSZMeiJ8NgA.webp",
+      "width": 480,
+      "height": 360
+    },
+    "t_41OLRJAxI": {
+      "file": "youtube/pirate-chain-in-miami-shitcoin-conference-t_41OLRJAxI.webp",
+      "width": 640,
+      "height": 480
+    },
+    "T97L60pfOhw": {
+      "file": "youtube/monthly-update-april-2026-pirate-chain-arrr-T97L60pfOhw.webp",
+      "width": 640,
+      "height": 480
+    },
+    "tJ5vAwUAQik": {
+      "file": "youtube/freedom-fest-privacy-matters-pirate-chain-tJ5vAwUAQik.webp",
+      "width": 640,
+      "height": 480
+    },
+    "tORyGNhHtAk": {
+      "file": "youtube/the-crypto-kid-that-is-a-pirate-kid-tORyGNhHtAk.webp",
+      "width": 640,
+      "height": 480
+    },
+    "TQoqs1vy9As": {
+      "file": "youtube/low-cap-privacy-altcoin-analysis-pirate-TQoqs1vy9As.webp",
+      "width": 640,
+      "height": 480
+    },
+    "UMLu2AnexCc": {
+      "file": "youtube/the-counterparty-conference-day-2-UMLu2AnexCc.webp",
+      "width": 480,
+      "height": 360
+    },
+    "UpW58m_OmBg": {
+      "file": "youtube/monthly-project-update-july-2024-pirate-UpW58m_OmBg.webp",
+      "width": 640,
+      "height": 480
+    },
+    "vhI6FX-IdkQ": {
+      "file": "youtube/ergo-in-the-weekly-pirate-chain-meet-up-vhI6FX-IdkQ.webp",
+      "width": 640,
+      "height": 480
+    },
+    "VkIxNIhYyp4": {
+      "file": "youtube/monthly-update-september-2025-pirate-chain-VkIxNIhYyp4.webp",
+      "width": 640,
+      "height": 480
+    },
+    "vxezLrwPR90": {
+      "file": "youtube/caeremoniis-pirate-chain-official-theme-vxezLrwPR90.webp",
+      "width": 640,
+      "height": 480
+    },
+    "w-u87e31iIw": {
+      "file": "youtube/how-to-buy-pirate-chain-arrr-w-u87e31iIw.webp",
+      "width": 480,
+      "height": 360
+    },
+    "w5rtd3md11g": {
+      "file": "youtube/ciphertrace-s-monero-tracing-tool-chat-with-w5rtd3md11g.webp",
+      "width": 640,
+      "height": 480
+    },
+    "w62DXooQjhY": {
+      "file": "youtube/entrevista-exclusiva-com-capitao-da-pirate-w62DXooQjhY.webp",
+      "width": 640,
+      "height": 480
+    },
+    "WCN-5JoGvS4": {
+      "file": "youtube/privacy-coins-matter-WCN-5JoGvS4.webp",
+      "width": 640,
+      "height": 480
+    },
+    "WfKD3s0hxvc": {
+      "file": "youtube/fireside-chat-w-dreath-of-pirate-black-WfKD3s0hxvc.webp",
+      "width": 480,
+      "height": 360
+    },
+    "wIy4V3dxulg": {
+      "file": "youtube/the-weekly-meeting-w-acorn-labs-pirate-wIy4V3dxulg.webp",
+      "width": 640,
+      "height": 480
+    },
+    "wKhLCGXnOlE": {
+      "file": "youtube/pirate-chain-a-true-privacy-coin-discussing-wKhLCGXnOlE.webp",
+      "width": 640,
+      "height": 480
+    },
+    "WoW1d6cbGbg": {
+      "file": "youtube/january-27th-WoW1d6cbGbg.webp",
+      "width": 640,
+      "height": 480
+    },
+    "wPxBjN3ZhGs": {
+      "file": "youtube/merge-mining-verus-and-varrr-phone-farm-wPxBjN3ZhGs.webp",
+      "width": 640,
+      "height": 480
+    },
+    "XIyr0B5vWnU": {
+      "file": "youtube/watch-on-youtube-XIyr0B5vWnU.webp",
+      "width": 640,
+      "height": 480
+    },
+    "XmWcf__vi5Q": {
+      "file": "youtube/pirate-chain-blockchain-development-github-XmWcf__vi5Q.webp",
+      "width": 640,
+      "height": 480
+    },
+    "xOhaiyfPgbw": {
+      "file": "youtube/buy-and-sell-bitcoin-crypto-for-a-penny-in-xOhaiyfPgbw.webp",
+      "width": 640,
+      "height": 480
+    },
+    "xSOHwxWzwr8": {
+      "file": "youtube/profit-with-privacy-crypto-how-to-get-more-xSOHwxWzwr8.webp",
+      "width": 640,
+      "height": 480
+    },
+    "xXaF3pTrL-g": {
+      "file": "youtube/crypto-rich-with-captain-draeth-and-the-xXaF3pTrL-g.webp",
+      "width": 640,
+      "height": 480
+    },
+    "y0frZ4t5X3U": {
+      "file": "youtube/orchard-implementation-update-pirate-chain-y0frZ4t5X3U.webp",
+      "width": 640,
+      "height": 480
+    },
+    "yMj4i0iYt_c": {
+      "file": "youtube/the-weekly-chat-pirate-chain-arrr-privacy-yMj4i0iYt_c.webp",
+      "width": 640,
+      "height": 480
+    },
+    "YnJdjlQsBJM": {
+      "file": "youtube/monthly-update-january-2026-pirate-chain-YnJdjlQsBJM.webp",
+      "width": 640,
+      "height": 480
+    },
+    "YQfiACtRb5E": {
+      "file": "youtube/the-monthly-project-update-eu-pirate-chain-YQfiACtRb5E.webp",
+      "width": 640,
+      "height": 480
+    },
+    "zkD7-rDY0n0": {
+      "file": "youtube/michael-shlofmitz-pirate-chain-music-theme-zkD7-rDY0n0.webp",
+      "width": 640,
+      "height": 480
+    },
+    "zRoVXCJL4H8": {
+      "file": "youtube/optional-privacy-vs-default-privacy-zRoVXCJL4H8.webp",
+      "width": 640,
+      "height": 480
+    },
+    "zSj17oJZzzA": {
+      "file": "youtube/the-monthly-project-april-update-18-30-est-zSj17oJZzzA.webp",
+      "width": 640,
+      "height": 480
+    },
+    "Zt8L5_wI_KY": {
+      "file": "youtube/pirate-chain-or-dash-which-is-more-private-Zt8L5_wI_KY.webp",
+      "width": 640,
+      "height": 480
+    },
+    "ZtY8ag1_7f4": {
+      "file": "youtube/how-to-run-sevenseas-on-linux-mint-pirate-ZtY8ag1_7f4.webp",
+      "width": 640,
+      "height": 480
+    }
+  }
+}

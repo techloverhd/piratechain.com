@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hello Stashi: The New Unified Harness... | Pirate Chain</title>
+  <meta name="description" content="Pirate Chain (ARRR), the privacy coin where transactions are always shielded using zero-knowledge proofs, just released Stashi, the new unified harness...">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://piratechain.com/blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/">
+  <link rel="alternate" type="application/atom+xml" title="Pirate Chain Blog Atom Feed" href="/blog/feed.xml">
+  <meta name="theme-color" content="#101111">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Pirate Chain">
+  <meta property="og:title" content="Hello Stashi: The New Unified Harness with LightSpeed Supernova Sync">
+  <meta property="og:description" content="Pirate Chain (ARRR), the privacy coin where transactions are always shielded using zero-knowledge proofs, just released Stashi, the new unified harness...">
+  <meta property="og:url" content="https://piratechain.com/blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/">
+  <meta property="og:image" content="https://piratechain.com/assets/img/blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/hello-stashi-the-new-unified-harness-with-cover.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="article:published_time" content="2026-09-05T00:00:00Z">
+  <meta property="article:author" content="KOSIUS">
+  <meta property="article:section" content="Ironwood &amp; Upgrades">
+  <meta property="article:tag" content="Ironwood &amp; Upgrades">
+  <meta property="article:tag" content="Wallets">
+  <meta property="article:tag" content="Privacy &amp; Technology">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@PirateChain">
+  <meta name="twitter:title" content="Hello Stashi: The New Unified Harness with LightSpeed Supernova Sync">
+  <meta name="twitter:description" content="Pirate Chain (ARRR), the privacy coin where transactions are always shielded using zero-knowledge proofs, just released Stashi, the new unified harness...">
+  <meta name="twitter:image" content="https://piratechain.com/assets/img/blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/hello-stashi-the-new-unified-harness-with-cover.webp">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/pirate-favicon.svg">
+  <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/ibm-plex-mono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/blog.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://piratechain.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://piratechain.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Hello Stashi: The New Unified Harness with LightSpeed Supernova Sync",
+          "item": "https://piratechain.com/blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://piratechain.com/blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/#article",
+      "headline": "Hello Stashi: The New Unified Harness with LightSpeed Supernova Sync",
+      "description": "Pirate Chain (ARRR), the privacy coin where transactions are always shielded using zero-knowledge proofs, just released Stashi, the new unified harness...",
+      "datePublished": "2026-09-05T00:00:00Z",
+      "dateModified": "2026-09-05T00:00:00Z",
+      "inLanguage": "en",
+      "wordCount": 2981,
+      "articleSection": "Ironwood & Upgrades",
+      "keywords": "Ironwood & Upgrades, Wallets, Privacy & Technology",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://piratechain.com/blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "KOSIUS"
+      },
+      "publisher": {
+        "@id": "https://piratechain.com/#organization"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://piratechain.com/assets/img/blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/hello-stashi-the-new-unified-harness-with-cover.webp",
+        "width": 1200,
+        "height": 675
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/" aria-label="Pirate Chain home">
+        <img src="/assets/img/pirate-p.svg" alt="" width="28" height="28">
+        <span>Pirate Chain</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="/wallets/">Wallets</a>
+        <a href="/technology/">Technology</a>
+        <a href="/exchanges/">Buy &amp; Swap</a>
+        <a href="/mining/">Mining</a>
+        <a href="/ironwood/">Ironwood</a>
+        <a href="/ecosystem/">Ecosystem</a>
+        <a href="/blog/" aria-current="page">Blog</a>
+        <a href="/donate/">Donate</a>
+      </nav>
+
+      <div class="header-cta">
+        <a class="button button-gold button-sm" href="/wallets/">Get Wallet</a>
+      </div>
+
+      <details class="mobile-nav">
+        <summary aria-label="Toggle navigation menu">
+          <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </summary>
+        <nav class="mobile-nav-panel" aria-label="Mobile navigation">
+          <a href="/wallets/">Wallets</a>
+          <a href="/technology/">Technology</a>
+          <a href="/exchanges/">Buy &amp; Swap</a>
+          <a href="/mining/">Mining</a>
+          <a href="/ironwood/">Ironwood</a>
+          <a href="/ecosystem/">Ecosystem</a>
+          <a href="/blog/" aria-current="page">Blog</a>
+          <a href="/donate/">Donate</a>
+          <div class="mobile-nav-divider" aria-hidden="true"></div>
+          <a href="/comparisons/pirate-chain-vs-monero/">ARRR vs Monero</a>
+          <a href="/comparisons/pirate-chain-vs-zcash/">ARRR vs Zcash</a>
+          <a class="button button-gold button-sm" href="/wallets/">Download Wallet</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main-content">
+  <section class="page-hero">
+    <div class="shell">
+      <div class="article-shell">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/blog/">Blog</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Hello Stashi: The New Unified Harness with LightSpeed Supernova Sync</span>
+        </nav>
+        <div class="badge-row" style="margin-bottom: 1rem;"><a class="badge badge-gold" href="/blog/topics/ironwood-and-upgrades/">Ironwood &amp; Upgrades</a><a class="badge badge-gold" href="/blog/topics/wallets/">Wallets</a><a class="badge badge-gold" href="/blog/topics/privacy-and-technology/">Privacy &amp; Technology</a></div>
+        <h1 style="max-width: 28ch;">Hello Stashi: The New Unified Harness with LightSpeed Supernova Sync</h1>
+        <p class="lead">Pirate Chain (ARRR), the privacy coin where transactions are always shielded using zero-knowledge proofs, just released Stashi, the new unified harness with Supernova Sync.</p>
+        <div class="article-header-meta">
+          <time datetime="2026-09-05">September 5, 2026</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>By KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>14 min read</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="shell">
+      <article class="article-shell">
+        
+        <figure class="article-cover">
+          <img src="/assets/img/blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/hello-stashi-the-new-unified-harness-with-cover.webp" alt="Hello Stashi: The New Unified Harness with LightSpeed Supernova Sync" width="1200" height="675" fetchpriority="high" decoding="async">
+        </figure>
+        <details class="article-toc">
+          <summary>In This Article (104 sections)</summary>
+          <nav aria-label="Table of contents">
+            <ol>
+              <li><a href="#section-1-stashi-revealed">Stashi Revealed</a></li>
+              <li><a href="#section-2-stashi-a-modular-blockchain-environment">Stashi: A Modular Blockchain Environment</a></li>
+              <li><a href="#section-3-faster-multi-wallet-tor-trustless-and-much-more">Faster, Multi-Wallet, Tor, Trustless and Much More</a></li>
+              <li><a href="#section-4-a-unified-multi-platform-harness">A Unified Multi-Platform Harness</a></li>
+              <li><a href="#section-5-light-harness-consolidation">Light Harness Consolidation</a></li>
+              <li><a href="#section-6-the-fastest-zk-snarks-sync-in-the-world">The Fastest zk-SNARKs Sync in the World</a></li>
+              <li><a href="#section-7-supernova-lightspeed-sync-technology-tested">Supernova Lightspeed Sync Technology Tested</a></li>
+              <li><a href="#section-8-stashi-features">Stashi Features</a></li>
+              <li><a href="#section-9-stashi-harness-feature-bank">Stashi Harness Feature Bank</a></li>
+              <li><a href="#section-10-01-private-payments-and-everyday-use">01 Private payments and everyday use...</a></li>
+              <li><a href="#section-11-new-24-word-wallets">New 24-word wallets</a></li>
+              <li><a href="#section-12-legacy-seed-recovery">Legacy seed recovery</a></li>
+              <li><a href="#section-13-sapling-and-ironwood-payments">Sapling and Ironwood payments</a></li>
+              <li><a href="#section-14-multi-recipient-sends">Multi-recipient sends</a></li>
+              <li><a href="#section-15-private-memos">Private memos</a></li>
+              <li><a href="#section-16-clear-transaction-review">Clear transaction review</a></li>
+              <li><a href="#section-17-automatic-spend-selection">Automatic spend selection</a></li>
+              <li><a href="#section-18-manual-spend-control">Manual spend control</a></li>
+              <li><a href="#section-19-fee-controls">Fee controls</a></li>
+              <li><a href="#section-20-quick-amount-controls">Quick amount controls</a></li>
+              <li><a href="#section-21-qr-scanning">QR scanning</a></li>
+              <li><a href="#section-22-shareable-payment-requests">Shareable payment requests</a></li>
+              <li><a href="#section-23-detailed-activity">Detailed activity</a></li>
+              <li><a href="#section-24-balance-privacy">Balance privacy</a></li>
+              <li><a href="#section-25-fiat-and-btc-values">Fiat and BTC values</a></li>
+              <li><a href="#section-26-02-keys-addresses-and-recovery">02 Keys, addresses, and recovery</a></li>
+              <li><a href="#section-27-multiple-wallets">Multiple wallets</a></li>
+              <li><a href="#section-28-additional-seed-accounts">Additional seed accounts</a></li>
+              <li><a href="#section-29-sapling-and-ironwood-account-keys">Sapling and Ironwood account keys</a></li>
+              <li><a href="#section-30-spending-key-import">Spending-key import</a></li>
+              <li><a href="#section-31-viewing-key-import">Viewing-key import</a></li>
+              <li><a href="#section-32-watch-only-wallets">Watch-only wallets</a></li>
+              <li><a href="#section-33-per-key-controls">Per-key controls</a></li>
+              <li><a href="#section-34-manual-address-generation">Manual address generation</a></li>
+              <li><a href="#section-35-automatic-address-rotation">Automatic address rotation</a></li>
+              <li><a href="#section-36-address-history">Address history</a></li>
+              <li><a href="#section-37-address-book">Address book</a></li>
+              <li><a href="#section-38-automatic-note-consolidation">Automatic note consolidation</a></li>
+              <li><a href="#section-39-manual-consolidation">Manual consolidation</a></li>
+              <li><a href="#section-40-key-sweeping">Key sweeping</a></li>
+              <li><a href="#section-41-birthday-height-controls">Birthday height controls</a></li>
+              <li><a href="#section-42-guided-rescans">Guided rescans</a></li>
+              <li><a href="#section-43-eight-recovery-phrase-languages">Eight recovery-phrase languages</a></li>
+              <li><a href="#section-44-03-network-privacy-and-connection-control">03 Network privacy and connection control</a></li>
+              <li><a href="#section-45-built-in-tor">Built-in Tor</a></li>
+              <li><a href="#section-46-tor-exit-rotation">Tor exit rotation</a></li>
+              <li><a href="#section-47-built-in-i2p">Built-in I2P</a></li>
+              <li><a href="#section-48-custom-socks5-proxy">Custom SOCKS5 proxy</a></li>
+              <li><a href="#section-49-direct-mode">Direct mode</a></li>
+              <li><a href="#section-50-automatic-server-selection">Automatic server selection</a></li>
+              <li><a href="#section-51-validated-multi-server-sync">Validated multi-server sync</a></li>
+              <li><a href="#section-52-route-aware-endpoint-choices">Route-aware endpoint choices</a></li>
+              <li><a href="#section-53-manual-node-selection">Manual node selection</a></li>
+              <li><a href="#section-54-tls-certificate-pinning">TLS certificate pinning</a></li>
+              <li><a href="#section-55-outbound-api-controls">Outbound API controls</a></li>
+              <li><a href="#section-56-connection-diagnostics">Connection diagnostics</a></li>
+              <li><a href="#section-57-local-shielded-scanning">Local shielded scanning</a></li>
+              <li><a href="#section-58-04-fast-sync-with-careful-recovery">04 Fast sync with careful recovery</a></li>
+              <li><a href="#section-59-supernova-sync-engine">Supernova sync engine</a></li>
+              <li><a href="#section-60-very-fast-cached-rescans">Very fast cached rescans</a></li>
+              <li><a href="#section-61-adaptive-device-profiles">Adaptive device profiles</a></li>
+              <li><a href="#section-62-memory-bounded-processing">Memory-bounded processing</a></li>
+              <li><a href="#section-63-continuous-streaming">Continuous streaming</a></li>
+              <li><a href="#section-64-checksummed-compact-block-cache">Checksummed compact-block cache</a></li>
+              <li><a href="#section-65-automatic-cache-repair">Automatic cache repair</a></li>
+              <li><a href="#section-66-interruption-safe-sync">Interruption-safe sync</a></li>
+              <li><a href="#section-67-reorg-recovery">Reorg recovery</a></li>
+              <li><a href="#section-68-crash-safe-state-updates">Crash-safe state updates</a></li>
+              <li><a href="#section-69-mobile-background-sync">Mobile background sync</a></li>
+              <li><a href="#section-70-fair-multi-wallet-maintenance">Fair multi-wallet maintenance</a></li>
+              <li><a href="#section-71-honest-progress-reporting">Honest progress reporting</a></li>
+              <li><a href="#section-72-05-local-security-and-release-trust">05 Local security and release trust</a></li>
+              <li><a href="#section-73-passphrase-protected-wallet">Passphrase-protected wallet</a></li>
+              <li><a href="#section-74-biometric-unlock">Biometric unlock</a></li>
+              <li><a href="#section-75-sensitive-action-approval">Sensitive-action approval</a></li>
+              <li><a href="#section-76-duress-passphrase">Duress passphrase</a></li>
+              <li><a href="#section-77-protected-recovery-screens">Protected recovery screens</a></li>
+              <li><a href="#section-78-timed-clipboard-clearing">Timed clipboard clearing</a></li>
+              <li><a href="#section-79-guarded-seed-export">Guarded seed export</a></li>
+              <li><a href="#section-80-native-secure-storage">Native secure storage</a></li>
+              <li><a href="#section-81-in-app-pgp-verification">In-app PGP verification</a></li>
+              <li><a href="#section-82-signed-release-downloads">Signed release downloads</a></li>
+              <li><a href="#section-83-verified-desktop-updates">Verified desktop updates</a></li>
+              <li><a href="#section-84-inspectable-release-records">Inspectable release records</a></li>
+              <li><a href="#section-85-redacted-support-logs">Redacted support logs</a></li>
+              <li><a href="#section-86-single-desktop-instance">Single desktop instance</a></li>
+              <li><a href="#section-87-06-design-access-and-platform-reach">06 Design, access, and platform reach</a></li>
+              <li><a href="#section-88-five-major-platforms">Five major platforms</a></li>
+              <li><a href="#section-89-flexible-linux-packages">Flexible Linux packages</a></li>
+              <li><a href="#section-90-responsive-layouts">Responsive layouts</a></li>
+              <li><a href="#section-91-desktop-first-navigation-where-it-helps">Desktop-first navigation where it helps</a></li>
+              <li><a href="#section-92-mobile-first-controls-where-they-help">Mobile-first controls where they help</a></li>
+              <li><a href="#section-93-sixteen-interface-languages">Sixteen interface languages</a></li>
+              <li><a href="#section-94-right-to-left-layouts">Right-to-left layouts</a></li>
+              <li><a href="#section-95-accessible-interaction">Accessible interaction</a></li>
+              <li><a href="#section-96-light-dark-and-system-themes">Light, dark, and system themes</a></li>
+              <li><a href="#section-97-twenty-one-display-currencies">Twenty-one display currencies</a></li>
+              <li><a href="#section-98-open-source">Open source</a></li>
+              <li><a href="#section-99-shared-rust-wallet-core">Shared Rust wallet core</a></li>
+              <li><a href="#section-100-developer-friendly-integration">Developer-friendly integration</a></li>
+              <li><a href="#section-101-complete-stashi-user-guide">Complete Stashi User Guide</a></li>
+              <li><a href="#section-102-about-pirate-chain">About Pirate Chain</a></li>
+              <li><a href="#section-103-media-contact">Media Contact</a></li>
+              <li><a href="#section-104-article-credits">Article Credits</a></li>
+            </ol>
+          </nav>
+        </details>
+        <div class="article-prose">
+<h2 id="section-1-stashi-revealed">Stashi Revealed</h2>
+<p>Pirate Chain's new flagship light harness, Stashi, is now here, serving multiple platforms. Stashi is unified, streamlined, and built for the future. Download Stashi from the <a href="https://github.com/PirateNetwork/Pirate-Unified-Light-Wallet/releases" rel="noopener noreferrer" target="_blank">Unified Light Harness Github</a>.</p>
+<p>Built by the <a href="https://piratechainfoundation.com/" rel="noopener noreferrer" target="_blank">Pirate Chain Foundation</a>, plans for the Pirate Chain unified light harness were first announced at the end of November 2025, highlighting a single unified light harness serving multiple platforms under one codebase.</p>
+<p>Stashi's supported platforms include Linux, Windows, macOS, and mobile.</p>
+<img src="https://media.piratechain.com/blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/stashi-harness.webp" alt="stashi harness" width="1024" height="657" loading="lazy" decoding="async">
+<h2 id="section-2-stashi-a-modular-blockchain-environment">Stashi: A Modular Blockchain Environment</h2>
+<p>Calling Stashi a crypto wallet is somewhat accurate, but it doesn't fully describe what it is. A traditional wallet is primarily a secure interface for managing keys, addresses, balances and transactions. Stashi takes a broader approach.</p>
+<p>It acts as a harness, providing a common environment that can contain and coordinate multiple wallet technologies and other blockchain functionality within a single application.</p>
+<p>The wallet is therefore one component of the system, rather than the entire system itself. Stashi is designed to bring these components together behind a unified interface, allowing users to interact with different blockchain technologies without needing a separate application for each one.</p>
+<p>As the platform develops, additional technologies and functionality can be integrated into the same environment, extending what can be done without fundamentally changing the user experience.</p>
+<p>This distinction matters because the harness model is more extensible than the traditional wallet model. Instead of building an application around a single wallet implementation, Stashi provides the framework in which wallets, trading functionality and other blockchain services can coexist. The result is closer to a modular blockchain environment than a conventional crypto wallet.</p>
+<h2 id="section-3-faster-multi-wallet-tor-trustless-and-much-more">Faster, Multi-Wallet, Tor, Trustless and Much More</h2>
+<p>Stashi brings users a faster and more reliable synchronisation experience. Embedded Tor and I2P connectivity adds an additional network privacy enhancement to the wallet. Stashi supports multiple wallets where users can create, restore, and switch between separate ARRR wallets inside the application.</p>
+<p>Stashi works for both the upcoming new Ironwood-shielded transactions as well as traditional Sapling-shielded transactions, and users can receive, scan, manage, and spend from either shielded pool. <a href="/blog/pirate-chain-skips-a-generation-arrr-moves-directly-to-ironwood/" rel="noopener noreferrer">Pirate Chain's upgrade for Ironwood</a>, which will activate a new trustless shielded pool, is set to launch on 3rd of October 2026, 19:00 UTC.</p>
+<img src="https://media.piratechain.com/blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/netp.webp" alt="netp" width="1024" height="451" loading="lazy" decoding="async">
+<p>A new addition to Pirate Chain wallets is multilingual support, with Stashi supporting 16 different languages along with English. In addition, eight recovery-phrase languages are supported for English, simplified and traditional Chinese, French, Italian, Japanese, Korean, and Spanish word lists.</p>
+<p>For security, Stashi gives a passphrase-protected wallet with sensitive-action approval. Also, new to Pirate Chain is the duress passphrase for users to open a believable decoy wallet instead of their real wallet.</p>
+<img src="https://media.piratechain.com/blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/duress.webp" alt="duress" width="1024" height="657" loading="lazy" decoding="async">
+<p>The Stashi harness also provides users with the ability to prove a single Payment Disclosure, a new feature that was added to Pirate Chain for Ironwood. Users will be able share or receive and verify a single transaction disclosure key to prove payments without sharing the entire wallet history.</p>
+<p>Payment Disclosure for single transactions is now available for Sapling transactions and will be available for Ironwood transactions when Ironwood launches on the 3rd of October 2026.</p>
+<p>The Stashi harness is open source and published under the MIT License. Its build, packaging, and verification scripts are available for inspection on the <a href="https://github.com/PirateNetwork/Pirate-Unified-Light-Wallet/releases" rel="noopener noreferrer" target="_blank">Unified Light Harness Github</a>.</p>
+<h2 id="section-4-a-unified-multi-platform-harness">A Unified Multi-Platform Harness</h2>
+<p>Stashi is supported on desktop on Linux, Windows, macOS. Users can download the wallet for their platform from the <a href="https://github.com/PirateNetwork/Pirate-Unified-Light-Wallet/releases" rel="noopener noreferrer" target="_blank">Unified Light Harness Github</a>.</p>
+<p>Android users can also download the APK from the <a href="https://github.com/PirateNetwork/Pirate-Unified-Light-Wallet/releases" rel="noopener noreferrer" target="_blank">Unified Light Harness Github</a>. Most users should download the android-v8 version. (Use the android-v7 version only if needed on an older 32-bit Android device.)</p>
+<p>The Android version will be submitted to the Play Store by the Pirate Chain Foundation development team and may be available to download from there once accepted.</p>
+<p>Stashi's Unified Harness React Native SDK also enables the integration of third-party ARRR wallets, such mobile wallets on iOS. Users on iOS can download the latest version of third-party wallets that support ARRR on the <a href="https://piratechain.com/wallets/" rel="noopener noreferrer" target="_blank">Pirate Chain Wallets</a> page.</p>
+<h2 id="section-5-light-harness-consolidation">Light Harness Consolidation</h2>
+<p>The new Stashi unified harness will be the official and supported Pirate Chain (ARRR) light harness. Users who are still on the older PirateWallet-Lite for desktop and the older application for Android should download the new Stashi unified harness to use as their ARRR light harness.</p>
+<p><strong>Older light wallets will be discontinued and archived in early October 2026.</strong> Users of older light wallets should download and install the new unified light harness with Supernova sync. (Users should be able to open older light harness applications to view and extract seed phrases and private keys.)</p>
+<p>The new Stashi Keys &amp; Addresses area:</p>
+<img src="https://media.piratechain.com/blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/seed.webp" alt="seed" width="1024" height="509" loading="lazy" decoding="async">
+<p>Be sure to keep your seed phrase safe. Users can restore from seed using their seed phrase in the Stashi harness or restore from private key. By moving to the Stashi unified harness, users can also take advantage of the fast new Supernova Sync speeds.</p>
+<h2 id="section-6-the-fastest-zk-snarks-sync-in-the-world">The Fastest zk-SNARKs Sync in the World</h2>
+<p>Supernova is the unified harness's new - world leading - high-throughput synchronisation engine, featuring ultra fast cached rescans as well as adaptive device profiles and memory-bounded processing.</p>
+<blockquote>I tested our core/sync engine against Zcash's brand new AGPL-3 licensed sync engine called Slipstream. Pirate Chain now has the best &amp; fastest zk-SNARKs sync engine in the world!</blockquote>
+<blockquote>~ Supernova sync core developer</blockquote>
+<h2 id="section-7-supernova-lightspeed-sync-technology-tested">Supernova Lightspeed Sync Technology Tested</h2>
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th scope="col">Metric</th><th scope="col">Supernova</th><th scope="col">Zcash</th></tr></thead>
+<tbody>
+<tr><td>Sync Range</td><td>3,500,000 – 4,082,830</td><td>3,365,302 – 3,442,367</td></tr>
+<tr><td>Block Count</td><td>582,831</td><td>77,066</td></tr>
+<tr><td>Shielded Actions</td><td>313,373</td><td>313,380</td></tr>
+<tr><td>Encoded Data</td><td>101.4 MB</td><td>63.87 MB</td></tr>
+<tr><td>End-to-End Sync Time</td><td>25.391 seconds</td><td>40.396 seconds</td></tr>
+<tr><td>Sync Pipeline</td><td>21.032 seconds</td><td>38.223 seconds</td></tr>
+<tr><td>Actions per Second</td><td>12,342</td><td>7,758</td></tr>
+</tbody>
+</table></div>
+<p>Stashi's Unified Harness React Native plugin and SDKs allow third-party ARRR wallets to take advantage of Supernova's fast synchronisation speeds.</p>
+<p>Stay tuned for additional details about the Supernova sync engine.</p>
+<img src="https://media.piratechain.com/blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/supernova.webp" alt="supernova" width="1024" height="114" loading="lazy" decoding="async">
+<h2 id="section-8-stashi-features">Stashi Features</h2>
+<p>There is a lot more packed into the Stashi harness. A single transaction can pay up to 50 recipients, each with its own amount and private memo. Watch-only wallets built from viewing keys can monitor funds while spending keys stay on another device.</p>
+<p>Receive addresses rotate automatically once they have been used, and consolidation and sweep tools keep note fragmentation under control.</p>
+<p>Stashi is just as careful about trust. It probes curated light servers and picks healthy endpoints on its own, cross-checks historical blocks against more than one agreeing server, and includes a Verify Build tool that checks the release tag, the official signing key, and the hash of the file on disk before you trust a download.</p>
+<p>That is a small slice of the Stashi harness. Browse the full feature list in the technical specification below.</p>
+<h2 id="section-9-stashi-harness-feature-bank">Stashi Harness Feature Bank</h2>
+<p>85 features across 6 feature banks</p>
+<h2 id="section-10-01-private-payments-and-everyday-use">01 Private payments and everyday use...</h2>
+<h3 id="section-11-new-24-word-wallets">New 24-word wallets</h3>
+<ul>
+<li><strong>1</strong>New wallets use a 24-word recovery phrase with a guided backup and confirmation flow.</li>
+</ul>
+<h3 id="section-12-legacy-seed-recovery">Legacy seed recovery</h3>
+<ul>
+<li><strong>2</strong>Existing 12-word, 18-word, and 24-word recovery phrases can be restored for compatibility with older wallets.</li>
+</ul>
+<h3 id="section-13-sapling-and-ironwood-payments">Sapling and Ironwood payments</h3>
+<ul>
+<li><strong>3</strong>Users can receive, scan, manage, and spend from either shielded pool.</li>
+</ul>
+<h3 id="section-14-multi-recipient-sends">Multi-recipient sends</h3>
+<ul>
+<li><strong>4</strong>A single transaction can include as many as 50 recipients, each with its own amount and memo.</li>
+</ul>
+<h3 id="section-15-private-memos">Private memos</h3>
+<ul>
+<li><strong>5</strong>Each recipient can receive a private text memo of up to 512 bytes.</li>
+</ul>
+<h3 id="section-16-clear-transaction-review">Clear transaction review</h3>
+<ul>
+<li><strong>6</strong>Before signing, the wallet shows recipients, amounts, fees, spend source, and any change coming back.</li>
+</ul>
+<h3 id="section-17-automatic-spend-selection">Automatic spend selection</h3>
+<ul>
+<li><strong>7</strong>Auto mode can choose spendable notes across all eligible wallet keys.</li>
+</ul>
+<h3 id="section-18-manual-spend-control">Manual spend control</h3>
+<ul>
+<li><strong>8</strong>Users can select a specific key group or address when they want tighter control over which funds are used.</li>
+</ul>
+<h3 id="section-19-fee-controls">Fee controls</h3>
+<ul>
+<li><strong>9</strong>Low, standard, high, and custom fee choices are available, with warnings for fees that look unsafe or unusual.</li>
+</ul>
+<h3 id="section-20-quick-amount-controls">Quick amount controls</h3>
+<ul>
+<li><strong>10</strong>Half-balance and maximum-balance shortcuts make common sends quicker to prepare.</li>
+</ul>
+<h3 id="section-21-qr-scanning">QR scanning</h3>
+<ul>
+<li><strong>11</strong>Payment details can be scanned with the camera or read from a saved image.</li>
+</ul>
+<h3 id="section-22-shareable-payment-requests">Shareable payment requests</h3>
+<ul>
+<li><strong>12</strong>Receive QR codes can include an address, requested amount, and private memo.</li>
+</ul>
+<h3 id="section-23-detailed-activity">Detailed activity</h3>
+<ul>
+<li><strong>13</strong>The activity view and transaction details show status, confirmations, amounts, fees, memos, recipients, and transaction IDs when available.</li>
+</ul>
+<h3 id="section-24-balance-privacy">Balance privacy</h3>
+<ul>
+<li><strong>14</strong>The displayed balance can be hidden with one tap.</li>
+</ul>
+<h3 id="section-25-fiat-and-btc-values">Fiat and BTC values</h3>
+<ul>
+<li><strong>15</strong>ARRR value can be shown in Bitcoin or any of 20 supported fiat currencies, and the user can switch which value is shown first.</li>
+</ul>
+<h2 id="section-26-02-keys-addresses-and-recovery">02 Keys, addresses, and recovery</h2>
+<h3 id="section-27-multiple-wallets">Multiple wallets</h3>
+<ul>
+<li><strong>16</strong>Users can create, restore, rename, remove, and switch between separate wallets inside the same app.</li>
+</ul>
+<h3 id="section-28-additional-seed-accounts">Additional seed accounts</h3>
+<ul>
+<li><strong>17</strong>The Keys and Addresses screen can add the next ZIP-32 account or the next five accounts from the active recovery phrase, then scan them for history.</li>
+</ul>
+<h3 id="section-29-sapling-and-ironwood-account-keys">Sapling and Ironwood account keys</h3>
+<ul>
+<li><strong>18</strong>Every seed account carries its own keys for both supported shielded pools.</li>
+</ul>
+<h3 id="section-30-spending-key-import">Spending-key import</h3>
+<ul>
+<li><strong>19</strong>Sapling and Ironwood spending keys can be added to an existing wallet and scanned from a chosen birthday height.</li>
+</ul>
+<h3 id="section-31-viewing-key-import">Viewing-key import</h3>
+<ul>
+<li><strong>20</strong>Sapling and Ironwood viewing keys can be added for wallets that need visibility without spending access.</li>
+</ul>
+<h3 id="section-32-watch-only-wallets">Watch-only wallets</h3>
+<ul>
+<li><strong>21</strong>A separate watch-only wallet can monitor incoming activity while keeping spending keys on another device.</li>
+</ul>
+<h3 id="section-33-per-key-controls">Per-key controls</h3>
+<ul>
+<li><strong>22</strong>Each key group has its own addresses, balances, export options, consolidation tools, and sweep tools where its capabilities allow them.</li>
+</ul>
+<h3 id="section-34-manual-address-generation">Manual address generation</h3>
+<ul>
+<li><strong>23</strong>Users can create a fresh Sapling or Ironwood address for a selected key group.</li>
+</ul>
+<h3 id="section-35-automatic-address-rotation">Automatic address rotation</h3>
+<ul>
+<li><strong>24</strong>After an address receives funds, Stashi prepares a new receive address while continuing to watch the old one.</li>
+</ul>
+<h3 id="section-36-address-history">Address history</h3>
+<ul>
+<li><strong>25</strong>Receive addresses can be sorted, labeled, color-tagged, pinned, shared, or archived. Archived addresses remain monitored.</li>
+</ul>
+<h3 id="section-37-address-book">Address book</h3>
+<ul>
+<li><strong>26</strong>Saved recipients support labels, notes, favorites, color tags, search, recent-use tracking, QR import, and one-tap send setup.</li>
+</ul>
+<h3 id="section-38-automatic-note-consolidation">Automatic note consolidation</h3>
+<ul>
+<li><strong>27</strong>The wallet can combine eligible unlabeled notes during ordinary sends to reduce future note fragmentation.</li>
+</ul>
+<h3 id="section-39-manual-consolidation">Manual consolidation</h3>
+<ul>
+<li><strong>28</strong>A user can preview and consolidate funds for a specific key and shielded pool.</li>
+</ul>
+<h3 id="section-40-key-sweeping">Key sweeping</h3>
+<ul>
+<li><strong>29</strong>A key's spendable balance can be swept to a chosen wallet address or another destination after review.</li>
+</ul>
+<h3 id="section-41-birthday-height-controls">Birthday height controls</h3>
+<ul>
+<li><strong>30</strong>The wallet can estimate, save, or change the starting block used for recovery.</li>
+</ul>
+<h3 id="section-42-guided-rescans">Guided rescans</h3>
+<ul>
+<li><strong>31</strong>Users can rebuild wallet state from the birthday height or another selected height when recovery is needed.</li>
+</ul>
+<h3 id="section-43-eight-recovery-phrase-languages">Eight recovery-phrase languages</h3>
+<ul>
+<li><strong>32</strong>English, simplified and traditional Chinese, French, Italian, Japanese, Korean, and Spanish word lists are supported.</li>
+</ul>
+<h2 id="section-44-03-network-privacy-and-connection-control">03 Network privacy and connection control</h2>
+<h3 id="section-45-built-in-tor">Built-in Tor</h3>
+<ul>
+<li><strong>33</strong>Tor is the default transport and runs inside the wallet, so a separate Tor client is not required.</li>
+</ul>
+<h3 id="section-46-tor-exit-rotation">Tor exit rotation</h3>
+<ul>
+<li><strong>34</strong>A user can request a new Tor route from the Network Privacy screen.</li>
+</ul>
+<h3 id="section-47-built-in-i2p">Built-in I2P</h3>
+<ul>
+<li><strong>35</strong>Stashi can start an embedded I2P router with a fresh temporary identity for each app session.</li>
+</ul>
+<h3 id="section-48-custom-socks5-proxy">Custom SOCKS5 proxy</h3>
+<ul>
+<li><strong>36</strong>Users can route wallet traffic through their own compatible proxy.</li>
+</ul>
+<h3 id="section-49-direct-mode">Direct mode</h3>
+<ul>
+<li><strong>37</strong>A direct connection is available for users who choose speed or simplicity over IP privacy, with a clear warning about the tradeoff.</li>
+</ul>
+<h3 id="section-50-automatic-server-selection">Automatic server selection</h3>
+<ul>
+<li><strong>38</strong>Auto mode probes curated light servers and chooses healthy endpoints without making the user manage a server list.</li>
+</ul>
+<h3 id="section-51-validated-multi-server-sync">Validated multi-server sync</h3>
+<ul>
+<li><strong>39</strong>Historical ranges can be downloaded from more than one agreeing server, then reordered and checked as one continuous chain.</li>
+</ul>
+<h3 id="section-52-route-aware-endpoint-choices">Route-aware endpoint choices</h3>
+<ul>
+<li><strong>40</strong>Onion services stay first when Tor is selected, while approved TLS clearnet servers can still be reached through Tor when needed.</li>
+</ul>
+<h3 id="section-53-manual-node-selection">Manual node selection</h3>
+<ul>
+<li><strong>41</strong>Users can choose a preset server or enter their own lightwalletd endpoint.</li>
+</ul>
+<h3 id="section-54-tls-certificate-pinning">TLS certificate pinning</h3>
+<ul>
+<li><strong>42</strong>Advanced users can pin a server certificate identity and test the live connection before trusting it.</li>
+</ul>
+<h3 id="section-55-outbound-api-controls">Outbound API controls</h3>
+<ul>
+<li><strong>43</strong>Price feeds, GitHub verification checks, and desktop update checks can be turned off without disabling light-server sync.</li>
+</ul>
+<h3 id="section-56-connection-diagnostics">Connection diagnostics</h3>
+<ul>
+<li><strong>44</strong>The app shows the active route, endpoint health, tunnel state, and connection errors in plain language.</li>
+</ul>
+<h3 id="section-57-local-shielded-scanning">Local shielded scanning</h3>
+<ul>
+<li><strong>45</strong>Viewing keys stay on the device while compact chain data is trial-decrypted locally.</li>
+</ul>
+<h2 id="section-58-04-fast-sync-with-careful-recovery">04 Fast sync with careful recovery</h2>
+<h3 id="section-59-supernova-sync-engine">Supernova sync engine</h3>
+<ul>
+<li><strong>46</strong>A Rust sync pipeline overlaps downloading, local trial decryption, commitment-tree work, and storage without allowing competing database writers.</li>
+</ul>
+<h3 id="section-60-very-fast-cached-rescans">Very fast cached rescans</h3>
+<ul>
+<li><strong>47</strong>A representative development run processed roughly 583,000 cached blocks in the low-20-second range. Device, storage, block density, and cache state still matter.</li>
+</ul>
+<h3 id="section-61-adaptive-device-profiles">Adaptive device profiles</h3>
+<ul>
+<li><strong>48</strong>Batch size, worker use, and memory targets adjust to the device instead of treating a phone like a desktop computer.</li>
+</ul>
+<h3 id="section-62-memory-bounded-processing">Memory-bounded processing</h3>
+<ul>
+<li><strong>49</strong>Queues are limited by the actual bytes received, which helps prevent a busy shielded range from consuming unbounded memory.</li>
+</ul>
+<h3 id="section-63-continuous-streaming">Continuous streaming</h3>
+<ul>
+<li><strong>50</strong>The downloader keeps a validated stream moving and can preserve a good prefix if a server fails partway through a range.</li>
+</ul>
+<h3 id="section-64-checksummed-compact-block-cache">Checksummed compact-block cache</h3>
+<ul>
+<li><strong>51</strong>Cached protobuf records carry an integrity checksum and are structurally checked before reuse.</li>
+</ul>
+<h3 id="section-65-automatic-cache-repair">Automatic cache repair</h3>
+<ul>
+<li><strong>52</strong>Damaged or malformed cached ranges are discarded and downloaded again instead of being treated as wallet history.</li>
+</ul>
+<h3 id="section-66-interruption-safe-sync">Interruption-safe sync</h3>
+<ul>
+<li><strong>53</strong>Closing the wallet, cancelling a scan, switching wallets, or restarting after a crash does not leave a hidden writer behind.</li>
+</ul>
+<h3 id="section-67-reorg-recovery">Reorg recovery</h3>
+<ul>
+<li><strong>54</strong>Sapling and Ironwood rewind together to a shared valid checkpoint and replay from there when the chain reorganizes.</li>
+</ul>
+<h3 id="section-68-crash-safe-state-updates">Crash-safe state updates</h3>
+<ul>
+<li><strong>55</strong>Notes, transactions, commitment trees, checkpoints, and sync cursors become visible as one ordered database transition.</li>
+</ul>
+<h3 id="section-69-mobile-background-sync">Mobile background sync</h3>
+<ul>
+<li><strong>56</strong>Android WorkManager and iOS background tasks can run short maintenance syncs and deeper scheduled syncs when the operating system permits them.</li>
+</ul>
+<h3 id="section-70-fair-multi-wallet-maintenance">Fair multi-wallet maintenance</h3>
+<ul>
+<li><strong>57</strong>Background work can rotate among eligible wallets instead of keeping only one wallet current.</li>
+</ul>
+<h3 id="section-71-honest-progress-reporting">Honest progress reporting</h3>
+<ul>
+<li><strong>58</strong>The app distinguishes preparation, fetching, scanning, storage, repair, and final verification, then reports speed from completed work.</li>
+</ul>
+<h2 id="section-72-05-local-security-and-release-trust">05 Local security and release trust</h2>
+<h3 id="section-73-passphrase-protected-wallet">Passphrase-protected wallet</h3>
+<ul>
+<li><strong>59</strong>Local wallet data is protected by the app passphrase, which is required to unlock the wallet.</li>
+</ul>
+<h3 id="section-74-biometric-unlock">Biometric unlock</h3>
+<ul>
+<li><strong>60</strong>Supported devices can use system biometrics for quicker access, with the passphrase kept as a fallback.</li>
+</ul>
+<h3 id="section-75-sensitive-action-approval">Sensitive-action approval</h3>
+<ul>
+<li><strong>61</strong>Sending funds, changing security settings, and revealing recovery material require fresh authorization.</li>
+</ul>
+<h3 id="section-76-duress-passphrase">Duress passphrase</h3>
+<ul>
+<li><strong>62</strong>A separate passphrase can open a believable decoy wallet instead of the real wallet.</li>
+</ul>
+<h3 id="section-77-protected-recovery-screens">Protected recovery screens</h3>
+<ul>
+<li><strong>63</strong>Seed and key screens request screenshot and screen-recording protection on supported platforms.</li>
+</ul>
+<h3 id="section-78-timed-clipboard-clearing">Timed clipboard clearing</h3>
+<ul>
+<li><strong>64</strong>Sensitive copied values are cleared after a short timer, and Stashi avoids erasing unrelated clipboard content copied afterward.</li>
+</ul>
+<h3 id="section-79-guarded-seed-export">Guarded seed export</h3>
+<ul>
+<li><strong>65</strong>Revealing a recovery phrase uses warnings, authentication, and a deliberate confirmation flow.</li>
+</ul>
+<h3 id="section-80-native-secure-storage">Native secure storage</h3>
+<ul>
+<li><strong>66</strong>The app uses the operating system's protected key store for supported secrets and security preferences.</li>
+</ul>
+<h3 id="section-81-in-app-pgp-verification">In-app PGP verification</h3>
+<ul>
+<li><strong>67</strong>Verify Build checks the exact release tag, the official wallet release key identity, the signed checksum manifest, and the local artifact hash.</li>
+</ul>
+<h3 id="section-82-signed-release-downloads">Signed release downloads</h3>
+<ul>
+<li><strong>68</strong>Release bundles include SHA-256 manifests, detached PGP signatures, and the public verification key.</li>
+</ul>
+<h3 id="section-83-verified-desktop-updates">Verified desktop updates</h3>
+<ul>
+<li><strong>69</strong>Downloaded updates must match published checksums. Windows and macOS add platform signature checks before replacement or launch.</li>
+</ul>
+<h3 id="section-84-inspectable-release-records">Inspectable release records</h3>
+<ul>
+<li><strong>70</strong>The release process can publish software bills of materials, provenance files, and reproducible unsigned builds for comparison.</li>
+</ul>
+<h3 id="section-85-redacted-support-logs">Redacted support logs</h3>
+<ul>
+<li><strong>71</strong>Debug logging can be enabled for troubleshooting, and exported logs redact recognized secrets before sharing.</li>
+</ul>
+<h3 id="section-86-single-desktop-instance">Single desktop instance</h3>
+<ul>
+<li><strong>72</strong>Desktop builds prevent two copies of the wallet from opening the same local state at once.</li>
+</ul>
+<h2 id="section-87-06-design-access-and-platform-reach">06 Design, access, and platform reach</h2>
+<h3 id="section-88-five-major-platforms">Five major platforms</h3>
+<ul>
+<li><strong>73</strong>The project produces release builds for Windows, Linux, macOS, Android, and iOS.</li>
+</ul>
+<h3 id="section-89-flexible-linux-packages">Flexible Linux packages</h3>
+<ul>
+<li><strong>74</strong>Linux users can choose AppImage, Flatpak, or Debian package formats.</li>
+</ul>
+<h3 id="section-90-responsive-layouts">Responsive layouts</h3>
+<ul>
+<li><strong>75</strong>Phone, tablet, compact landscape, and desktop layouts are tested separately so controls remain reachable at different sizes.</li>
+</ul>
+<h3 id="section-91-desktop-first-navigation-where-it-helps">Desktop-first navigation where it helps</h3>
+<ul>
+<li><strong>76</strong>Desktop builds use a persistent side rail, wide content panes, a live status bar, and window-aware layouts.</li>
+</ul>
+<h3 id="section-92-mobile-first-controls-where-they-help">Mobile-first controls where they help</h3>
+<ul>
+<li><strong>77</strong>Phones use bottom navigation, adaptive sheets, camera scanning, safe-area handling, and touch-sized actions.</li>
+</ul>
+<h3 id="section-93-sixteen-interface-languages">Sixteen interface languages</h3>
+<ul>
+<li><strong>78</strong>English, Arabic, simplified Chinese, Dutch, French, German, Hindi, Indonesian, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Turkish, and Urdu are included.</li>
+</ul>
+<h3 id="section-94-right-to-left-layouts">Right-to-left layouts</h3>
+<ul>
+<li><strong>79</strong>Arabic and Urdu switch the interface to the correct reading direction.</li>
+</ul>
+<h3 id="section-95-accessible-interaction">Accessible interaction</h3>
+<ul>
+<li><strong>80</strong>Important controls include screen-reader labels, keyboard and focus behavior, large-text layouts, high-contrast tokens, and reduced-animation handling.</li>
+</ul>
+<h3 id="section-96-light-dark-and-system-themes">Light, dark, and system themes</h3>
+<ul>
+<li><strong>81</strong>Users can choose a theme or let Stashi follow the operating system.</li>
+</ul>
+<h3 id="section-97-twenty-one-display-currencies">Twenty-one display currencies</h3>
+<ul>
+<li><strong>82</strong>Balances can be paired with Bitcoin plus 20 fiat currencies, including major global and regional options.</li>
+</ul>
+<h3 id="section-98-open-source">Open source</h3>
+<ul>
+<li><strong>83</strong>The wallet is published under the MIT License, and its build, packaging, and verification scripts are available for inspection.</li>
+</ul>
+<h3 id="section-99-shared-rust-wallet-core">Shared Rust wallet core</h3>
+<ul>
+<li><strong>84</strong>The Flutter app, command-line tools, native SDKs, React Native package, and Qortal integrations share the same wallet service instead of reimplementing core behavior.</li>
+</ul>
+<h3 id="section-100-developer-friendly-integration">Developer-friendly integration</h3>
+<ul>
+<li><strong>85</strong>The repository includes Android, iOS, React Native, native FFI, CLI, and Qortal deliverables for other products that need Pirate Chain support.</li>
+</ul>
+<h2 id="section-101-complete-stashi-user-guide">Complete Stashi User Guide</h2>
+<p>The Pirate Chain Foundation has created a comprehensive <a href="https://piratenetwork.github.io/Stashi-Wallet/" rel="noopener noreferrer" target="_blank">Stashi harness user guide</a> to help you get the most out of Stashi and learn how to use all of its new features. If you need any additional assistance, you can contact the core developers through the user support channels in the <a href="https://piratechain.com/discord" rel="noopener noreferrer" target="_blank">Pirate Chain Discord server</a>.</p>
+<figure><a href="https://piratenetwork.github.io/Stashi-Wallet/" rel="noopener noreferrer" target="_blank"><img src="https://media.piratechain.com/blog/hello-stashi-the-new-unified-harness-with-lightspeed-supernova-sync/stashi-userguide.webp" alt="stashi userguide" width="1024" height="655" loading="lazy" decoding="async"></a></figure>
+<h2 id="section-102-about-pirate-chain">About Pirate Chain</h2>
+<p>Pirate Chain (ARRR) is a privacy coin that is always shielded using zero-knowledge proofs built on <a href="https://www.investopedia.com/terms/z/zksnark.asp" rel="noopener noreferrer" target="_blank">zk-SNARK technology</a>, with no optional transparency. Launched in 2018, Pirate Chain moved to Ironwood in 2026 to become one of the only privacy coins running a fully trustless, formally verified shielded pool.</p>
+<h2 id="section-103-media-contact">Media Contact</h2>
+<p><a href="mailto:business@piratechain.com" rel="noopener noreferrer">business@piratechain.com</a></p>
+<h2 id="section-104-article-credits">Article Credits</h2>
+<p>☑️ <a href="https://x.com/AmyVoluntary" rel="noopener noreferrer" target="_blank">AmyV</a> ☑️ <a href="https://x.com/QuirkyRobots" rel="noopener noreferrer" target="_blank">QuirkyRobots</a></p>
+        </div>
+        <div class="article-footer-bar">
+          <a class="button button-outline button-sm" href="/blog/">Back to All Articles</a>
+          <div class="button-row">
+            
+            <a class="text-link" href="/blog/feed.xml">Atom Feed</a>
+          </div>
+        </div>
+        <nav class="article-pager" aria-label="Adjacent articles">
+          <a class="article-pager-card" href="/blog/action-required-update-your-pirate-chain-wallet-before-the-september-19-deadline/">
+            <span class="article-pager-label">Older Article</span>
+            <span class="article-pager-title">Action Required: Update Your Pirate Chain Wallet Before the September 19 Deadline</span>
+          </a>
+          <a class="article-pager-card article-pager-card-next" href="/blog/pirate-chain-monthly-update-september-2026/">
+            <span class="article-pager-label">Newer Article</span>
+            <span class="article-pager-title">Pirate Chain Monthly Update | September 2026</span>
+          </a>
+        </nav>
+      </article>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <img src="/assets/img/pirate-p.svg" alt="" width="28" height="28" loading="lazy">
+            <span>Pirate Chain</span>
+          </a>
+          <p>Open-source, proof-of-work privacy cryptocurrency enforcing mandatory shielded transactions with zk-SNARKs, the Ironwood shielded pool, and dPoW 51% attack protection.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Network</h3>
+          <ul>
+            <li><a href="/technology/">Privacy Architecture</a></li>
+            <li><a href="/ironwood/">Ironwood Upgrade</a></li>
+            <li><a href="/mining/">Mining &amp; Tokenomics</a></li>
+            <li><a href="/faq/">FAQ</a></li>
+            <li><a href="https://explorer.piratechain.com/" target="_blank" rel="noopener noreferrer">Block Explorer</a></li>
+            <li><a href="https://pirate.watch" target="_blank" rel="noopener noreferrer">Network Monitor</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Wallets &amp; Swaps</h3>
+          <ul>
+            <li><a href="/wallets/#stashi">Stashi Wallet</a></li>
+            <li><a href="/wallets/#treasure-chest">Treasure Chest</a></li>
+            <li><a href="/wallets/#cli">Pirate CLI &amp; Paper</a></li>
+            <li><a href="/exchanges/">Buy &amp; Swap ARRR</a></li>
+            <li><a href="/exchanges/#varrr">vARRR Bridge</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Compare &amp; Ecosystem</h3>
+          <ul>
+            <li><a href="/blog/">Blog &amp; Updates</a></li>
+            <li><a href="/comparisons/pirate-chain-vs-monero/">Pirate Chain vs Monero</a></li>
+            <li><a href="/comparisons/pirate-chain-vs-zcash/">Pirate Chain vs Zcash</a></li>
+            <li><a href="/ecosystem/">Merchants &amp; Ecosystem</a></li>
+            <li><a href="/donate/">Donate &amp; Crowdfunding</a></li>
+            <li><a href="https://github.com/PirateNetwork/pirate-docs/blob/master/assets/whitepaper/Pirate_Chain_White_Paper.pdf" target="_blank" rel="noopener noreferrer">Whitepaper (PDF)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Project &amp; Legal</h3>
+          <ul>
+            <li><a href="/about/">About Pirate Chain</a></li>
+            <li><a href="/contact/">Contact &amp; Security</a></li>
+            <li><a href="/brand/">Brand &amp; Press Kit</a></li>
+            <li><a href="/privacy/">Privacy Policy</a></li>
+            <li><a href="/terms/">Terms of Use</a></li>
+            <li><a href="https://github.com/PirateNetwork" target="_blank" rel="noopener noreferrer">GitHub Organization</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-motto">
+          <img src="/assets/img/pirate.svg" alt="" width="24" height="24" loading="lazy">
+          <span>Privacy is a human right. Fair launch since August 29, 2018.</span>
+        </div>
+
+        <div class="footer-credit">Website crafted by <a href="https://techloverhd.com/" target="_blank" rel="nofollow noopener">TechLoverHD</a></div>
+
+        <div class="footer-socials" aria-label="Official community channels">
+          <a href="https://github.com/PirateNetwork" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on GitHub">
+            <img src="/assets/img/icons/github.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="/discord/" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on Discord">
+            <img src="/assets/img/icons/discord.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="https://t.me/piratechain" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on Telegram">
+            <img src="/assets/img/icons/telegram.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="https://x.com/PirateChain" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on X">
+            <img src="/assets/img/icons/x-twitter.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="https://www.youtube.com/@PirateChain" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on YouTube">
+            <img src="/assets/img/icons/youtube-play.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="/assets/js/main.js"></script>
+</body>
+</html>

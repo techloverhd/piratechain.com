@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Pirate Chain Halvening | Pirate Chain</title>
+  <meta name="description" content="What changes when miners earn half as many new coins per block? Wookie looks at ARRR’s supply schedule alongside the histories of Bitcoin and Monero.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://piratechain.com/blog/the-pirate-chain-halvening/">
+  <link rel="alternate" type="application/atom+xml" title="Pirate Chain Blog Atom Feed" href="/blog/feed.xml">
+  <meta name="theme-color" content="#101111">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Pirate Chain">
+  <meta property="og:title" content="The Pirate Chain Halvening">
+  <meta property="og:description" content="What changes when miners earn half as many new coins per block? Wookie looks at ARRR’s supply schedule alongside the histories of Bitcoin and Monero.">
+  <meta property="og:url" content="https://piratechain.com/blog/the-pirate-chain-halvening/">
+  <meta property="og:image" content="https://media.piratechain.com/blog/the-pirate-chain-halvening/the-pirate-chain-halvening-cover.webp">
+  <meta property="og:image:width" content="1080">
+  <meta property="og:image:height" content="608">
+  <meta property="article:published_time" content="2020-02-25T00:00:00Z">
+  <meta property="article:author" content="KOSIUS">
+  <meta property="article:section" content="Ironwood &amp; Upgrades">
+  <meta property="article:tag" content="Ironwood &amp; Upgrades">
+  <meta property="article:tag" content="Mining">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@PirateChain">
+  <meta name="twitter:title" content="The Pirate Chain Halvening">
+  <meta name="twitter:description" content="What changes when miners earn half as many new coins per block? Wookie looks at ARRR’s supply schedule alongside the histories of Bitcoin and Monero.">
+  <meta name="twitter:image" content="https://media.piratechain.com/blog/the-pirate-chain-halvening/the-pirate-chain-halvening-cover.webp">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/pirate-favicon.svg">
+  <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/ibm-plex-mono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/blog.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://piratechain.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://piratechain.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "The Pirate Chain Halvening",
+          "item": "https://piratechain.com/blog/the-pirate-chain-halvening/"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://piratechain.com/blog/the-pirate-chain-halvening/#article",
+      "headline": "The Pirate Chain Halvening",
+      "description": "What changes when miners earn half as many new coins per block? Wookie looks at ARRR’s supply schedule alongside the histories of Bitcoin and Monero.",
+      "datePublished": "2020-02-25T00:00:00Z",
+      "dateModified": "2020-02-25T00:00:00Z",
+      "inLanguage": "en",
+      "wordCount": 1723,
+      "articleSection": "Ironwood & Upgrades",
+      "keywords": "Ironwood & Upgrades, Mining",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://piratechain.com/blog/the-pirate-chain-halvening/"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "KOSIUS"
+      },
+      "publisher": {
+        "@id": "https://piratechain.com/#organization"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://media.piratechain.com/blog/the-pirate-chain-halvening/the-pirate-chain-halvening-cover.webp",
+        "width": 1080,
+        "height": 608
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/" aria-label="Pirate Chain home">
+        <img src="/assets/img/pirate-p.svg" alt="" width="28" height="28">
+        <span>Pirate Chain</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="/wallets/">Wallets</a>
+        <a href="/technology/">Technology</a>
+        <a href="/exchanges/">Buy &amp; Swap</a>
+        <a href="/mining/">Mining</a>
+        <a href="/ironwood/">Ironwood</a>
+        <a href="/ecosystem/">Ecosystem</a>
+        <a href="/blog/" aria-current="page">Blog</a>
+        <a href="/donate/">Donate</a>
+      </nav>
+
+      <div class="header-cta">
+        <a class="button button-gold button-sm" href="/wallets/">Get Wallet</a>
+      </div>
+
+      <details class="mobile-nav">
+        <summary aria-label="Toggle navigation menu">
+          <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </summary>
+        <nav class="mobile-nav-panel" aria-label="Mobile navigation">
+          <a href="/wallets/">Wallets</a>
+          <a href="/technology/">Technology</a>
+          <a href="/exchanges/">Buy &amp; Swap</a>
+          <a href="/mining/">Mining</a>
+          <a href="/ironwood/">Ironwood</a>
+          <a href="/ecosystem/">Ecosystem</a>
+          <a href="/blog/" aria-current="page">Blog</a>
+          <a href="/donate/">Donate</a>
+          <div class="mobile-nav-divider" aria-hidden="true"></div>
+          <a href="/comparisons/pirate-chain-vs-monero/">ARRR vs Monero</a>
+          <a href="/comparisons/pirate-chain-vs-zcash/">ARRR vs Zcash</a>
+          <a class="button button-gold button-sm" href="/wallets/">Download Wallet</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main-content">
+  <section class="page-hero">
+    <div class="shell">
+      <div class="article-shell">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/blog/">Blog</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">The Pirate Chain Halvening</span>
+        </nav>
+        <div class="badge-row" style="margin-bottom: 1rem;"><a class="badge badge-gold" href="/blog/topics/ironwood-and-upgrades/">Ironwood &amp; Upgrades</a><a class="badge badge-gold" href="/blog/topics/mining/">Mining</a></div>
+        <h1 style="max-width: 28ch;">The Pirate Chain Halvening</h1>
+        <p class="lead">What changes when miners earn half as many new coins per block? Wookie looks at ARRR’s supply schedule alongside the histories of Bitcoin and Monero.</p>
+        <div class="article-header-meta">
+          <time datetime="2020-02-25">February 25, 2020</time>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>By KOSIUS</span>
+          <span class="blog-meta-sep" aria-hidden="true">/</span>
+          <span>8 min read</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="shell">
+      <article class="article-shell">
+        <aside class="callout callout-warn" aria-label="Historical archive notice" style="margin-bottom: 1.75rem;">
+          <p class="callout-title">Historical Archive (2020)</p>
+          <p>This article is preserved for historical context. Legacy wallets, exchanges, or third-party links mentioned here may be retired. For current software and swaps, use the verified <a href="/wallets/">Wallets</a> and <a href="/exchanges/">Buy &amp; Swap</a> pages.</p>
+        </aside>
+        <figure class="article-cover">
+          <img src="https://media.piratechain.com/blog/the-pirate-chain-halvening/the-pirate-chain-halvening-cover.webp" alt="The Pirate Chain Halvening" width="1080" height="608" fetchpriority="high" decoding="async">
+        </figure>
+        <details class="article-toc">
+          <summary>In This Article (8 sections)</summary>
+          <nav aria-label="Table of contents">
+            <ol>
+              <li><a href="#section-1-what-is-the-halvening">What is the “halvening”</a></li>
+              <li><a href="#section-2-scarcity-of-supply">Scarcity of Supply</a></li>
+              <li><a href="#section-3-stock-to-flow-ratio">Stock to Flow ratio</a></li>
+              <li><a href="#section-4-price-history-at-halving">Price history at halving</a></li>
+              <li><a href="#section-5-a-look-at-the-marketcap-leader-of-the-privacy-sector-monero">A look at the marketcap leader of the privacy sector Monero</a></li>
+              <li><a href="#section-6-anticipating-the-sf-of-the-most-private-and-secure-cryptocurrency-pi">Anticipating the SF of the most private and secure cryptocurrency, Pirate Chain</a></li>
+              <li><a href="#section-7-the-strength-of-pirate-chain">The Strength of Pirate Chain</a></li>
+              <li><a href="#section-8-references">References:</a></li>
+            </ol>
+          </nav>
+        </details>
+        <div class="article-prose">
+<p><em>~by wookie</em></p>
+<img src="https://media.piratechain.com/blog/the-pirate-chain-halvening/the-pirate-chain-halvening-cover.webp" alt="halving ann pic" width="1080" height="608" loading="lazy" decoding="async">
+<p>graphic courtesy of pwnz</p>
+<h2 id="section-1-what-is-the-halvening"><strong>What is the “halvening”</strong></h2>
+<p>Bitcoin and all blockchains derived from its code use a computation algorithm solved by “miners”, known as Proof-of-Work, to ensure the security of its blockchain. As compensation for their work, miners are rewarded with the transaction fees along with a predetermined number of newly created coins. This reward is necessarily reduced on a regular interval so that the total number of coins produced over time meets the fixed supply. Most blockchains use a 50% reduction strategy where the emitted block rewards is cut by half after a certain number of blocks. In the case of Bitcoin, the halving event, also colloquially referred to as “the halvening”, occurs every 210,000 blocks. Let's look at what the halvening entails and what it brings for the most private cryptocurrency, Pirate Chain.</p>
+<blockquote><em>“As scarce as truth is, the supply has always been in excess of the demand.”</em></blockquote>
+<blockquote><em>~ Josh Billings</em></blockquote>
+<h2 id="section-2-scarcity-of-supply"><strong>Scarcity of Supply</strong></h2>
+<p>Any discussion of the halving of production necessarily raises the topic of scarcity. In the 1932 <em>Essay on the Nature and Significance of Economic Science</em>, British economist Lionel Robbins defined the study of Economics in terms of scarcity (1):</p>
+<p>“That aspect of behavior which is the subject matter of Economics is, as we have seen, conditioned by the scarcity of given means for the attainment of given ends. It is clear, therefore that the quality of scarcity in goods is not an ‘absolute’ quality. Scarcity does not mean mere infrequency of occurrence. It means limitation in relation to demand.”</p>
+<p>In <em>The Bitcoin Standard</em>, Saifedean Ammous refers to scarcity in terms of stock-to-flow ratio.</p>
+<p>Stock is the amount of the material available in the world, and Flow is the annual production rate. Stock to flow ratio is a measure of abundance, mathematically, it is the amount of a commodity held in inventories divided by the annual production. Saifedean parallels bitcoin to gold in terms of their high stock to flow ratio. He posits that Bitcoin, like gold, are favorable commodities with high monetary value due to their high stock to flow ratio, unlike consumable commodities such as copper which has relatively lower stock to flow ratios.</p>
+<h2 id="section-3-stock-to-flow-ratio"><strong>Stock to Flow ratio</strong></h2>
+<blockquote><em>&quot;The high stock-to-flow ratio of gold makes it the commodity with the lowest price elasticity of supply.&quot;</em></blockquote>
+<blockquote><em>~ Saifedean Ammous, The Bitcoin Standard</em></blockquote>
+<p>Of all the precious commodities listed, Gold has the highest stock to flow ratio (SF) of 65.9, ie. 65.9 years of production is needed to achieve the current gold stock (Table 1). Platinum comes in second with a SF of 39.7 and Silver in third place with a SF of 20.7. This high SF makes them valuable commodities traded as monetary goods.</p>
+<p>Table 1. Stock of flow ratio of common monetary metals and Bitcoin</p>
+<div class="table-wrap"><table class="data-table">
+<tbody>
+<tr><td></td><td>Stock (S)</td><td>Flow/yr (F)</td><td>SF ratio</td><td>Price</td><td>Market Capitalization</td></tr>
+<tr><td>Gold</td><td>197,576 ton2</td><td>3,000 ton3</td><td>65.9</td><td>$1580/oz</td><td>$11,011,487,401,920</td></tr>
+<tr><td>Silver</td><td>560,000 ton4</td><td>27,000 ton4</td><td>20.7</td><td>$15.65/oz</td><td>$309,141,336,000</td></tr>
+<tr><td>Platinum</td><td>9400 ton5</td><td>237 ton6</td><td>39.7</td><td>$970/oz</td><td>$321,628,332,000</td></tr>
+<tr><td>Bitcoin6</td><td>18,221,525</td><td>657,000</td><td>27.7</td><td>$10,000</td><td>$182,215,250,000</td></tr>
+</tbody>
+</table></div>
+<p>Bitcoin currently has a stock of 18.2 million coins and an emission rate of 657,000 per year, giving it a SF of 27.7. At this time, bitcoin has a stock to flow ratio higher than silver and close to platinum and gold. This places bitcoin in the similar territory to silver and gold, as a monetary commodity.</p>
+<h2 id="section-4-price-history-at-halving"><strong>Price history at halving</strong></h2>
+<p>Bitcoin has undergone two halving events to date. The price of BTC has steadily appreciated after each event. While two datapoints do not result in a predictable pattern, the trend today certainly suggests that the crypto market will see another new all-time high for bitcoin after the upcoming halving. It is not a question of “if”, but a question of “when”.</p>
+<p>Table 2. Bitcoin post-halving price history</p>
+<div class="table-wrap"><table class="data-table">
+<tbody>
+<tr><td>Halving event</td><td>Halving date</td><td>Price at halving</td><td>New price record post-halving</td><td>Time to new high price post-halving</td><td>Price increase</td></tr>
+<tr><td>1st halving</td><td>Nov 28, 2012</td><td>$12.31</td><td>$994</td><td>369 days</td><td>7974%</td></tr>
+<tr><td>2nd halving</td><td>July 9, 2016</td><td>$650.63</td><td>$19,798.68</td><td>526 days</td><td>2943%</td></tr>
+</tbody>
+</table></div>
+<p>Figure 1. Bitcoin halving chart<sup>11</sup></p>
+<img src="https://media.piratechain.com/blog/the-pirate-chain-halvening/screen-shot-2020-02-16-at-11-08-21-pm.webp" alt="Screen Shot 2020 02 16 at 11.08.21 PM" width="1024" height="705" loading="lazy" decoding="async">
+<h2 id="section-5-a-look-at-the-marketcap-leader-of-the-privacy-sector-monero"><strong>A look at the marketcap leader of the privacy sector Monero</strong></h2>
+<p>Monero has first mover’s advantage in the privacy sector. Launched on April 18<sup>th</sup>, 2014 Monero has enjoyed being the price leader amongst all privacy projects. XMR’s anonymization protocol relies on obfuscating users’ addresses and transactions. Essentially, it hides transaction details amongst a group of up to 14 others. This is known as the anonymity set. The key to Monero’s superiority over most of its competitors is its strategy of non-optional privacy.</p>
+<p>Let’s take a look at the stock to flow ratio of Monero (Table 3). At today’s stock and emission rate, Monero enjoys a relatively high stock to flow ratio. As Bitcoin is king in the crypto market, and currently exerts over 50% dominance in the market, we see that BTC has a higher price despite a slightly lower SF than XMR.</p>
+<p>Table 3. Stock of flow ratio of Bitcoin and Monero</p>
+<div class="table-wrap"><table class="data-table">
+<tbody>
+<tr><td></td><td>Stock (S)</td><td>Flow/yr (F)</td><td>SF ratio</td><td>Price</td><td>Market Capitalization</td></tr>
+<tr><td>Bitcoin6</td><td>18,221,525</td><td>657,000</td><td>27.7</td><td>$10,000</td><td>$182,215,250,000</td></tr>
+<tr><td>Monero7</td><td>17,446,391</td><td>502,026</td><td>34.8</td><td>$85.00</td><td>$1,482,943,235</td></tr>
+</tbody>
+</table></div>
+<p>Monero uses a method of continually decreasing rewards, hence there is no halvening, per se. For the sake of comparison, we will take the emission rate and total supply on December 31<sup>st</sup> of each year following Monero’s launch. Notably, Monero’s price has steadily increased and went parabolic with the crypto mania of 2017. The similar prices at year end of 2018 and 2019 despite increased SF is likely attributable to a return to the long term trend line.</p>
+<p>Table 4. Chart of Monero’s annual stock to flow ratio on December 31st</p>
+<div class="table-wrap"><table class="data-table">
+<tbody>
+<tr><td></td><td>Months since launch</td><td>Rewards</td><td>XMR emission (Flow)</td><td>Total XMR Supply (Stock)</td><td>SF</td></tr>
+<tr><td>Dec 31st, 2015</td><td>20</td><td>75/10min</td><td>3942000</td><td>10550399</td><td>2.6</td></tr>
+<tr><td>Dec 31st, 2016</td><td>32</td><td>45/10min</td><td>2365200</td><td>13657989</td><td>5.7</td></tr>
+<tr><td>Dec 31st, 2017</td><td>44</td><td>27.5/10min</td><td>1445400</td><td>15546907</td><td>10.7</td></tr>
+<tr><td>Dec 31st, 2018</td><td>56</td><td>17/10min</td><td>893520</td><td>16686636</td><td>18.6</td></tr>
+<tr><td>Dec 31st, 2019</td><td>68</td><td>10/10min</td><td>525600</td><td>17378892</td><td>33</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-6-anticipating-the-sf-of-the-most-private-and-secure-cryptocurrency-pi"><strong>Anticipating the SF of the most private and secure cryptocurrency, Pirate Chain</strong></h2>
+<p>Pirate Chain has two main features that makes it at least the technological leader in the privacy sector. First, Pirate Chain employs zk-SNARKs, which is an anonymization protocol that does not reveal any details about the transactions. Pirate Chain is the first cryptocurrency to astutely employ a strategy of enforcing non-optional, private-only, zk-SNARKs protected addresses and transactions. Unlike Monero’s limited anonymity set of 15, every transaction in Pirate Chain’s history builds into an ever growing anonymity set. Second, Pirate Chain is secured by delayed Proof-of-Work (dPoW). Protected by dPoW, any potential attacker would have to first overcome both Bitcoin’s and Komodo’s blockchains. There is no comparable technology today in terms of blockchain security.</p>
+<p>Let’s take a look at the stock to flow ratio of Pirate Chain. We are currently in the post-halving 1 phase with a stock to flow ratio of 3. In a few days, after the second halving, the SF will increase to 7. In fact, in 2020, Pirate Chain will experience two halvings, the next event occurring nine months later, in November. Notably, by the 4<sup>th</sup> halving (estimated to occur in August 2021), Pirate Chain will be at a stock-to-flow ratio comparable Monero today.</p>
+<p>Table 4. ARRR mining rewards and stock-to-flow ratio post halving for the next 10 years</p>
+<div class="table-wrap"><table class="data-table">
+<tbody>
+<tr><td></td><td>Halving date</td><td>Rewards</td><td>ARRR emission (Flow)</td><td>Total ARRR Supply (Stock)</td><td>SF</td></tr>
+<tr><td>Genesis</td><td></td><td>256</td><td>99554560</td><td>99554560</td><td>1.0</td></tr>
+<tr><td>post-halving 1</td><td>5/30/19</td><td>128</td><td>49777280</td><td>149331840</td><td>3.0</td></tr>
+<tr><td>post-halving 2</td><td>2/27/20</td><td>64</td><td>24888640</td><td>174220480</td><td>7.0</td></tr>
+<tr><td>post-halving 3</td><td>11/23/20</td><td>32</td><td>12444320</td><td>186664800</td><td>15.0</td></tr>
+<tr><td>post-halving 4</td><td>8/20/21</td><td>16</td><td>6222160</td><td>192886960</td><td>31.0</td></tr>
+<tr><td>post-halving 5</td><td>5/17/22</td><td>8</td><td>3111080</td><td>195998040</td><td>63.0</td></tr>
+<tr><td>post-halving 6</td><td>2/11/23</td><td>4</td><td>1555540</td><td>197553580</td><td>127.0</td></tr>
+<tr><td>post-halving 7</td><td>11/8/23</td><td>2</td><td>777770</td><td>198331350</td><td>255.0</td></tr>
+<tr><td>post-halving 8</td><td>8/4/24</td><td>1</td><td>388885</td><td>198720235</td><td>511.0</td></tr>
+<tr><td>post-halving 9</td><td>5/1/25</td><td>0.5</td><td>194442.5</td><td>198914677.5</td><td>1023.0</td></tr>
+<tr><td>post-halving 10</td><td>1/26/26</td><td>0.25</td><td>97221.25</td><td>199011898.8</td><td>2047.0</td></tr>
+<tr><td>post-halving 11</td><td>10/23/26</td><td>0.125</td><td>48610.625</td><td>199060509.4</td><td>4095.0</td></tr>
+<tr><td>post-halving 12</td><td>7/20/27</td><td>0.0625</td><td>24305.3125</td><td>199084814.7</td><td>8191.0</td></tr>
+<tr><td>post-halving 13</td><td>4/15/28</td><td>0.03125</td><td>12152.6875</td><td>199096967.4</td><td>16383.0</td></tr>
+<tr><td>post-halving 14</td><td>1/10/29</td><td>0.01563</td><td>6076.359375</td><td>199103043.7</td><td>32766.8</td></tr>
+<tr><td>post-halving 15</td><td>10/7/29</td><td>0.00781</td><td>3038.1875</td><td>199106081.9</td><td>65534.5</td></tr>
+<tr><td>post-halving 16</td><td>7/4/30</td><td>0.00391</td><td>1519.097656</td><td>199107601</td><td>131069.7</td></tr>
+</tbody>
+</table></div>
+<p>Pirate Chain’s current marketcap is $7,978,821. Monero has a current marketcap of $1,313,927,140 (based on February 20<sup>th</sup>, 2020 data from coingecko), and an all-time high marketcap of $8,411,254,067. Modeling the sector price market leader, we may see a conservative 164-fold price increase, with minimum target of $8.72 / ARRR based on the current market. Based the all-time high value of the sector market leader and using the total estimated supply of 200 million, that places a potential target price of $42.05 / ARRR.</p>
+<h2 id="section-7-the-strength-of-pirate-chain">The Strength of Pirate Chain</h2>
+<p>Pirate Chain has proven excellence in privacy technology. Even Monero’s admin on telegram, Monero’s devs at MoneroKon, ZCash and Monero on twitter have all publicly praised Pirate Chain for its superior anonymity set and strong privacy. Nik Patel (@cointradernik on twitter) published a highly complimentary review particularly noting, “More impressive is the genuine and palpable excitement the community has for PirateChain; if I’m honest, this community (at least within Discord) seems to be one of the most engaged I have come across. This is critical in the longevity of a project (13).” The community has grown significantly since the report and continues delivering on many new developments. From a fundamental perspective, Pirate Chain has the potential to match the marketcap of Monero.</p>
+<p>Historically, as we have seen with BTC, XMR and monetary commodities such as gold and silver, times of low stock to flow ratios are the best opportunities for accumulation. Based on the current stock to flow ratio, 2020 is best time to accumulate ARRR.</p>
+<blockquote><em>“With all the abundance we have of computers and computing, what is scarce is human attention and time.”</em></blockquote>
+<blockquote><em>~Satya Nadella, CEO Microsoft</em></blockquote>
+<p>Lastly, I leave you with this thought about what I believe a currency should be and what a CryptoCurrency can be:</p>
+<p><em>As the leading cryptocurrency with the best privacy, Pirate Chain is the closest approximation to the US dollar in terms of anonymity and also boasts the sound fiscal policy of Bitcoin with programmed scarcity.</em></p>
+<h3 id="section-8-references"><strong>References:</strong></h3>
+<ol>
+<li><a href="https://is.muni.cz/el/1423/jaro2013/HEN444/um/Robbins-1932.pdf" rel="noopener noreferrer" target="_blank">https://is.muni.cz</a></li>
+<li><a href="https://www.gold.org/goldhub/data/above-ground-stocks" rel="noopener noreferrer" target="_blank">https://www.gold.org</a></li>
+<li><a href="https://www.gold.org/about-gold/gold-supply/gold-mining/how-much-gold" rel="noopener noreferrer" target="_blank">https://www.gold.org</a></li>
+<li><a href="https://www.statista.com/topics/1335/silver/" rel="noopener noreferrer" target="_blank">https://www.statista.com</a></li>
+<li><a href="https://sdbullion.com/blog/how-much-platinum-is-in-the-world" rel="noopener noreferrer" target="_blank">https://sdbullion.com</a></li>
+<li><a href="https://platinuminvestment.com/files/438549/WPIC_Platinum_Quarterly_Q2_2019.pdf" rel="noopener noreferrer" target="_blank">https://platinuminvestment.com</a></li>
+<li><a href="https://www.blockchain.com/charts" rel="noopener noreferrer" target="_blank">https://www.blockchain.com/charts</a></li>
+<li><a href="https://bitinfocharts.com/monero/" rel="noopener noreferrer" target="_blank">https://bitinfocharts.com/monero</a></li>
+<li><a href="https://piratechain.com/mining/" rel="noopener noreferrer" target="_blank">https://piratechain.com/mining/</a></li>
+<li><a href="https://explorer.piratechain.com/stats" rel="noopener noreferrer" target="_blank">https://explorer.piratechain.com</a></li>
+<li><a href="https://ihodl.com/infographics/2018-04-09/chart-day-bitcoin-reward-halving-and-price-history/" rel="noopener noreferrer" target="_blank">https://ihodl.com</a></li>
+<li><a href="https://twitter.com/wookie25/status/1213873811960909825?s=20" rel="noopener noreferrer" target="_blank">https://twitter.com/wookie25/</a></li>
+</ol>
+        </div>
+        <div class="article-footer-bar">
+          <a class="button button-outline button-sm" href="/blog/">Back to All Articles</a>
+          <div class="button-row">
+            
+            <a class="text-link" href="/blog/feed.xml">Atom Feed</a>
+          </div>
+        </div>
+        <nav class="article-pager" aria-label="Adjacent articles">
+          <a class="article-pager-card" href="/blog/blockchain-privacy-security-adoption-alliance/">
+            <span class="article-pager-label">Older Article</span>
+            <span class="article-pager-title">The Blockchain Privacy, Security &amp; Adoption Alliance</span>
+          </a>
+          <a class="article-pager-card article-pager-card-next" href="/blog/pirate-chain-february-2020-update/">
+            <span class="article-pager-label">Newer Article</span>
+            <span class="article-pager-title">Pirate Chain February 2020 Update</span>
+          </a>
+        </nav>
+      </article>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <img src="/assets/img/pirate-p.svg" alt="" width="28" height="28" loading="lazy">
+            <span>Pirate Chain</span>
+          </a>
+          <p>Open-source, proof-of-work privacy cryptocurrency enforcing mandatory shielded transactions with zk-SNARKs, the Ironwood shielded pool, and dPoW 51% attack protection.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Network</h3>
+          <ul>
+            <li><a href="/technology/">Privacy Architecture</a></li>
+            <li><a href="/ironwood/">Ironwood Upgrade</a></li>
+            <li><a href="/mining/">Mining &amp; Tokenomics</a></li>
+            <li><a href="/faq/">FAQ</a></li>
+            <li><a href="https://explorer.piratechain.com/" target="_blank" rel="noopener noreferrer">Block Explorer</a></li>
+            <li><a href="https://pirate.watch" target="_blank" rel="noopener noreferrer">Network Monitor</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Wallets &amp; Swaps</h3>
+          <ul>
+            <li><a href="/wallets/#stashi">Stashi Wallet</a></li>
+            <li><a href="/wallets/#treasure-chest">Treasure Chest</a></li>
+            <li><a href="/wallets/#cli">Pirate CLI &amp; Paper</a></li>
+            <li><a href="/exchanges/">Buy &amp; Swap ARRR</a></li>
+            <li><a href="/exchanges/#varrr">vARRR Bridge</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Compare &amp; Ecosystem</h3>
+          <ul>
+            <li><a href="/blog/">Blog &amp; Updates</a></li>
+            <li><a href="/comparisons/pirate-chain-vs-monero/">Pirate Chain vs Monero</a></li>
+            <li><a href="/comparisons/pirate-chain-vs-zcash/">Pirate Chain vs Zcash</a></li>
+            <li><a href="/ecosystem/">Merchants &amp; Ecosystem</a></li>
+            <li><a href="/donate/">Donate &amp; Crowdfunding</a></li>
+            <li><a href="https://github.com/PirateNetwork/pirate-docs/blob/master/assets/whitepaper/Pirate_Chain_White_Paper.pdf" target="_blank" rel="noopener noreferrer">Whitepaper (PDF)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Project &amp; Legal</h3>
+          <ul>
+            <li><a href="/about/">About Pirate Chain</a></li>
+            <li><a href="/contact/">Contact &amp; Security</a></li>
+            <li><a href="/brand/">Brand &amp; Press Kit</a></li>
+            <li><a href="/privacy/">Privacy Policy</a></li>
+            <li><a href="/terms/">Terms of Use</a></li>
+            <li><a href="https://github.com/PirateNetwork" target="_blank" rel="noopener noreferrer">GitHub Organization</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-motto">
+          <img src="/assets/img/pirate.svg" alt="" width="24" height="24" loading="lazy">
+          <span>Privacy is a human right. Fair launch since August 29, 2018.</span>
+        </div>
+
+        <div class="footer-credit">Website crafted by <a href="https://techloverhd.com/" target="_blank" rel="nofollow noopener">TechLoverHD</a></div>
+
+        <div class="footer-socials" aria-label="Official community channels">
+          <a href="https://github.com/PirateNetwork" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on GitHub">
+            <img src="/assets/img/icons/github.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="/discord/" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on Discord">
+            <img src="/assets/img/icons/discord.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="https://t.me/piratechain" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on Telegram">
+            <img src="/assets/img/icons/telegram.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="https://x.com/PirateChain" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on X">
+            <img src="/assets/img/icons/x-twitter.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="https://www.youtube.com/@PirateChain" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on YouTube">
+            <img src="/assets/img/icons/youtube-play.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="/assets/js/main.js"></script>
+</body>
+</html>
