@@ -24,7 +24,8 @@ const MANIFEST_PATH = join(ROOT, 'data', 'blog-media-manifest.json');
 const BLOG_OUT = join(ROOT, 'blog');
 const SITE_URL = 'https://piratechain.com';
 const BLOG_REPO = (process.env.BLOG_REPO || 'techloverhd/piratechain.com').trim();
-const POSTS_PER_PAGE = 10;
+const FIRST_PAGE_POSTS = 11; // 1 full-width featured post + 10 grid cards (5 balanced pairs)
+const POSTS_PER_PAGE = 10;   // 10 grid cards (5 balanced pairs) on pages 2..N
 
 const TOPIC_DESCRIPTIONS = {
   'Monthly Updates': 'Monthly development recaps, community newsletters, quarterly summaries, and milestone progress reports.',
@@ -125,14 +126,170 @@ function assertSafeBody(html, postId) {
   }
 }
 
-function resolveImageUrl(relKey, manifest, mediaBaseUrl) {
-  const entry = manifest.images[relKey];
-  if (!entry) {
-    throw new Error(`Image missing from data/blog-media-manifest.json: ${relKey}`);
+function probeLocalImageDims(absPath) {
+  if (!existsSync(absPath)) return null;
+  const buf = readFileSync(absPath);
+  if (buf.length >= 30 && buf.toString('ascii', 0, 4) === 'RIFF' && buf.toString('ascii', 8, 12) === 'WEBP') {
+    const chunk = buf.toString('ascii', 12, 16);
+    if (chunk === 'VP8X') return { width: 1 + buf.readUIntLE(24, 3), height: 1 + buf.readUIntLE(27, 3) };
+    if (chunk === 'VP8 ') return { width: buf.readUInt16LE(26) & 0x3fff, height: buf.readUInt16LE(28) & 0x3fff };
+    if (chunk === 'VP8L') {
+      const bits = buf.readUInt32LE(21);
+      return { width: 1 + (bits & 0x3fff), height: 1 + ((bits >>> 14) & 0x3fff) };
+    }
   }
-  const url = entry.local ? `/assets/img/${relKey}` : `${mediaBaseUrl}/${relKey}`;
-  const absoluteUrl = entry.local ? `${SITE_URL}/assets/img/${relKey}` : `${mediaBaseUrl}/${relKey}`;
-  return { url, absoluteUrl, width: entry.width, height: entry.height, local: entry.local };
+  if (buf.length >= 24 && buf.toString('hex', 0, 8) === '89504e470d0a1a0a') {
+    return { width: buf.readUInt32BE(16), height: buf.readUInt32BE(20) };
+  }
+  if (buf.length >= 4 && buf[0] === 0xff && buf[1] === 0xd8) {
+    let i = 2;
+    while (i + 9 < buf.length) {
+      if (buf[i] !== 0xff) { i++; continue; }
+      const marker = buf[i + 1];
+      if (marker === 0xc0 || marker === 0xc1 || marker === 0xc2) {
+        return { height: buf.readUInt16BE(i + 5), width: buf.readUInt16BE(i + 7) };
+      }
+      if (marker === 0xd8 || marker === 0xd9 || (marker >= 0xd0 && marker <= 0xd7)) { i += 2; continue; }
+      const len = buf.readUInt16BE(i + 2);
+      if (len < 2) break;
+      i += 2 + len;
+    }
+  }
+  return null;
+}
+
+function renderInlineMarkdown(text) {
+  let out = escapeHtml(text);
+  out = out.replace(/`([^`]+)`/g, '<code>$1</code>');
+  out = out.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  out = out.replace(/(^|[^*])\*([^*]+)\*(?!\*)/g, '$1<em>$2</em>');
+  out = out.replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g, (_, alt, src) => {
+    const cleanSrc = src.startsWith('media://') || src.startsWith('/assets/img/') ? src : `media://${src.replace(/^\/+/, '')}`;
+    return `<img src="${cleanSrc}" alt="${alt}">`;
+  });
+  out = out.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/[^)\s]*|mailto:[^)\s]+)\)/g, '<a href="$2">$1</a>');
+  return out;
+}
+
+function markdownToHtml(md) {
+  const lines = md.replace(/\r\n/g, '\n').split('\n');
+  const out = [];
+  let inCode = false;
+  let codeLines = [];
+  let listTag = '';
+  let para = [];
+
+  const flushPara = () => {
+    if (!para.length) return;
+    const text = para.join(' ').trim();
+    para = [];
+    if (!text) return;
+    if (/^!\[[^\]]*\]\([^)\s]+\)$/.test(text)) {
+      out.push(renderInlineMarkdown(text));
+    } else {
+      out.push(`<p>${renderInlineMarkdown(text)}</p>`);
+    }
+  };
+  const closeList = () => {
+    if (listTag) {
+      out.push(`</${listTag}>`);
+      listTag = '';
+    }
+  };
+
+  for (const rawLine of lines) {
+    if (rawLine.startsWith('```')) {
+      flushPara();
+      closeList();
+      if (inCode) {
+        out.push(`<pre><code>${escapeHtml(codeLines.join('\n'))}</code></pre>`);
+        codeLines = [];
+        inCode = false;
+      } else {
+        inCode = true;
+      }
+      continue;
+    }
+    if (inCode) {
+      codeLines.push(rawLine);
+      continue;
+    }
+    const line = rawLine.trim();
+    if (!line) {
+      flushPara();
+      closeList();
+      continue;
+    }
+    if (/^---+$/.test(line)) {
+      flushPara();
+      closeList();
+      out.push('<hr>');
+      continue;
+    }
+    const hMatch = line.match(/^(#{2,6})\s+(.+)$/);
+    if (hMatch) {
+      flushPara();
+      closeList();
+      const lvl = hMatch[1].length;
+      out.push(`<h${lvl}>${renderInlineMarkdown(hMatch[2])}</h${lvl}>`);
+      continue;
+    }
+    if (line.startsWith('> ')) {
+      flushPara();
+      closeList();
+      out.push(`<blockquote>${renderInlineMarkdown(line.slice(2))}</blockquote>`);
+      continue;
+    }
+    const ulMatch = line.match(/^[-*]\s+(.+)$/);
+    if (ulMatch) {
+      flushPara();
+      if (listTag !== 'ul') {
+        closeList();
+        out.push('<ul>');
+        listTag = 'ul';
+      }
+      out.push(`<li>${renderInlineMarkdown(ulMatch[1])}</li>`);
+      continue;
+    }
+    const olMatch = line.match(/^\d+\.\s+(.+)$/);
+    if (olMatch) {
+      flushPara();
+      if (listTag !== 'ol') {
+        closeList();
+        out.push('<ol>');
+        listTag = 'ol';
+      }
+      out.push(`<li>${renderInlineMarkdown(olMatch[1])}</li>`);
+      continue;
+    }
+    closeList();
+    para.push(line);
+  }
+  flushPara();
+  closeList();
+  return out.join('\n');
+}
+
+function resolveImageUrl(relKey, manifest, mediaBaseUrl) {
+  const cleanKey = relKey.replace(/^\/assets\/img\//, '').replace(/^\/+/, '');
+  const entry = manifest.images[cleanKey];
+  if (entry) {
+    const url = entry.local ? `/assets/img/${cleanKey}` : `${mediaBaseUrl}/${cleanKey}`;
+    const absoluteUrl = entry.local ? `${SITE_URL}/assets/img/${cleanKey}` : `${mediaBaseUrl}/${cleanKey}`;
+    return { url, absoluteUrl, width: entry.width, height: entry.height, local: entry.local };
+  }
+  const localPath = join(ROOT, 'assets', 'img', cleanKey);
+  const localDims = probeLocalImageDims(localPath);
+  if (localDims) {
+    return {
+      url: `/assets/img/${cleanKey}`,
+      absoluteUrl: `${SITE_URL}/assets/img/${cleanKey}`,
+      width: localDims.width,
+      height: localDims.height,
+      local: true,
+    };
+  }
+  throw new Error(`Image missing from data/blog-media-manifest.json and assets/img/: ${relKey}`);
 }
 
 function enhanceBodyHtml(rawBody, post, manifest, mediaBaseUrl) {
@@ -705,7 +862,7 @@ function main() {
   const mediaBaseUrl = (process.env.MEDIA_BASE_URL || manifest.mediaBaseUrl || 'https://media.piratechain.com').replace(/\/+$/, '');
 
   const files = readdirSync(CONTENT_DIR)
-    .filter((f) => f.endsWith('.html'))
+    .filter((f) => f.endsWith('.html') || f.endsWith('.md'))
     .sort();
 
   const posts = [];
@@ -716,7 +873,8 @@ function main() {
     const match = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
     if (!match) throw new Error(`Invalid frontmatter in content/blog/${file}`);
     const meta = JSON.parse(match[1]);
-    const rawBody = match[2].trim();
+    const rawContent = match[2].trim();
+    const rawBody = file.endsWith('.md') ? markdownToHtml(rawContent) : rawContent;
 
     if (!meta.slug || seenSlugs.has(meta.slug)) {
       throw new Error(`Missing or duplicate slug "${meta.slug}" in ${file}`);
@@ -731,6 +889,7 @@ function main() {
 
     posts.push({
       ...meta,
+      sourceFile: file,
       url: `/blog/${meta.slug}/`,
       canonicalUrl: `${SITE_URL}/blog/${meta.slug}/`,
       dateLabel: formatDateLong(meta.date),
@@ -875,7 +1034,7 @@ function main() {
           }
         </nav>`;
 
-    const editUrl = `https://github.com/${BLOG_REPO}/edit/main/content/blog/${post.id}.html`;
+    const editUrl = `https://github.com/${BLOG_REPO}/edit/main/content/blog/${post.sourceFile}`;
     const reportUrl = `https://github.com/${BLOG_REPO}/issues/new?template=blog-correction.yml&title=${encodeURIComponent(`Blog correction: ${post.title}`)}`;
 
     const mainHtml = `  <section class="page-hero">
@@ -952,11 +1111,14 @@ ${post.bodyHtml}
   }
 
   // 2. Write paginated blog index pages (/blog/index.html and /blog/page/2..N/index.html)
-  const totalPages = Math.ceil(posts.length / POSTS_PER_PAGE);
+  // Page 1 shows 1 full-width featured card + 10 grid cards (5 balanced 2-column rows) so there is never an orphan gap.
+  const remainingAfterFirst = Math.max(0, posts.length - FIRST_PAGE_POSTS);
+  const totalPages = 1 + Math.ceil(remainingAfterFirst / POSTS_PER_PAGE);
   for (let page = 1; page <= totalPages; page++) {
-    const startIdx = (page - 1) * POSTS_PER_PAGE;
-    const slice = posts.slice(startIdx, startIdx + POSTS_PER_PAGE);
     const isFirst = page === 1;
+    const startIdx = isFirst ? 0 : FIRST_PAGE_POSTS + (page - 2) * POSTS_PER_PAGE;
+    const count = isFirst ? FIRST_PAGE_POSTS : POSTS_PER_PAGE;
+    const slice = posts.slice(startIdx, startIdx + count);
     const canonicalUrl = `${SITE_URL}${pageHref(page)}`;
     const prevUrl = page > 1 ? `${SITE_URL}${pageHref(page - 1)}` : '';
     const nextUrl = page < totalPages ? `${SITE_URL}${pageHref(page + 1)}` : '';
@@ -1015,10 +1177,10 @@ ${post.bodyHtml}
       <h1>${isFirst ? 'Pirate Chain Blog' : `Pirate Chain Blog: Page ${page}`}</h1>
       <p class="lead">Monthly engineering updates, Ironwood shielded pool milestones, Stashi and Treasure Chest wallet releases, and privacy research from 2018 through ${years[0]}.</p>
       <div class="page-hero-meta">
+        <a class="button button-gold button-sm" href="/blog/contributing/">+ Write a Post</a>
         <span class="badge badge-gold">${posts.length} Published Articles</span>
         <a class="badge" href="/blog/topics/">Browse ${topicList.length} Topics</a>
         <a class="badge" href="/blog/feed.xml">Atom Feed</a>
-        <a class="text-link" href="https://github.com/${BLOG_REPO}/tree/main/content/blog" target="_blank" rel="noopener noreferrer">Propose an Update on GitHub</a>
       </div>
     </div>
   </section>
@@ -1204,6 +1366,139 @@ ${post.bodyHtml}
       'utf8'
     );
   }
+
+  // 3b. Write /blog/contributing/index.html (How to Write & Publish a New Post)
+  const todayIso = new Date().toISOString().slice(0, 10);
+  const starterTemplate = `---
+{
+  "id": "${todayIso}-your-post-slug",
+  "slug": "your-post-slug",
+  "title": "Your Article Title Here",
+  "date": "${todayIso}",
+  "author": "Your Name or Handle",
+  "topics": [
+    "Monthly Updates"
+  ],
+  "excerpt": "A concise 1 to 2 sentence introduction shown on blog cards and below the title.",
+  "metaDescription": "A concise 140 to 158 character summary for search engines.",
+  "cover": null,
+  "coverAlt": "Short description of the cover image",
+  "source": "piratechain",
+  "archived": false
+}
+---
+## First Section Heading
+
+Write your article in standard Markdown. Bold (**text**), italics (*text*), inline code (\`pirate-cli\`), lists, blockquotes, and links all work automatically.
+
+## Second Section Heading
+
+- Bullet points render cleanly.
+- External links open in a new tab with security headers automatically.
+`;
+  const githubNewPostUrl = `https://github.com/${BLOG_REPO}/new/main/content/blog?filename=${encodeURIComponent(`${todayIso}-your-post-slug.md`)}&value=${encodeURIComponent(starterTemplate)}`;
+  const githubIssueSubmitUrl = `https://github.com/${BLOG_REPO}/issues/new?template=blog-submission.yml`;
+
+  const contributingDir = join(BLOG_OUT, 'contributing');
+  mkdirSync(contributingDir, { recursive: true });
+  writeFileSync(
+    join(contributingDir, 'index.html'),
+    renderDocument({
+      title: 'Write & Publish a Blog Post | Pirate Chain (ARRR)',
+      description: 'Learn how to publish a new Pirate Chain (ARRR) blog post or propose an edit using Markdown on GitHub, an issue draft, or the local CLI helper.',
+      canonicalUrl: `${SITE_URL}/blog/contributing/`,
+      jsonLd: {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+              { '@type': 'ListItem', position: 2, name: 'Blog', item: `${SITE_URL}/blog/` },
+              { '@type': 'ListItem', position: 3, name: 'Write a Post', item: `${SITE_URL}/blog/contributing/` },
+            ],
+          },
+          {
+            '@type': 'WebPage',
+            name: 'Write and Publish a Pirate Chain Blog Post',
+            url: `${SITE_URL}/blog/contributing/`,
+            description: 'Zero-tracker GitHub Pull Request and Markdown publishing guide for piratechain.com/blog/.',
+          },
+        ],
+      },
+      mainHtml: `  <section class="page-hero">
+    <div class="shell">
+      <div class="article-shell">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/blog/">Blog</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Write a Post</span>
+        </nav>
+        <span class="kicker">Open-Source Publishing</span>
+        <h1>Write &amp; Publish a Blog Post</h1>
+        <p class="lead">PirateChain.com uses zero third-party CMS platforms, OAuth trackers, or CAPTCHAs. Anyone can propose a new article or edit an existing post directly via GitHub Markdown, with automated CI verification before merge.</p>
+        <div class="button-row" style="margin-top: 1.5rem;">
+          <a class="button button-gold" href="${escapeHtml(githubNewPostUrl)}" target="_blank" rel="noopener noreferrer">
+            <img src="/assets/img/icons/github.svg" alt="" width="16" height="16">
+            <span>Create New Post on GitHub</span>
+          </a>
+          <a class="button button-outline" href="${escapeHtml(githubIssueSubmitUrl)}" target="_blank" rel="noopener noreferrer">Submit Draft (No Code)</a>
+          <a class="text-link" href="/blog/">Back to Blog</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="shell">
+      <div class="article-shell stack-lg">
+        <div class="grid-3">
+          <article class="card card-featured">
+            <span class="badge badge-gold">Option 1 (Fastest)</span>
+            <h3>Publish in Browser via GitHub</h3>
+            <p>Click <strong>Create New Post on GitHub</strong> above to open a pre-filled Markdown file in <code>content/blog/</code>. Rename the filename, write your post, and click <strong>Propose new file</strong>. GitHub opens a Pull Request automatically and CI builds &amp; verifies your post.</p>
+          </article>
+
+          <article class="card card-featured">
+            <span class="badge badge-gold">Option 2 (No Code)</span>
+            <h3>Submit a Draft via Issue</h3>
+            <p>Prefer not to format JSON frontmatter or Git PRs? Use <a href="${escapeHtml(githubIssueSubmitUrl)}" target="_blank" rel="noopener noreferrer">Submit Draft via Issue</a> or email <a href="mailto:community@piratechain.com">community@piratechain.com</a> and a maintainer will format and publish it.</p>
+          </article>
+
+          <article class="card card-featured">
+            <span class="badge badge-gold">Option 3 (Local CLI)</span>
+            <h3>Maintainer Local Workflow</h3>
+            <p>Run <code>node scripts/new-post.mjs "Your Post Title"</code> to scaffold a dated Markdown file in <code>content/blog/</code>, edit locally, then run <code>node scripts/build-blog.mjs</code> and <code>node scripts/verify-site.mjs</code>.</p>
+          </article>
+        </div>
+
+        <article class="card card-featured">
+          <h2>Starter Post Template (Markdown)</h2>
+          <p>Save new posts in <code>content/blog/YYYY-MM-DD-your-slug.md</code>. Both <code>.md</code> (Markdown) and sanitized <code>.html</code> files are supported automatically.</p>
+          <div class="code-copy-box">
+            <pre><code>${escapeHtml(starterTemplate.trim())}</code></pre>
+            <button type="button" class="copy-icon-btn" data-copy-icon data-copy-text="${escapeHtml(starterTemplate.trim())}" aria-label="Copy blog post template" title="Copy blog post template">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5" y="5" width="8.5" height="8.5" rx="1.5" stroke="currentColor" stroke-width="1.5"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2H3.5A1.5 1.5 0 0 0 2 3.5V9.5A1.5 1.5 0 0 0 3.5 11H5" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>Canonical Topics &amp; Media Guidelines</h2>
+          <ul>
+            <li><strong>Topics (choose 1 to 3):</strong> <code>Monthly Updates</code>, <code>Wallets</code>, <code>Ironwood &amp; Upgrades</code>, <code>Privacy &amp; Technology</code>, <code>Exchanges &amp; Swaps</code>, <code>Mining</code>, <code>Ecosystem &amp; Merchants</code>, <code>Security</code>, <code>Community &amp; Events</code>, <code>Announcements</code>.</li>
+            <li><strong>Cover images:</strong> Optional (<code>"cover": null</code> uses the branded Pirate Chain emblem). For custom covers, save an optimized WebP (&lt;= 1280px wide) at <code>assets/img/blog/&lt;slug&gt;/&lt;slug&gt;-cover.webp</code> and set <code>"cover": "blog/&lt;slug&gt;/&lt;slug&gt;-cover.webp"</code>. Image dimensions are detected automatically at build time.</li>
+            <li><strong>Privacy &amp; Security:</strong> Never embed third-party scripts, iframes, external image hotlinks, or wallet seed phrases. CI automatically blocks unsafe HTML and verifies all links and JSON-LD schema before deployment.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>`,
+    }),
+    'utf8'
+  );
 
   // 4. Write Atom feed, search index, and blog sitemap
   writeFileSync(join(BLOG_OUT, 'feed.xml'), buildAtomFeed(posts), 'utf8');

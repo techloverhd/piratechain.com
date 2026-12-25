@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Write &amp; Publish a Blog Post | Pirate Chain (ARRR)</title>
+  <meta name="description" content="Learn how to publish a new Pirate Chain (ARRR) blog post or propose an edit using Markdown on GitHub, an issue draft, or the local CLI helper.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://piratechain.com/blog/contributing/">
+  <link rel="alternate" type="application/atom+xml" title="Pirate Chain Blog Atom Feed" href="/blog/feed.xml">
+  <meta name="theme-color" content="#101111">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pirate Chain">
+  <meta property="og:title" content="Write &amp; Publish a Blog Post | Pirate Chain (ARRR)">
+  <meta property="og:description" content="Learn how to publish a new Pirate Chain (ARRR) blog post or propose an edit using Markdown on GitHub, an issue draft, or the local CLI helper.">
+  <meta property="og:url" content="https://piratechain.com/blog/contributing/">
+  <meta property="og:image" content="https://piratechain.com/assets/img/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@PirateChain">
+  <meta name="twitter:title" content="Write &amp; Publish a Blog Post | Pirate Chain (ARRR)">
+  <meta name="twitter:description" content="Learn how to publish a new Pirate Chain (ARRR) blog post or propose an edit using Markdown on GitHub, an issue draft, or the local CLI helper.">
+  <meta name="twitter:image" content="https://piratechain.com/assets/img/og-default.png">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/pirate-favicon.svg">
+  <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/ibm-plex-mono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/blog.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://piratechain.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://piratechain.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Write a Post",
+          "item": "https://piratechain.com/blog/contributing/"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "name": "Write and Publish a Pirate Chain Blog Post",
+      "url": "https://piratechain.com/blog/contributing/",
+      "description": "Zero-tracker GitHub Pull Request and Markdown publishing guide for piratechain.com/blog/."
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/" aria-label="Pirate Chain home">
+        <img src="/assets/img/pirate-p.svg" alt="" width="28" height="28">
+        <span>Pirate Chain</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="/wallets/">Wallets</a>
+        <a href="/technology/">Technology</a>
+        <a href="/exchanges/">Buy &amp; Swap</a>
+        <a href="/mining/">Mining</a>
+        <a href="/ironwood/">Ironwood</a>
+        <a href="/ecosystem/">Ecosystem</a>
+        <a href="/blog/" aria-current="page">Blog</a>
+        <a href="/donate/">Donate</a>
+      </nav>
+
+      <div class="header-cta">
+        <a class="button button-gold button-sm" href="/wallets/">Get Wallet</a>
+      </div>
+
+      <details class="mobile-nav">
+        <summary aria-label="Toggle navigation menu">
+          <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </summary>
+        <nav class="mobile-nav-panel" aria-label="Mobile navigation">
+          <a href="/wallets/">Wallets</a>
+          <a href="/technology/">Technology</a>
+          <a href="/exchanges/">Buy &amp; Swap</a>
+          <a href="/mining/">Mining</a>
+          <a href="/ironwood/">Ironwood</a>
+          <a href="/ecosystem/">Ecosystem</a>
+          <a href="/blog/" aria-current="page">Blog</a>
+          <a href="/donate/">Donate</a>
+          <div class="mobile-nav-divider" aria-hidden="true"></div>
+          <a href="/comparisons/pirate-chain-vs-monero/">ARRR vs Monero</a>
+          <a href="/comparisons/pirate-chain-vs-zcash/">ARRR vs Zcash</a>
+          <a class="button button-gold button-sm" href="/wallets/">Download Wallet</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main-content">
+  <section class="page-hero">
+    <div class="shell">
+      <div class="article-shell">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/blog/">Blog</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Write a Post</span>
+        </nav>
+        <span class="kicker">Open-Source Publishing</span>
+        <h1>Write &amp; Publish a Blog Post</h1>
+        <p class="lead">PirateChain.com uses zero third-party CMS platforms, OAuth trackers, or CAPTCHAs. Anyone can propose a new article or edit an existing post directly via GitHub Markdown, with automated CI verification before merge.</p>
+        <div class="button-row" style="margin-top: 1.5rem;">
+          <a class="button button-gold" href="https://github.com/techloverhd/piratechain.com/new/main/content/blog?filename=2026-12-25-your-post-slug.md&amp;value=---%0A%7B%0A%20%20%22id%22%3A%20%222026-12-25-your-post-slug%22%2C%0A%20%20%22slug%22%3A%20%22your-post-slug%22%2C%0A%20%20%22title%22%3A%20%22Your%20Article%20Title%20Here%22%2C%0A%20%20%22date%22%3A%20%222026-12-25%22%2C%0A%20%20%22author%22%3A%20%22Your%20Name%20or%20Handle%22%2C%0A%20%20%22topics%22%3A%20%5B%0A%20%20%20%20%22Monthly%20Updates%22%0A%20%20%5D%2C%0A%20%20%22excerpt%22%3A%20%22A%20concise%201%20to%202%20sentence%20introduction%20shown%20on%20blog%20cards%20and%20below%20the%20title.%22%2C%0A%20%20%22metaDescription%22%3A%20%22A%20concise%20140%20to%20158%20character%20summary%20for%20search%20engines.%22%2C%0A%20%20%22cover%22%3A%20null%2C%0A%20%20%22coverAlt%22%3A%20%22Short%20description%20of%20the%20cover%20image%22%2C%0A%20%20%22source%22%3A%20%22piratechain%22%2C%0A%20%20%22archived%22%3A%20false%0A%7D%0A---%0A%23%23%20First%20Section%20Heading%0A%0AWrite%20your%20article%20in%20standard%20Markdown.%20Bold%20(**text**)%2C%20italics%20(*text*)%2C%20inline%20code%20(%60pirate-cli%60)%2C%20lists%2C%20blockquotes%2C%20and%20links%20all%20work%20automatically.%0A%0A%23%23%20Second%20Section%20Heading%0A%0A-%20Bullet%20points%20render%20cleanly.%0A-%20External%20links%20open%20in%20a%20new%20tab%20with%20security%20headers%20automatically.%0A" target="_blank" rel="noopener noreferrer">
+            <img src="/assets/img/icons/github.svg" alt="" width="16" height="16">
+            <span>Create New Post on GitHub</span>
+          </a>
+          <a class="button button-outline" href="https://github.com/techloverhd/piratechain.com/issues/new?template=blog-submission.yml" target="_blank" rel="noopener noreferrer">Submit Draft (No Code)</a>
+          <a class="text-link" href="/blog/">Back to Blog</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="shell">
+      <div class="article-shell stack-lg">
+        <div class="grid-3">
+          <article class="card card-featured">
+            <span class="badge badge-gold">Option 1 (Fastest)</span>
+            <h3>Publish in Browser via GitHub</h3>
+            <p>Click <strong>Create New Post on GitHub</strong> above to open a pre-filled Markdown file in <code>content/blog/</code>. Rename the filename, write your post, and click <strong>Propose new file</strong>. GitHub opens a Pull Request automatically and CI builds &amp; verifies your post.</p>
+          </article>
+
+          <article class="card card-featured">
+            <span class="badge badge-gold">Option 2 (No Code)</span>
+            <h3>Submit a Draft via Issue</h3>
+            <p>Prefer not to format JSON frontmatter or Git PRs? Use <a href="https://github.com/techloverhd/piratechain.com/issues/new?template=blog-submission.yml" target="_blank" rel="noopener noreferrer">Submit Draft via Issue</a> or email <a href="mailto:community@piratechain.com">community@piratechain.com</a> and a maintainer will format and publish it.</p>
+          </article>
+
+          <article class="card card-featured">
+            <span class="badge badge-gold">Option 3 (Local CLI)</span>
+            <h3>Maintainer Local Workflow</h3>
+            <p>Run <code>node scripts/new-post.mjs "Your Post Title"</code> to scaffold a dated Markdown file in <code>content/blog/</code>, edit locally, then run <code>node scripts/build-blog.mjs</code> and <code>node scripts/verify-site.mjs</code>.</p>
+          </article>
+        </div>
+
+        <article class="card card-featured">
+          <h2>Starter Post Template (Markdown)</h2>
+          <p>Save new posts in <code>content/blog/YYYY-MM-DD-your-slug.md</code>. Both <code>.md</code> (Markdown) and sanitized <code>.html</code> files are supported automatically.</p>
+          <div class="code-copy-box">
+            <pre><code>---
+{
+  &quot;id&quot;: &quot;2026-12-25-your-post-slug&quot;,
+  &quot;slug&quot;: &quot;your-post-slug&quot;,
+  &quot;title&quot;: &quot;Your Article Title Here&quot;,
+  &quot;date&quot;: &quot;2026-12-25&quot;,
+  &quot;author&quot;: &quot;Your Name or Handle&quot;,
+  &quot;topics&quot;: [
+    &quot;Monthly Updates&quot;
+  ],
+  &quot;excerpt&quot;: &quot;A concise 1 to 2 sentence introduction shown on blog cards and below the title.&quot;,
+  &quot;metaDescription&quot;: &quot;A concise 140 to 158 character summary for search engines.&quot;,
+  &quot;cover&quot;: null,
+  &quot;coverAlt&quot;: &quot;Short description of the cover image&quot;,
+  &quot;source&quot;: &quot;piratechain&quot;,
+  &quot;archived&quot;: false
+}
+---
+## First Section Heading
+
+Write your article in standard Markdown. Bold (**text**), italics (*text*), inline code (`pirate-cli`), lists, blockquotes, and links all work automatically.
+
+## Second Section Heading
+
+- Bullet points render cleanly.
+- External links open in a new tab with security headers automatically.</code></pre>
+            <button type="button" class="copy-icon-btn" data-copy-icon data-copy-text="---
+{
+  &quot;id&quot;: &quot;2026-12-25-your-post-slug&quot;,
+  &quot;slug&quot;: &quot;your-post-slug&quot;,
+  &quot;title&quot;: &quot;Your Article Title Here&quot;,
+  &quot;date&quot;: &quot;2026-12-25&quot;,
+  &quot;author&quot;: &quot;Your Name or Handle&quot;,
+  &quot;topics&quot;: [
+    &quot;Monthly Updates&quot;
+  ],
+  &quot;excerpt&quot;: &quot;A concise 1 to 2 sentence introduction shown on blog cards and below the title.&quot;,
+  &quot;metaDescription&quot;: &quot;A concise 140 to 158 character summary for search engines.&quot;,
+  &quot;cover&quot;: null,
+  &quot;coverAlt&quot;: &quot;Short description of the cover image&quot;,
+  &quot;source&quot;: &quot;piratechain&quot;,
+  &quot;archived&quot;: false
+}
+---
+## First Section Heading
+
+Write your article in standard Markdown. Bold (**text**), italics (*text*), inline code (`pirate-cli`), lists, blockquotes, and links all work automatically.
+
+## Second Section Heading
+
+- Bullet points render cleanly.
+- External links open in a new tab with security headers automatically." aria-label="Copy blog post template" title="Copy blog post template">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5" y="5" width="8.5" height="8.5" rx="1.5" stroke="currentColor" stroke-width="1.5"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2H3.5A1.5 1.5 0 0 0 2 3.5V9.5A1.5 1.5 0 0 0 3.5 11H5" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>Canonical Topics &amp; Media Guidelines</h2>
+          <ul>
+            <li><strong>Topics (choose 1 to 3):</strong> <code>Monthly Updates</code>, <code>Wallets</code>, <code>Ironwood &amp; Upgrades</code>, <code>Privacy &amp; Technology</code>, <code>Exchanges &amp; Swaps</code>, <code>Mining</code>, <code>Ecosystem &amp; Merchants</code>, <code>Security</code>, <code>Community &amp; Events</code>, <code>Announcements</code>.</li>
+            <li><strong>Cover images:</strong> Optional (<code>"cover": null</code> uses the branded Pirate Chain emblem). For custom covers, save an optimized WebP (&lt;= 1280px wide) at <code>assets/img/blog/&lt;slug&gt;/&lt;slug&gt;-cover.webp</code> and set <code>"cover": "blog/&lt;slug&gt;/&lt;slug&gt;-cover.webp"</code>. Image dimensions are detected automatically at build time.</li>
+            <li><strong>Privacy &amp; Security:</strong> Never embed third-party scripts, iframes, external image hotlinks, or wallet seed phrases. CI automatically blocks unsafe HTML and verifies all links and JSON-LD schema before deployment.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <img src="/assets/img/pirate-p.svg" alt="" width="28" height="28" loading="lazy">
+            <span>Pirate Chain</span>
+          </a>
+          <p>Open-source, proof-of-work privacy cryptocurrency enforcing mandatory shielded transactions with zk-SNARKs, the Ironwood shielded pool, and dPoW 51% attack protection.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Network</h3>
+          <ul>
+            <li><a href="/technology/">Privacy Architecture</a></li>
+            <li><a href="/ironwood/">Ironwood Upgrade</a></li>
+            <li><a href="/mining/">Mining &amp; Tokenomics</a></li>
+            <li><a href="/faq/">FAQ</a></li>
+            <li><a href="https://explorer.piratechain.com/" target="_blank" rel="noopener noreferrer">Block Explorer</a></li>
+            <li><a href="https://pirate.watch" target="_blank" rel="noopener noreferrer">Network Monitor</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Wallets &amp; Swaps</h3>
+          <ul>
+            <li><a href="/wallets/#stashi">Stashi Wallet</a></li>
+            <li><a href="/wallets/#treasure-chest">Treasure Chest</a></li>
+            <li><a href="/wallets/#cli">Pirate CLI &amp; Paper</a></li>
+            <li><a href="/exchanges/">Buy &amp; Swap ARRR</a></li>
+            <li><a href="/exchanges/#varrr">vARRR Bridge</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Compare &amp; Ecosystem</h3>
+          <ul>
+            <li><a href="/blog/">Blog &amp; Updates</a></li>
+            <li><a href="/comparisons/pirate-chain-vs-monero/">Pirate Chain vs Monero</a></li>
+            <li><a href="/comparisons/pirate-chain-vs-zcash/">Pirate Chain vs Zcash</a></li>
+            <li><a href="/ecosystem/">Merchants &amp; Ecosystem</a></li>
+            <li><a href="/donate/">Donate &amp; Crowdfunding</a></li>
+            <li><a href="https://github.com/PirateNetwork/pirate-docs/blob/master/assets/whitepaper/Pirate_Chain_White_Paper.pdf" target="_blank" rel="noopener noreferrer">Whitepaper (PDF)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Project &amp; Legal</h3>
+          <ul>
+            <li><a href="/about/">About Pirate Chain</a></li>
+            <li><a href="/contact/">Contact &amp; Security</a></li>
+            <li><a href="/brand/">Brand &amp; Press Kit</a></li>
+            <li><a href="/privacy/">Privacy Policy</a></li>
+            <li><a href="/terms/">Terms of Use</a></li>
+            <li><a href="https://github.com/PirateNetwork" target="_blank" rel="noopener noreferrer">GitHub Organization</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-motto">
+          <img src="/assets/img/pirate.svg" alt="" width="24" height="24" loading="lazy">
+          <span>Privacy is a human right. Fair launch since August 29, 2018.</span>
+        </div>
+
+        <div class="footer-credit">Website crafted by <a href="https://techloverhd.com/" target="_blank" rel="nofollow noopener">TechLoverHD</a></div>
+
+        <div class="footer-socials" aria-label="Official community channels">
+          <a href="https://github.com/PirateNetwork" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on GitHub">
+            <img src="/assets/img/icons/github.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="/discord/" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on Discord">
+            <img src="/assets/img/icons/discord.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="https://t.me/piratechain" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on Telegram">
+            <img src="/assets/img/icons/telegram.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="https://x.com/PirateChain" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on X">
+            <img src="/assets/img/icons/x-twitter.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+          <a href="https://www.youtube.com/@PirateChain" target="_blank" rel="noopener noreferrer" aria-label="Pirate Chain on YouTube">
+            <img src="/assets/img/icons/youtube-play.svg" alt="" width="16" height="16" loading="lazy">
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="/assets/js/main.js"></script>
+</body>
+</html>

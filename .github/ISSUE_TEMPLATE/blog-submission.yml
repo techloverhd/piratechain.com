@@ -1,0 +1,38 @@
+name: Submit a New Blog Post Draft
+description: Propose a new article or update for piratechain.com/blog/ (no Git or HTML experience required).
+title: "New blog post: "
+labels: ["blog"]
+body:
+  - type: input
+    id: post_title
+    attributes:
+      label: Article Title
+      placeholder: Pirate Chain Monthly Update - January 2027
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Author / Byline
+      placeholder: Your name or handle
+    validations:
+      required: true
+  - type: input
+    id: topics
+    attributes:
+      label: Suggested Topics (1 to 3)
+      placeholder: Monthly Updates, Wallets, Ironwood & Upgrades
+  - type: textarea
+    id: excerpt
+    attributes:
+      label: Short Summary (1 to 2 sentences)
+      description: Appears on blog cards and search previews.
+    validations:
+      required: true
+  - type: textarea
+    id: body
+    attributes:
+      label: Article Draft (Plain Text or Markdown)
+      description: Paste your full article draft here. Never include private keys or seed phrases.
+    validations:
+      required: true

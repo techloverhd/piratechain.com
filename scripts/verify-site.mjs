@@ -437,7 +437,7 @@ if (existsSync(blogManifestPath) && existsSync(blogContentDir)) {
     ? JSON.parse(readFileSync(join(ROOT, 'blog', 'search-index.json'), 'utf8'))
     : [];
 
-  const sourcePosts = readdirSync(blogContentDir).filter((f) => f.endsWith('.html'));
+  const sourcePosts = readdirSync(blogContentDir).filter((f) => f.endsWith('.html') || f.endsWith('.md'));
   if (searchIndex.length !== sourcePosts.length) {
     fail(`[BLOG] search-index.json count (${searchIndex.length}) does not match content/blog count (${sourcePosts.length})`);
   }

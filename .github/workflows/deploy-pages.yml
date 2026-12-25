@@ -1,6 +1,7 @@
 name: Deploy to GitHub Pages
 
 on:
+  pull_request:
   push:
     branches: ["main"]
   workflow_dispatch:
@@ -43,11 +44,13 @@ jobs:
         run: node scripts/stage-site.mjs
 
       - name: Upload Pages artifact
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
 
   deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: verify-and-build
     runs-on: ubuntu-latest
     environment:
